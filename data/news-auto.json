@@ -1217,7 +1217,9 @@
    "img": "https://s.rfi.fr/media/display/dce053da-eb44-11f1-8cc1-1991d4929b54/w:1280/p:16x9/IMG-0496-5-1.jpg",
    "ts": 1795907100000,
    "auto": 1,
-   "_score": 7.8
+   "_score": 7.8,
+   "resume": "À la Biennale d'art contemporain de Dakar, un pêcheur et deux photographes exposent des clichés sur la pêche locale. L'exposition, visible jusqu'au 19 décembre, montre la vie des pêcheurs et les défis qu'ils rencontrent. Mamadou Sall, le commissaire, et les photographes Pascal Villeneuve et Larissa Rolley travaillent ensemble pour sensibiliser au drame de la migration irrégulière. Cette exposition, qui aborde le thème de l'anti-fragilité, est un témoignage artistique du monde de la pêche à Ouakam.",
+   "titreFr": "Exposition photographique sur la pêche à Dakar"
   },
   {
    "id": "auto_l4zzo0",
@@ -1236,7 +1238,9 @@
    "img": "https://senego.com/wp-content/uploads/2026/11/img-20261128-wa0060.jpg",
    "ts": 1795893587000,
    "auto": 1,
-   "_score": 7.8
+   "_score": 7.8,
+   "resume": "Mamy Hawa Fall, artiste dakaroise, expose à la Biennale de Dakar des photographies explorant la relation entre l'homme et la nature. Son travail, centré sur le plastique et l'eau, met en lumière les conséquences des actions humaines sur l'environnement. Ses images, réalisées avec Photoshop et intelligence artificielle, invitent le public à réfléchir sur la préservation de la nature.",
+   "titreFr": "Photographies environnementales de Mamy Hawa Fall"
   },
   {
    "id": "auto_f2k941",
@@ -1255,7 +1259,9 @@
    "img": "",
    "ts": 1795875587000,
    "auto": 1,
-   "_score": 7.8
+   "_score": 7.8,
+   "resume": "Deux expositions d’artistes russes se déroulent au Grand Théâtre national de Dakar dans le cadre de la Biennale de Dakar 2026. Des artistes comme Daria Karatcheva, Artur Mirzoyan et Tatiana Dvoryadkina présentent leurs œuvres. Elles visent à favoriser le dialogue entre la Russie et l’Afrique. Karatcheva met l’accent sur le partage plutôt que l’imposition artistique. Mirzoyan parle de son processus de création et de l’intérêt croissant de la Russie pour l’art africain. Dvoryadkina souligne l’importance de l’art dans la promotion des relations économiques russo-sénégalaises.",
+   "titreFr": "Exposition artistique russe à Dakar"
   },
   {
    "id": "auto_13h1ier",
@@ -1705,7 +1711,9 @@
    "img": "https://www.culture.gouv.fr/var/culture/storage/images/_aliases/metadata/media/regions/drac-nouvelle-aquitaine-mediatheque/images/creation-et-industries-culturelles/moulin-du-got/2295115-1-fre-FR/Moulin-du-Got.jpg",
    "ts": 1567666800000,
    "auto": 1,
-   "_score": 7
+   "_score": 7,
+   "resume": "L'association Le Moulin du Got, un site de production artisanales et culturelles, propose une résidence pour artistes et designers graphiques. La résidence se déroulera du 30 septembre au 20 décembre 2019. Les candidats peuvent travailler sur le papier ou l'impression. Les candidatures doivent être envoyées avant le 30 septembre 2019 par courriel à moulindugot@wanadoo.fr.",
+   "titreFr": "Appel à candidatures pour résidence d'artiste au Moulin du Got"
   }
  ]
 }
