@@ -1215,7 +1215,9 @@
    "img": "",
    "ts": 1796050371000,
    "auto": 1,
-   "_score": 8
+   "_score": 8,
+   "resume": "À l'occasion du Off de la Biennale de Dakar en 2026, Samba Diallo et Christophe Savadogo exposent leurs œuvres autour de la mémoire, l'identité et le patrimoine africain. Samba Diallo, sénégalais, utilise des pagnes traditionnels pour symboliser l'unité, tandis que Savadogo, burkinabè, explore la superposition des matières pour créer des tableaux ouverts à l'interprétation. Les deux artistes valorisent leurs racines culturelles et invitent la jeune génération à préserver ses origines face aux mutations technologiques.",
+   "titreFr": "Dak’Art Off : Samba Diallo et Christophe Savadogo"
   },
   {
    "id": "auto_jmc7v",
@@ -1352,7 +1354,9 @@
    "img": "https://afrique.le360.ma/resizer/v2/ZNSHNURTP5D4BLSEGLQUBR2UMQ.png?auth=34e1ba46ed684efa544a788c45b268ce44cb6326b61a2394a30e391ca60046dd&smart=true&width=1200&height=630",
    "ts": 1796002560000,
    "auto": 1,
-   "_score": 7.8
+   "_score": 7.8,
+   "resume": "La 16e Biennale de Dakar, qui se tient du 19 novembre au 19 décembre 2026, rassemble des artistes sénégalais et africains. Hamedine Kane et Adja Fatoumata Ndiaye Gueye exposent leurs œuvres respectives, une sculpture et un métier à tisser. Le thème de l'anti-fragilité est central, mettant en avant la défense des espaces de création et la préservation des savoirs. Ces expositions soulignent l'importance de soutenir la création artistique et la valorisation de l'artisanat local.",
+   "titreFr": "Biennale de Dakar 2026 : exposition d'artistes sénégalais"
   },
   {
    "id": "auto_a3lvae",
@@ -1371,7 +1375,9 @@
    "img": "https://cyprus-mail.com/wp-content/uploads/2026/11/010.jpg",
    "ts": 1795958100000,
    "auto": 1,
-   "_score": 7.7
+   "_score": 7.7,
+   "resume": "L'AG Leventis Gallery présente 'The Afterlife of Things', une exposition de 18 mois consacrée à l'art contemporain africain et sa diaspora. Des artistes renommés comme El Anatsui et Ibrahim Mahama explorent la mémoire, l'identité et la transformation des objets. L'exposition, ouverte en décembre 2026, invite à réfléchir sur les multiples vies des objets et sur la création. Elle comporte des installations, des sculptures et des compositions colorées. Des événements parallèles et une publication enrichissent l'expérience.",
+   "titreFr": "Exposition africaine à Nicosie"
   },
   {
    "id": "auto_ushnaf",
@@ -1390,7 +1396,9 @@
    "img": "https://afrique.le360.ma/resizer/v2/QSRYXIDAKNAVBKVS2SPGWEO76E.jpg?auth=ef6226a06494f4ca5dcbb3968ee8e9be2d0d02602bcdbdf37d84840446c03cfc&smart=true&width=1200&height=630",
    "ts": 1795937340000,
    "auto": 1,
-   "_score": 7.7
+   "_score": 7.7,
+   "resume": "La Biennale de Dakar 2026, sous la direction de Morad Montazami, met l'accent sur la (anti)fragilité et le dialogue social. L'événement, ouvert à tous et gratuit, accueille divers publics, notamment des familles et des groupes scolaires. Des ateliers et projets créatifs sont organisés pour enfants et adultes. L'exposition, qui s'étend sur 13.000 m², inclut des œuvres d'artistes et artisans locaux et internationaux, ainsi que des sections dédiées à la thérapie artistique et aux zones rurales. L'objectif est de renforcer les liens culturels entre le Sénégal et d'autres pays, comme le Maroc.",
+   "titreFr": "Biennale de Dakar 2026 : une exposition égalitaire et engagée"
   },
   {
    "id": "auto_kddciu",
