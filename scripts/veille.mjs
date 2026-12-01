@@ -297,6 +297,29 @@ function formIn(html, base) {
   return '';
 }
 // Cherche le formulaire en suivant au plus 2 niveaux de liens, et ne retient que ce qui est vérifié
+// Lien qui ouvre la page directement sur la partie « comment postuler », surlignée (fragment de texte : Chrome, Safari, Edge)
+const ENT2 = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', rsquo: '’', lsquo: '‘', ldquo: '“', rdquo: '”', ndash: '–', mdash: '—', eacute: 'é', egrave: 'è', agrave: 'à', ccedil: 'ç', ecirc: 'ê' };
+const dec2 = t => t.replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))).replace(/&([a-z]+);/gi, (m, n) => ENT2[n.toLowerCase()] ?? m);
+const vis = h => dec2(h.replace(/<(script|style|noscript|template|svg)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<!--[\s\S]*?-->/g, ' ').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ');
+const HEAD_RE = /^(how to (apply|submit|enter|participate)|to apply|apply|apply now|application(s| process| procedure| guidelines| requirements| details| information| instructions)?|submission(s| guidelines| process| requirements)?|how to make an application|eligibility (and|&) (application|how to apply)|comment (postuler|candidater|participer|s.inscrire)|candidature(s)?|modalit[ée]s (de candidature|de participation|d.inscription)|dossier de candidature|pour postuler|pour candidater|inscription(s)?|conditions de participation)\b/i;
+const SENT_RE = /\b(to apply,|to apply (please|you|for)|applications? (should|must|can|are to) be|apply (online |here )?(by|before|via|through|using)|submit (your|an|the) (application|proposal|portfolio)|please send|send (your|an) (application|email)|les candidatures (doivent|sont)|pour (postuler|candidater)|envoyer (votre|le) dossier|dossier (doit|est) .{0,20}(envoy|adress))/i;
+function sectionLink(html, base) {
+  const id = html.match(/\bid\s*=\s*["']((?:how-to-)?(?:apply|application|candidature|postuler|comment-postuler|submission|submit)[\w-]*)["']/i);
+  if (id) { try { const u = new URL(base); u.hash = id[1]; return u.href; } catch {} }
+  const all = vis(html).toLowerCase(); const count = t => all.split(t.toLowerCase()).length - 1;
+  const frag = t => { try { const u = new URL(base); u.hash = ''; return u.href + '#:~:text=' + encodeURIComponent(t).replace(/-/g, '%2D').replace(/,/g, '%2C').replace(/&/g, '%26'); } catch { return ''; } };
+  const body = html.replace(/<(nav|header|footer|aside|form)\b[\s\S]*?<\/\1>/gi, ' ');
+  // 1. un intertitre « How to apply », « Comment postuler »…
+  for (const m of body.matchAll(/<(h[1-6]|strong|b|dt|summary|th)\b[^>]*>([\s\S]{2,160}?)<\/\1>/gi)) {
+    const t = vis(m[2]).trim().replace(/[:\s]+$/, ''); if (t.length < 3 || t.length > 70 || !HEAD_RE.test(t)) continue;
+    if (count(t) === 1 || (t.split(' ').length >= 2 && count(t) <= 2 && all.indexOf(t.toLowerCase()) > all.length * 0.15)) return frag(t);
+  }
+  // 2. sinon la phrase qui explique comment postuler
+  const txt = vis(body); const m = txt.match(new RegExp('[^.!?]{0,80}' + SENT_RE.source + '[^.!?]{0,120}', 'i'));
+  if (m) { const words = m[0].trim().split(' ').filter(Boolean); for (let n = 5; n <= 9; n++) { const t = words.slice(0, n).join(' ').replace(/[,;:]+$/, ''); if (t.length >= 15 && count(t) === 1) return frag(t); } }
+  return '';
+}
+
 async function resolveApply(it, html, pageUrl) {
   let fetches = 0; const seen = new Set();
   const get = async u => { if (fetches >= 6 || seen.has(u)) return null; seen.add(u); fetches++; try { const p = await fetchT(u, { headers: { accept: 'text/html' } }, 12000); return { html: p.text.slice(0, 3000000), url: p.url || u }; } catch { return null; } };
@@ -312,7 +335,8 @@ async function resolveApply(it, html, pageUrl) {
     if (!p) return null;
     const f = formIn(p.html, p.url); if (f) { if (FORM_HOSTS.test(f) && f !== u) return judge(f, 0); return { kind: 'form', url: f, ft: tOf(p.html) }; }
     if (depth > 0) for (const c of applyLinks(p.html, p.url).slice(0, 3)) { const r = await judge(c.url, depth - 1); if (r && r.kind !== 'section') return r; }
-    const sec = p.html.match(/\bid\s*=\s*["']((?:how-to-)?(?:apply|application|candidature|postuler|comment-postuler|submission|submit)[\w-]*)["']/i);
+    const sl = sectionLink(p.html, p.url); if (sl) return { kind: 'section', url: sl };
+    const sec = null;
     if (sec) { try { const x = new URL(p.url); x.hash = sec[1]; return { kind: 'section', url: x.href }; } catch {} }
     return null;
   };
@@ -327,6 +351,7 @@ async function resolveApply(it, html, pageUrl) {
       const t = norm(strip(m[2])); if (/(more info|more information|plus d'?info|official|site officiel|details|apply|postuler|candidat|call|appel|website|site web|guidelines)/.test(t)) { const r = await judge(u.href, 1); if (r) { best = r; break; } } }
   }
   if (!best && /artrabbit/i.test(it.src || '') && it.link) { const r = await judge(it.link, 1); if (r) best = r; }
+  if (!best || best.kind === 'section') { const sl = sectionLink(html, pageUrl); if (sl && !best) best = { kind: 'section', url: sl }; }
   if (best && best.kind === 'form' && best.ft) {
     // le formulaire doit parler de CET appel : au moins un mot en commun avec le titre de l'appel
     const A = KEYW(it.title), F = KEYW(best.ft); let n = 0; F.forEach(w => A.has(w) && n++);
