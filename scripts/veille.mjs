@@ -311,7 +311,7 @@ function sectionLink(html, base) {
   const body = html.replace(/<(nav|header|footer|aside|form)\b[\s\S]*?<\/\1>/gi, ' ');
   // 1. un intertitre « How to apply », « Comment postuler »…
   for (const m of body.matchAll(/<(h[1-6]|strong|b|dt|summary|th)\b[^>]*>([\s\S]{2,160}?)<\/\1>/gi)) {
-    const t = vis(m[2]).trim().replace(/[:\s]+$/, ''); if (t.length < 3 || t.length > 70 || !HEAD_RE.test(t)) continue;
+    const t = vis(m[2]).trim().replace(/[:\s]+$/, ''); if (t.length < 3 || t.length > 70 || !HEAD_RE.test(t) || /deadline|date limite|close|closed|clôtur|fees?$|frais/i.test(t)) continue;
     if (count(t) === 1 || (t.split(' ').length >= 2 && count(t) <= 2 && all.indexOf(t.toLowerCase()) > all.length * 0.15)) return frag(t);
   }
   // 2. sinon la phrase qui explique comment postuler
@@ -369,12 +369,12 @@ async function verifyCalls(list) {
   await Promise.all(Array.from({ length: 4 }, async () => {
     while (q.length) { const it = q.shift(); let txt = it._t || '';
       try { let real = it.link; try { real = await gnReal(it.link); if (real !== it.link) it.link = real; } catch {}
-        const page = await fetchT(real, { headers: { accept: 'text/html,application/xhtml+xml,*/*;q=0.8' } }, 15000); opened++;
+        const page = await fetchT(real, { headers: { accept: 'text/html,application/xhtml+xml,*/*;q=0.8' } }, 15000); opened++; it._pg = 'lue ' + Math.round(page.text.length / 1000) + ' ko';
         const body = page.text.slice(0, 400000).replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<nav[\s\S]*?<\/nav>|<footer[\s\S]*?<\/footer>/gi, ' ');
         txt = norm(strip(body)).slice(0, 60000) + ' ' + txt;
         try { await resolveApply(it, page.text.slice(0, 600000), page.url || real); } catch {}
         if (!it.img) it.img = metaImg(page.text.slice(0, 600000), page.url || real) || '';
-      } catch {}
+      } catch (e) { it._pg = 'refusée (' + String(e.message || e).slice(0, 40) + ')'; }
       const dl = it.deadline ? Date.parse(it.deadline) : (deadline(norm(it._t || '')) || deadline(txt));
       if (dl && dl < NOW - DAY) { it._drop = 'clos'; past++; continue; }
       const head = norm(it.title + ' ' + (it._t || '')) + ' ' + txt.slice(0, 20000);
@@ -391,7 +391,7 @@ async function verifyCalls(list) {
   const byAp = {}; list.forEach(x => x.apply && x.applyKind === 'form' && (byAp[x.apply] = byAp[x.apply] || []).push(x));
   Object.values(byAp).filter(g => g.length > 1).forEach(g => { const sc = x => { const F = KEYW(x._ft || ''), A = KEYW(x.title); let n = 0; A.forEach(w => F.has(w) && n++); return n; }; g.sort((a, b) => sc(b) - sc(a)); g.slice(sc(g[0]) > sc(g[1]) ? 1 : 0).forEach(x => { console.log('  formulaire partagé retiré :', x.title.slice(0, 50)); delete x.apply; delete x.applyKind; }); });
   list.forEach(x => delete x._ft);
-  { const cl = list.filter(x => x.cat === 'Appels à candidatures'), k = t => cl.filter(x => x.applyKind === t).length; console.log(`Liens vérifiés : ${k('form')} formulaires, ${k('mail')} par e-mail, ${k('pdf')} dossiers à télécharger, ${k('section')} sections « comment postuler », ${cl.length - cl.filter(x => x.apply).length} sans lien direct / ${cl.length}`); cl.forEach(x => x.apply && console.log('  ', x.applyKind, '|', x.title.slice(0, 40), '|', x.apply.slice(0, 120))); }
+  { const cl = list.filter(x => x.cat === 'Appels à candidatures'), k = t => cl.filter(x => x.applyKind === t).length; console.log(`Liens vérifiés : ${k('form')} formulaires, ${k('mail')} par e-mail, ${k('pdf')} dossiers à télécharger, ${k('section')} sections « comment postuler », ${cl.length - cl.filter(x => x.apply).length} sans lien direct / ${cl.length}`); cl.forEach(x => console.log('  ', x.applyKind || 'AUCUN', '|', x.title.slice(0, 40), '|', (x.apply || x.link).slice(0, 120), x.apply ? '' : '| page ' + (x._pg || '?'))); }
   console.log(`Appels : ${calls.length} trouvés, ${opened} pages lues, ${kept} gardés, ${past} déjà clos, ${closed} réservés à d'autres pays ou hors sujet, ${nodl} sans date et trop anciens`);
 }
 
@@ -459,7 +459,7 @@ async function main() {
   try { await enrichImages(final, previous); } catch (e) { console.warn('Images : étape ignorée', e.message); }
   if (!final.length && previous.length) { console.warn('Aucune nouvelle donnée : on garde le fichier précédent.'); return; }
   const out = { updated: new Date(NOW).toISOString(), sources: { ok: stats.ok, fail: stats.fail, read: stats.read }, count: final.length,
-    items: final.sort((a, b) => b.ts - a.ts).map(({ _score, _dedic, _t, _drop, ...x }) => ({ ...x, _score: Math.round(_score * 10) / 10 })) };
+    items: final.sort((a, b) => b.ts - a.ts).map(({ _score, _dedic, _t, _drop, _pg, ...x }) => ({ ...x, _score: Math.round(_score * 10) / 10 })) };
   await fs.mkdir('data', { recursive: true });
   await fs.writeFile(OUT, JSON.stringify(out, null, 1));
   const cats = {}; final.forEach(f => cats[f.cat] = (cats[f.cat] || 0) + 1);
