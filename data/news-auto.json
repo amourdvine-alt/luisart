@@ -453,7 +453,9 @@
    "auto": 1,
    "apply": "https://docs.google.com/forms/d/e/1FAIpQLSeFSVdd-6s2NoopoGtxXKGmy6bfLYhQvk-duvkOdz-VgnHA6w/viewform?usp=header",
    "applyKind": "form",
-   "_score": 15
+   "_score": 15,
+   "resume": "RawGround, une plateforme de films expérimentaux, invite les artistes à soumettre deux courts-métrages sur le thème (Un)finished Work. Organisé par RAW Moves à Singapour en 2028, cet appel est ouvert aux artistes locaux et internationaux. Les artistes retenus bénéficieront de stages et de rencontres artistiques. Les soumissions doivent être originales et doivent respecter les conditions spécifiées. La date limite est le 31 décembre 2026 à 23h59 (SGT). Pour plus d'informations, contacter hello@rawmoves.net.",
+   "titreFr": "Appel à candidatures RawGround 2027/28"
   },
   {
    "id": "auto_1jo199e",
@@ -472,7 +474,9 @@
    "img": "https://i0.wp.com/craftspace.co.uk/wp-content/uploads/2026/01/40Objects_1100x625.jpg?resize=975%2C554&ssl=1",
    "ts": 1796088481619,
    "auto": 1,
-   "_score": 14.8
+   "_score": 14.8,
+   "resume": "Shadow artist est un rôle pour animer des ateliers textiles dans des lieux communautaires à Birmingham. Organisé par Craftspace pour son exposition 40 Objets en 40 Ans. Ouvert aux artistes débutants ou créatifs intéressés par les textiles. Pas de bourse, mais une résidence est offerte. Travail en équipe et voyage nécessaire. Date limite d'application : 6 décembre 2026.",
+   "titreFr": "Animateur textile pour exposition"
   },
   {
    "id": "auto_1hfjjev",
@@ -539,7 +543,9 @@
    "auto": 1,
    "apply": "https://www.galerija-bj.si/wp-content/uploads/2026/11/Forma-viva-2027-application-form-ENG.doc",
    "applyKind": "pdf",
-   "_score": 14.5
+   "_score": 14.5,
+   "resume": "L'appel à candidatures pour le Symposium de Sculpteurs Forma viva 2027 est lancé par le Galerija Božidar Jakac, musée d'art moderne et contemporain à Kostanjevica na Krki, en Slovénie. Il s'agit de créer une œuvre en bois pour le parc de sculptures Forma viva. Les artistes doivent avoir de l'expérience en sculpture sur bois et couvrir leurs frais de voyage. Le symposium offre des outils, une résidence, une bourse et une exposition. Les candidatures doivent être soumises avant le 11 janvier 2027.",
+   "titreFr": "Appel à candidatures pour le Symposium de Sculpteurs Forma viva 2027"
   },
   {
    "id": "auto_1xfvo81",
@@ -604,7 +610,9 @@
    "auto": 1,
    "apply": "https://thamesfestivaltrust.org/artistic-programme/seed-funders/apply-seed-funder-programme/",
    "applyKind": "form",
-   "_score": 14.3
+   "_score": 14.3,
+   "resume": "Le Thames Festival Trust propose le Seed Funder Programme pour Totally Thames 2027, offrant jusqu'à 1000 £, une campagne de marketing et du soutien à la création. Ouvert aux artistes, performeurs et créateurs inspirés par le Thames, avec une expérience préalable. Les projets doivent être présentés à Londres entre 1-30 septembre 2027. Postulez en envoyant un formulaire ou un vidéo de 5 minutes avant le 16 décembre 2026.",
+   "titreFr": "Programme de financement pour Totally Thames 2027"
   },
   {
    "id": "auto_1yiyqih",
@@ -916,7 +924,9 @@
    "auto": 1,
    "apply": "https://www.surveycake.com/s/W2Rpe",
    "applyKind": "form",
-   "_score": 13.5
+   "_score": 13.5,
+   "resume": "Les Jing Shan Creative Art Awards 2026/2027 invitent les artistes à explorer l'intersection entre l'art traditionnel et la vie contemporaine. Organisés par ArtRabbit, ces awards célèbrent la créativité sans limites. Les candidats doivent postuler avant le 30 avril 2027. Bien que les détails précis des offres ne soient pas mentionnés, l'objectif est de perpétuer l'esprit de Master Xia Jing-Shan. Les frais de participation ne sont pas mentionnés.",
+   "titreFr": "Jing Shan Awards 2026/2027"
   },
   {
    "id": "auto_9q2fcp",
@@ -983,7 +993,9 @@
    "auto": 1,
    "apply": "https://sgfa.oess1.uk/#:~:text=Submission%20Procedure",
    "applyKind": "section",
-   "_score": 13.4
+   "_score": 13.4,
+   "resume": "L'Art Society of Graphic Fine Art organise un appel à artistes pour une exposition à Londres. Ouvert à tous les médias graphiques, la date limite est le 3 janvier 2027. Les œuvres doivent montrer des dessins manuels. Un comité de sélection choisi les œuvres. Un pourcentage de commission s'applique aux ventes. Les artistes sont responsables de l'assurance et du transport de leurs œuvres.",
+   "titreFr": "Appel à candidatures pour l'Art Graphique"
   },
   {
    "id": "auto_1m2qnb2",
@@ -1044,7 +1056,9 @@
    "auto": 1,
    "apply": "https://jewishculturemonth.org.uk/jewish-contemporary-art-prize-application/#:~:text=Apply%20for%20the%20Jewish%20Contemporary%20Art%20Prize",
    "applyKind": "section",
-   "_score": 12
+   "_score": 12,
+   "resume": "Le Jewish Contemporary Art Prize est un concours pour artistes contemporains inspirés par la culture juive. Organisé par le Board of Deputies Charitable Foundation, il est ouvert à tous les artistes, quels que soient leur origine ou leur discipline. Un prix de 15 000 £ est attribué pour une contribution à Jewish Culture Month 2027. Les candidatures peuvent être soumises par écrit, vidéo ou audio. La date limite est le 31 janvier 2027.",
+   "titreFr": "Prix d'art contemporain juif"
   },
   {
    "id": "auto_1pmeaan",
@@ -1104,8 +1118,8 @@
    "ts": 1796050080000,
    "auto": 1,
    "_score": 7.9,
-   "resume": "Les Ateliers Sahm ont participé à la 16e édition de Dak’Art en 2026. Fondés par Bill Kouélany, ces ateliers ont présenté cinq artistes venus d'Afrique et de Guadeloupe. Leurs œuvres ont été exposées et des performances ont eu lieu. Le thème de l'événement, 'Anti-fragilité', a été exploité. Cette participation a offert une visibilité internationale aux artistes et consolidé leur rôle dans le soutien artistique.",
-   "titreFr": "Les Ateliers Sahm à Dak’Art : Une Participation Intense"
+   "resume": "Les Ateliers Sahm ont participé à la 16e édition de Dak’Art en 2026 avec cinq artistes. Leur projet, 'Esthétiques en partage', a exposé des œuvres et organisé des performances. Cette participation a favorisé les échanges autour du thème 'Anti-fragilité'. Les artistes ont exploré les liens entre territoires et identités. Cette biennale a offert une visibilité internationale et des opportunités de collaboration.",
+   "titreFr": "Les Ateliers Sahm à Dak’Art : exposition et débats"
   },
   {
    "id": "auto_1arzkyl",
