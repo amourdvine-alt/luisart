@@ -376,7 +376,7 @@ async function verifyCalls(list) {
         txt = norm(strip(body)).slice(0, 60000) + ' ' + txt;
         try { await resolveApply(it, page.text.slice(0, 600000), page.url || real); } catch {}
         if (!it.img) it.img = metaImg(page.text.slice(0, 600000), page.url || real) || '';
-      } catch (e) { it._pg = 'refusée (' + String(e.message || e).slice(0, 40) + ')'; }
+      } catch (e) { it._pg = 'refusée (' + String(e.message || e).slice(0, 40) + ')'; if (FORM_HOSTS.test(it.link) && !BAD_URL.test(it.link)) { it.apply = it.link; it.applyKind = 'form'; } }
       const dl = it.deadline ? Date.parse(it.deadline) : (deadline(norm(it._t || '')) || deadline(txt));
       if (dl && dl < NOW - DAY) { it._drop = 'clos'; past++; continue; }
       const head = norm(it.title + ' ' + (it._t || '')) + ' ' + txt.slice(0, 20000);
