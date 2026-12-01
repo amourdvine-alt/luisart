@@ -91,7 +91,7 @@ function parseArtRabbit(html) {
     const apply = (after.match(/<a\s+href=["']?([^"' >]+)["']?[^>]*class="b_submit/i) || [])[1] || 'https://www.artrabbit.com/artist-opportunities';
     const org = strip((after.match(/Organiser:\s*([^<]+)/i) || [])[1] || ''), loc = strip((after.match(/Locations?:\s*([^<]+)/i) || [])[1] || '');
     if (!title || title.length < 6) continue;
-    out.push({ title, link: apply.startsWith('http') ? apply : 'https://www.artrabbit.com' + apply, desc: strip(body).slice(0, 700) + ` Deadline ${strip(m[1])}.` + (org ? ` Organisateur : ${org}.` : '') + (loc ? ` Lieu : ${loc}.` : ''), date: NOW, img: '', source: 'ArtRabbit' });
+    const ah = apply.trim(); out.push({ title, link: /^https?:\/\//i.test(ah) ? ah : /^[\w-]+(\.[\w-]+)+(\/|$)/.test(ah) ? 'https://' + ah : 'https://www.artrabbit.com' + (ah.startsWith('/') ? '' : '/') + ah, desc: strip(body).slice(0, 700) + ` Deadline ${strip(m[1])}.` + (org ? ` Organisateur : ${org}.` : '') + (loc ? ` Lieu : ${loc}.` : ''), date: NOW, img: '', source: 'ArtRabbit' });
   }
   return out;
 }
@@ -255,7 +255,7 @@ async function enrichImages(items, previous) {
 }
 
 /* ---------------- lien direct pour postuler : on cherche le bouton ou le formulaire sur la page ---------------- */
-const FORM_HOSTS = /(submittable\.com|callforentry\.org|forms\.gle|docs\.google\.com\/forms|typeform\.com|jotform\.|airtable\.com\/(shr|app)|zealous\.co|smapply\.|fluxx\.io|artcall\.org|entrythingy\.com|formstack\.com|wufoo\.com|cognitoforms\.com|tally\.so|hsforms\.|forms\.office\.com|forms\.microsoft\.com|surveymonkey\.|survey\.alchemer|fillout\.com|paperform\.co|kizeoforms|framaforms|culture\.gouv\.fr\/.*demarche|demarches-simplifiees\.fr|opencall\.|apply\.)/i;
+const FORM_HOSTS = /(submittable\.com|callforentry\.org|forms\.gle|docs\.google\.com\/forms|typeform\.com|jotform\.|airtable\.com\/(shr|app)|zealous\.co|smapply\.|fluxx\.io|artcall\.org|entrythingy\.com|formstack\.com|wufoo\.com|cognitoforms\.com|tally\.so|hsforms\.|forms\.office\.com|forms\.microsoft\.com|surveymonkey\.|surveycake\.com|filmfreeway\.com|entry-forms|survey\.alchemer|fillout\.com|paperform\.co|kizeoforms|framaforms|culture\.gouv\.fr\/.*demarche|demarches-simplifiees\.fr|opencall\.|apply\.)/i;
 const APPLY_TXT = /(apply now|apply here|apply online|apply today|submit (your )?(application|proposal|work|entry)|application form|start (your )?application|^\s*apply\s*$|^\s*submit\s*$|enter now|^\s*register\s*$|postuler|candidater|je candidate|deposer (ma|votre|une) candidature|formulaire|dossier de candidature|s'?inscrire|inscription en ligne|telecharger le dossier)/;
 const APPLY_URL = /\/(apply|application|applications|candidature|candidatures|postuler|submit|submission|submissions|inscription|register|entry|entries|form|formulaire)(\/|\?|#|$|-|\.)/i;
 const BAD_URL = /(facebook\.com\/sharer|twitter\.com\/intent|x\.com\/intent|linkedin\.com\/share|whatsapp|t\.me\/share|pinterest\.com\/pin|\/tag\/|\/category\/|\/author\/|\/feed|wp-login|\/login|\/signin|newsletter|subscribe|mailchimp|\/cart|\/donate|privacy|cookie|\/terms|javascript:|\/help\/|\/support\/|\/faq|zoom\.us|teams\.microsoft|meet\.google|webinar|calendar)/i;
@@ -332,7 +332,7 @@ async function resolveApply(it, html, pageUrl) {
     const CLOSED = /(no longer accepting|not accepting|form is (now )?closed|currently unavailable|this form is closed|closed for submissions|n.accepte plus de reponses|formulaire est ferme)/i;
     if (p && CLOSED.test(p.html)) return null;
     if (FORM_HOSTS.test(u)) { if (p && /(no longer accepting|not accepting (new )?(responses|submissions)|form is (now )?closed|currently unavailable|this form is closed|n.accepte plus de reponses|formulaire est ferme)/.test(norm(strip(p.html.slice(0, 200000))))) return null; return { kind: 'form', url: u, ft: p ? tOf(p.html) : '' }; }
-    if (!p) return null;
+    if (!p) return FORM_HOSTS.test(u) ? { kind: 'form', url: u, ft: '' } : null;
     const f = formIn(p.html, p.url); if (f) { if (FORM_HOSTS.test(f) && f !== u) return judge(f, 0); return { kind: 'form', url: f, ft: tOf(p.html) }; }
     if (depth > 0) for (const c of applyLinks(p.html, p.url).slice(0, 3)) { const r = await judge(c.url, depth - 1); if (r && r.kind !== 'section') return r; }
     const sl = sectionLink(p.html, p.url); if (sl) return { kind: 'section', url: sl };
@@ -341,14 +341,15 @@ async function resolveApply(it, html, pageUrl) {
     return null;
   };
   let best = null;
+  if (FORM_HOSTS.test(it.link || '') && !BAD_URL.test(it.link)) { const r = await judge(it.link.trim(), 0); if (r) best = r; }
   const own = formIn(html, pageUrl); if (own) best = FORM_HOSTS.test(own) ? await judge(own, 0) : { kind: 'form', url: own, ft: tOf(html) };
   if (!best) for (const c of applyLinks(html, pageUrl).slice(0, 3)) { const r = await judge(c.url, 1); if (r && (!best || best.kind === 'section')) best = r; if (best && best.kind !== 'section') break; }
   // site relais (On the Move…) : on va sur le site de l'organisateur
-  if (!best && it._dedic) {
+  if (!best || best.kind === 'section') {
     const host = (() => { try { return new URL(pageUrl).host.replace(/^www\./, ''); } catch { return ''; } })();
     const re = /<a\b[^>]*href\s*=\s*["']?(https?:\/\/[^"' >]+)["']?[^>]*>([\s\S]*?)<\/a>/gi; let m;
     while ((m = re.exec(html))) { let u; try { u = new URL(m[1].replace(/&amp;/g, '&')); } catch { continue; } if (u.host.replace(/^www\./, '') === host || BAD_URL.test(u.href) || /(facebook|instagram|twitter|x\.com|linkedin|youtube|tiktok|whatsapp|t\.me|pinterest|google|feedburner|wordpress|gravatar)/i.test(u.host)) continue;
-      const t = norm(strip(m[2])); if (/(more info|more information|plus d'?info|official|site officiel|details|apply|postuler|candidat|call|appel|website|site web|guidelines)/.test(t)) { const r = await judge(u.href, 1); if (r) { best = r; break; } } }
+      const t = norm(strip(m[2])); if (/(more info|more information|plus d'?info|official|site officiel|details|apply|postuler|candidat|call|appel|website|site web|guidelines|open call|read more about|en savoir plus sur|full details)/.test(t)) { const r = await judge(u.href, 1); if (r && (!best || r.kind !== 'section')) { best = r; break; } } }
   }
   if (!best && /artrabbit/i.test(it.src || '') && it.link) { const r = await judge(it.link, 1); if (r) best = r; }
   if (!best || best.kind === 'section') { const sl = sectionLink(html, pageUrl); if (sl && !best) best = { kind: 'section', url: sl }; }
@@ -368,6 +369,7 @@ async function verifyCalls(list) {
   const q = calls.slice(); let opened = 0, past = 0, closed = 0, nodl = 0, kept = 0;
   await Promise.all(Array.from({ length: 4 }, async () => {
     while (q.length) { const it = q.shift(); let txt = it._t || '';
+      it.link = String(it.link || '').trim();
       try { let real = it.link; try { real = await gnReal(it.link); if (real !== it.link) it.link = real; } catch {}
         const page = await fetchT(real, { headers: { accept: 'text/html,application/xhtml+xml,*/*;q=0.8' } }, 15000); opened++; it._pg = 'lue ' + Math.round(page.text.length / 1000) + ' ko';
         const body = page.text.slice(0, 400000).replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<nav[\s\S]*?<\/nav>|<footer[\s\S]*?<\/footer>/gi, ' ');
@@ -455,6 +457,7 @@ async function main() {
   const byCat = c => kept.filter(k => k.cat === c);
   const world = new Set(byCat('Art mondial').slice(12));
   const final = [...new Set([...byCat('Appels à candidatures').slice(0, 30), ...byCat('Vernissages locaux').slice(0, 10), ...kept.filter(k => !world.has(k))])].slice(0, MAX_ITEMS);
+  { const seenL = new Set(); for (let i = final.length - 1; i >= 0; i--) { const k = (final[i].link || '').trim().replace(/[#?].*$/, '').replace(/\/$/, '') + '|' + norm(final[i].title).slice(0, 40); if (seenL.has(k)) final.splice(i, 1); else seenL.add(k); } }
 
   try { await enrichImages(final, previous); } catch (e) { console.warn('Images : étape ignorée', e.message); }
   if (!final.length && previous.length) { console.warn('Aucune nouvelle donnée : on garde le fichier précédent.'); return; }
