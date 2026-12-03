@@ -901,7 +901,9 @@
    "img": "https://static.wixstatic.com/media/0ced3f_2edc35ec4a2c491c906df0cf1460ed97~mv2.jpg/v1/fill/w_1240,h_441,al_c/0ced3f_2edc35ec4a2c491c906df0cf1460ed97~mv2.jpg",
    "ts": 1796318257194,
    "auto": 1,
-   "_score": 13.4
+   "_score": 13.4,
+   "resume": "L'invitation concerne des architectes, studios d'architecture et artistes travaillant dans ce domaine pour un installation pop-up au St. Regis Venice du mai à novembre 2027. L'Artelier, en collaboration avec le St. Regis Venice, organise cette opportunité. Les candidatures sont ouvertes jusqu'au 5 janvier 2027.",
+   "titreFr": "Appel à candidatures pour installation architecturale à Venise"
   },
   {
    "id": "auto_1m2qnb2",
@@ -1019,7 +1021,9 @@
    "img": "https://media.beauxarts.com/uploads/2026/11/niki-de-saint-phalle-1903-2002-img_95751-1300x696.jpeg",
    "ts": 1796318123000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "Cette sélection d'œuvres d'art proposées sur Catawiki inclut un tableau de Auguste Chabaud, une gravure de Niki de Saint Phalle et des œuvres de Jérôme Mesnager. Ces artistes, dont les styles varient de la peinture à l'art urbain, sont à découvrir juste avant Noël.",
+   "titreFr": "Pépites d'art à acquérir en ligne"
   },
   {
    "id": "auto_i86i4j",
@@ -1038,7 +1042,9 @@
    "img": "https://www.artnews.com/wp-content/uploads/2026/12/split-image-1000-6.jpg?w=1000",
    "ts": 1796303591000,
    "auto": 1,
-   "_score": 8
+   "_score": 8,
+   "resume": "Ibrahim Mahama, artiste ghanéen, conserve sa première place dans la liste des 100 personnes les plus influentes de l'art mondial. Cette année, il est accompagné par d'autres artistes comme Arthur Jafa et Theaster Gates. La liste inclut également des curateurs et des mécènes. Mahama prépare une exposition importante à Paris, bien que son travail se centre principalement en Guinée Équatoriale.",
+   "titreFr": "Ibrahim Mahama conserve sa place de leader"
   },
   {
    "id": "auto_14ykwfg",
@@ -1057,7 +1063,9 @@
    "img": "https://cdn.sanity.io/images/cxgd3urn/production/215f031ac0550b4f1d0cb126ee4d424c502928cb-5731x4236.jpg?rect=0,399,5731,3439&w=1200&h=720&q=85&fit=crop&auto=format",
    "ts": 1796294877000,
    "auto": 1,
-   "_score": 7.9
+   "_score": 7.9,
+   "resume": "Strauss & Co, une maison d'enchères africaine, lancera des ventes internationales à Londres en 2027. Cette initiative répond à un marché en évolution et permet de réduire les coûts de transport. Les œuvres seront cataloguées et stockées à Londres avant d'être vendues en ligne. Cette stratégie vise à attirer des vendeurs internationaux, notamment du Royaume-Uni, et à rendre les opérations plus efficaces. Les ventes seront menées en GBP et supervées par une représentante à Londres.",
+   "titreFr": "Strauss & Co lance des ventes aux enchères à Londres"
   },
   {
    "id": "auto_1fb5ime",
@@ -1097,7 +1105,9 @@
    "auto": 1,
    "apply": "https://docs.google.com/forms/d/e/1FAIpQLSfrvaiY8VtvVeYa-heat4Bz3tUB7hIkIKRig7FjOgi7m5ks_g/viewform",
    "applyKind": "form",
-   "_score": 14.8
+   "_score": 14.8,
+   "resume": "L'association Printemps des Artistes organise sa 20e édition du 28 mai au 6 juin 2027 à Istanbul. Ouvert aux artistes, le thème « Entre deux rives » est librement interprété. 500 visiteurs et 87 œuvres ont été accueillis l'année dernière. Les candidatures sont acceptées jusqu'au 5 janvier 2027, avec les résultats annoncés le 5 février 2027. Postulez en cliquant sur le lien fourni.",
+   "titreFr": "Appel à candidatures Printemps des Artistes 2027"
   },
   {
    "id": "auto_emjf8g",
@@ -1116,7 +1126,9 @@
    "img": "https://www.initaly.it/api/copertina/en/a-treviso-larte-africana-contemporanea-in-mostra-a-santa-caterina-45672?f=16x9&v=x9rmyl&w=1200",
    "ts": 1796275585000,
    "auto": 1,
-   "_score": 7.9
+   "_score": 7.9,
+   "resume": "L'exposition 'The Matter of Dreams: Roots of Contemporary African Art' se tient au Santa Caterina Museum à Treviso jusqu'au 15 janvier 2027. Elle présente plus de 120 œuvres d'artistes africains de 10 pays, créées entre les années 1970 et 1990. L'exposition explore comment les techniques et matériaux traditionnels sont réinventés pour exprimer des idées contemporaines. Elle rend hommage à Sarenco et Enrico Mascelloni pour leur travail d'introduction des artistes africains en Italie depuis les années 1980. Pour plus d'informations, visitez le site museicivicitreviso.it.",
+   "titreFr": "Exposition d'art contemporain africain à Treviso"
   },
   {
    "id": "auto_1tpkybw",
