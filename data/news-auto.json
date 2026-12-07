@@ -979,7 +979,9 @@
    "img": "https://www.artnews.com/wp-content/uploads/2026/12/65bfb0eead4984d0759d29c0_ABOUT-omrrio.jpg?w=400",
    "ts": 1796655928000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "OMR, une galerie d'art contemporain mexicaine, déménage à Atlantis à San Miguel Chapultepec en février. Le nouvel espace, ouvert pendant Zona Maco, occupe les deux premiers étages de l'immeuble rénové. Atlantis, un ancien laboratoire pharmaceutique, propose aussi des espaces d'exposition supplémentaires, un café et des studios. Cette nouvelle installation renforce la scène artistique locale.",
+   "titreFr": "OMR se réinstalle à Atlantis à San Miguel Chapultepec"
   },
   {
    "id": "auto_m10e7n",
@@ -998,7 +1000,9 @@
    "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2025/12/cdadec25_tabouret_detail-16-marten-elder-adagp-paris-2025-tt-width-653-height-694-fill-0-crop-0-bgcolor-eeeeee.jpeg",
    "ts": 1796642809000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "Six nouveaux vitraux créés par Claire Tabouret et l’Atelier Simon-Marq ont été installés à Notre-Dame de Paris en 2026. Ces œuvres, consacrées à la Pentecôte, enrichissent le patrimoine artistique de la cathédrale et symbolisent l’Esprit Saint. Le projet, financé par l’État, a été lancé en 2024 après cinq années de restauration. Ils apportent un « supplément de sens et de beauté » à l’édifice.",
+   "titreFr": "Les vitraux de Claire Tabouret à Notre-Dame de Paris"
   },
   {
    "id": "auto_1p215qi",
@@ -1019,7 +1023,9 @@
    "auto": 1,
    "apply": "https://forms.gle/wLCzL61hC193BH8U9",
    "applyKind": "form",
-   "_score": 18.3
+   "_score": 18.3,
+   "resume": "Le programme Transforming Trash propose des résidences artistiques pour créer des œuvres à partir de matériaux recyclés. Organisé par Olmsted County Environmental Resources, il accueille deux artistes internationaux pour un mois à Rochester, Minnesota, de mai à septembre 2027. Des bourses et des matériaux sont offerts, avec une exposition et une activité communautaire. La date limite est le 31 décembre 2026.",
+   "titreFr": "Residence Artiste pour transformer les déchets"
   },
   {
    "id": "auto_nl462v",
