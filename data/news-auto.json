@@ -960,7 +960,9 @@
    "auto": 1,
    "apply": "https://form.jotform.com/263352052121039",
    "applyKind": "form",
-   "_score": 13.1
+   "_score": 13.1,
+   "resume": "Sidekick est une résidence pour duos d'artistes, un artiste de danse et un autre de tout autre domaine. Organisée par Shotput et Cove Park, elle se déroulera du 22 au 28 mars 2027 à Cove Park. Les artistes retenus bénéficieront d'une bourse et d'une résidence. Les candidatures sont ouvertes jusqu'au 15 janvier 2027.",
+   "titreFr": "Residence Sidekick 2027 à Cove Park"
   },
   {
    "id": "auto_olahbi",
@@ -979,7 +981,9 @@
    "img": "https://www.artnews.com/wp-content/uploads/2026/12/Mario-Garcia-Torres-3.jpg?w=400",
    "ts": 1796678342000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "Catherine Petitgas, collectionneuse de l'art latino-américain, a lancé la première biennale internationale du Mexique à Mérida, en Yucatán. Elle a choisi ce lieu après avoir travaillé avec des étudiants en art local. La biennale, dirigée par l'artiste Abraham Cruzvillegas, se déroulera pour la première fois en 2026. Cette initiative vise à accroître la reconnaissance internationale de l'art mexicain.",
+   "titreFr": "Catherine Petitgas crée la première biennale internationale du Mexique"
   },
   {
    "id": "auto_d56lq8",
@@ -1000,7 +1004,9 @@
    "auto": 1,
    "apply": "https://www.academiedesbeauxarts.fr/appel-projets-residences-dartistes-de-la-villa-dufraine#:~:text=se%20Docquiert%20%2C%20correspondante%20de",
    "applyKind": "section",
-   "_score": 10.4
+   "_score": 10.4,
+   "resume": "L'Académie des beaux-arts propose une résidence d'artistes à la Villa Dufraine du 1er avril au 30 novembre 2027. Huit artistes et un curateur sont sélectionnés chaque année pour un soutien financier et technique. Les candidatures sont ouvertes du 7 décembre 2026 au 15 janvier 2027 et doivent être déposées sur la plateforme dédiée.",
+   "titreFr": "Appel à projets Villa Dufraine 2027"
   },
   {
    "id": "auto_1sxu4cg",
@@ -1040,7 +1046,9 @@
    "auto": 1,
    "apply": "https://fellowship.sites.openaifoundation.org/apply#:~:text=How%20to%20apply",
    "applyKind": "section",
-   "_score": 20.9
+   "_score": 20.9,
+   "resume": "La OpenAI Foundation Fellowship 2027 offre un bourse de deux ans à des ingénieurs AI pour travailler dans des ONG. Ouverte aux ingénieurs avec deux ans d'expérience, elle propose un salaire, un mentorat et des opportunités de collaboration. Les candidats doivent postuler avant le 6 janvier 2027.",
+   "titreFr": "Bourse OpenAI Foundation Fellowship 2027"
   },
   {
    "id": "auto_1p215qi",
@@ -1082,7 +1090,9 @@
    "img": "",
    "ts": 1796639640000,
    "auto": 1,
-   "_score": 7.8
+   "_score": 7.8,
+   "resume": "L'exposition 'Toppato par la Teranga' au Musée Théodore Monod d'art africain explore l'accueil et le soin. Sokhna Diaw, une entrepreneur sénégalaise, rassemble des objets du quotidien, des photos anciennes et des créations contemporaines. Le parcours évoque les gestes traditionnels d'accueil, tels que l'offre d'eau et les salutations. L'exposition vise à préserver et magnifier la teranga, soulignant sa pertinence dans la société moderne. Des artistes et designers participent, mettant en valeur l'hospitalité dans différents pays africains. Le parcours se termine sur la question du soin accordé aux enfants dans la rue.",
+   "titreFr": "Exposition sur la teranga au musée de Dakar"
   },
   {
    "id": "auto_5eouxc",
@@ -1204,7 +1214,9 @@
    "img": "https://www.leral.net/photo/art/grande/98897783-69058850.jpg?v=1796516995",
    "ts": 1796516760000,
    "auto": 1,
-   "_score": 7.5
+   "_score": 7.5,
+   "resume": "L'exposition 'Lou Taax' à Dak’Art 2026 met en valeur l'art, l'artisanat et le patrimoine africain. Organisée par la ministre Mame Coumba Diop, elle souligne la collaboration entre tradition et modernité. Commise par Bayz Amady Fall, elle présente les créations du collectif Waa Keur Design et valorise le patrimoine sénégalais. La participation du Cameroun renforce la dimension panafricaine de l'événement.",
+   "titreFr": "Exposition Lou Taax à Dak’Art 2026"
   },
   {
    "id": "auto_1j0uuw6",
