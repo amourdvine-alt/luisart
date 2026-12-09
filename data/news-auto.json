@@ -1000,7 +1000,9 @@
    "img": "https://www.artnews.com/wp-content/uploads/2026/12/GettyImages-2308287425.jpg?w=1024",
    "ts": 1796763015000,
    "auto": 1,
-   "_score": 8
+   "_score": 8,
+   "resume": "Le président sud-africain Cyril Ramaphosa a annoncé lors d'un gala à Midrand qu'il souhaite rapatrier les objets et restes coloniaux. Ces biens, dont la plupart se trouvent en Europe, ont été pillés lors de l'ère coloniale. Cette annonce intervient le jour de l'Abolition de l'esclavage. Les artistes devraient noter cette initiative pour le retour des œuvres d'art et des objets sacrés.",
+   "titreFr": "Ramaphosa promet de rapatrier les objets et restes coloniaux"
   },
   {
    "id": "auto_j66tjo",
@@ -1019,7 +1021,9 @@
    "img": "https://www.lequotidiendelart.com/shared/article-image/58674.jpg",
    "ts": 1796757960000,
    "auto": 1,
-   "_score": 7.9
+   "_score": 7.9,
+   "resume": "La 16e Biennale de Dakar, ou Dak'Art, prévue en 2026, est dirigée par Morad Montazami et met l'accent sur l'antifragilité, une notion inspirée de Nassim Nicholas Taleb. Cette édition, qui se déroulera du 19 novembre au 19 décembre 2026, présente 54 artistes dans l'ancien palais de justice du Cap Manuel. Le concept vise à renforcer les artistes face aux défis, plutôt que de simplement résister. Cette approche exige une méthode horizontale avec de nombreux retours en arrière. L'organisation, malgré des contraintes de temps et de financements, est considérée comme audacieuse et suscite des spéculations dans l'écosystème artistique africain.",
+   "titreFr": "Biennale de Dakar 2026 : le pari de l'antifragilité"
   },
   {
    "id": "auto_1rgbk5m",
@@ -1559,7 +1563,9 @@
    "img": "",
    "ts": 1796203009000,
    "auto": 1,
-   "_score": 6.3
+   "_score": 6.3,
+   "resume": "Le ministre Bacary Sarr a visité l’ancien Palais de justice de Dakar pour l’exposition Dak’Art 2026. Il a salué la créativité des artistes et le thème « (Anti) fragilité ». Sarr a souligné l’importance des œuvres artistiques pour aborder les défis contemporains. Il a appelé les autorités à soutenir davantage la création artistique.",
+   "titreFr": "Bacary Sarr félicite les artistes à Dak’Art 2026"
   },
   {
    "id": "auto_r5b7oh",
