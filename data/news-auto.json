@@ -497,7 +497,9 @@
    "auto": 1,
    "apply": "https://proudlyharingey.com/stories/open-call-for-london-based-latine-artist#:~:text=Apply%20by",
    "applyKind": "section",
-   "_score": 14.7
+   "_score": 14.7,
+   "resume": "L'ArtRabbit recherche un artiste latine basé à Londres pour une recherche et développement sur l'archive Save Latin Village. Le projet vise à préserver l'identité des communautés londoniennes. L'artiste doit proposer une idée créative d'ici le 5 février 2027. Ouvert à tous les disciplines artistiques, avec une priorité pour les résidents de Haringey. Candidature par email avant le 16 décembre 2026.",
+   "titreFr": "Appel à candidatures pour le Save Latin Village Archive"
   },
   {
    "id": "auto_1yiyqih",
@@ -650,7 +652,9 @@
    "auto": 1,
    "apply": "https://forms.office.com/Pages/ResponsePage.aspx?id=x9UJ9qEuwEyrU4Os1xwfAI-HQAMsFOZCoTzG4wXDXTpUNUNRWVRITDJQRUNMRUROU1ZRRkxPSUZIMy4u",
    "applyKind": "form",
-   "_score": 14.5
+   "_score": 14.5,
+   "resume": "Choreodrome est un programme de résidence annuel de The Place visant à soutenir les artistes expérimentés dans le développement de leurs œuvres chorégraphiques. Ouvert aux artistes qui n'ont pas encore travaillé à The Place, cette initiative propose un environnement créatif pendant l'été avec des opportunités de rencontres. Les candidatures sont acceptées jusqu'au 20 janvier 2027.",
+   "titreFr": "Appel à candidatures pour Choreodrome 2027"
   },
   {
    "id": "auto_1uer9fo",
@@ -669,7 +673,9 @@
    "img": "https://www.re-printmakers.com/custom_images/1200x630c/usr/images/pages/mainImage/items/c6/c6fa9ca7591e474aaa66e2ed5bffefb1/gwen-may-award-square-2024.jpg",
    "ts": 1796881362213,
    "auto": 1,
-   "_score": 14.2
+   "_score": 14.2,
+   "resume": "Le Royal Society of Printmakers organise le Prix Gwen May 2027, offrant deux bourses de 1000 £ et une membership de deux ans. Ouvert aux diplômés en printmaking de 2026, sans soumissions textiles. Six œuvres en jpeg sont requises. Les candidatures sont à déposer en ligne avant le 29 janvier 2027.",
+   "titreFr": "Prix Gwen May 2027"
   },
   {
    "id": "auto_1ln81y7",
@@ -780,7 +786,9 @@
    "auto": 1,
    "apply": "https://docs.google.com/forms/d/e/1FAIpQLSdLu0KPhscR2MTVjQhsfViom_f3Glrng7LmJeTPNvspyquLFQ/viewform?usp=header",
    "applyKind": "form",
-   "_score": 13.9
+   "_score": 13.9,
+   "resume": "Le concours de poster pour l'Edinburgh Tartan Parade 2027 est organisé par Tartan. Ouvert aux jeunes artistes de 12 à 16 ans résidant en Écosse, il offre £250 de bons d'achat d'art et l'utilisation de l'œuvre dans le poster officiel. Les candidatures doivent être soumises avant le 2 janvier 2027.",
+   "titreFr": "Concours de poster pour l'Edinburgh Tartan Parade 2027"
   },
   {
    "id": "auto_11x0xzs",
@@ -1021,7 +1029,9 @@
    "auto": 1,
    "apply": "mailto:white@rabbit.gallery?subject=Open%20Call%3A%20White%20Rabbit%20Gallery%202027",
    "applyKind": "mail",
-   "_score": 13.5
+   "_score": 13.5,
+   "resume": "White Rabbit Gallery propose des expositions aux artistes et curateurs en Finlande. Il n'y a pas de thème ni de date limite. Les expositions sont gratuites et bénéficient de publicité, d'un vernissage, de documentation photographique et de personnel pendant les heures d'ouverture. Les artistes doivent soumettre un portfolio et une proposition d'exposition. Les frais de transport peuvent être couverts par le galeriste. Postulez en ligne via leur site ou leur réseau social avant le 31 mai 2027.",
+   "titreFr": "Exposition à White Rabbit Gallery en Finlande"
   },
   {
    "id": "auto_mixegf",
