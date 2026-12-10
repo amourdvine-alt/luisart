@@ -1065,7 +1065,9 @@
    "img": "https://media.beauxarts.com/uploads/2026/12/unedahomeens_champ_de_mars-dahomeens_champ_de_mars-1-1300x975.jpg",
    "ts": 1796893215000,
    "auto": 1,
-   "_score": 8.4
+   "_score": 8.4,
+   "resume": "Roméo Mivekannin expose au musée du Quai Branly ses œuvres sur l'héritage colonial, notamment des expositions ethnographiques. Originaire du Bénin, il utilise des volières symboliques et des toiles pour montrer la violence coloniale. L'exposition, intitulée 'Violence silencieuse', se tient du 10 novembre 2026 au 4 avril 2027.",
+   "titreFr": "Exposition de Roméo Mivekannin au Quai Branly"
   },
   {
    "id": "auto_1wdgewf",
@@ -1187,7 +1189,9 @@
    "img": "https://www.sikafinance.com/i/info/x/BRVMC0_89ea40dc-e812-40f9-9657-df291c521dce_x.jpg",
    "ts": 1796864707000,
    "auto": 1,
-   "_score": 15.8
+   "_score": 15.8,
+   "resume": "La Maison de l'Art de Grand-Bassam, ouverte en 2022, a accueilli près de 12 000 visiteurs au cours de sa première année. Cette structure, portée par la Fondation Société Générale Côte d'Ivoire, propose des expositions et des ateliers pour promouvoir l'art contemporain ivoirien et africain. Elle a célébré son premier anniversaire en octobre 2026 avec deux expositions sur l'héritage historique et la création contemporaine. L'objectif est de faire de l'art un domaine accessible à tous, en particulier aux jeunes.",
+   "titreFr": "Maison de l'Art de Grand-Bassam attire 12 000 visiteurs en un an"
   },
   {
    "id": "auto_r9lmio",
