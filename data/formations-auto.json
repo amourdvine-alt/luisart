@@ -1,32 +1,6 @@
 {
- "updated": 1796660058799,
+ "updated": 1796933471196,
  "items": [
-  {
-   "t": "Formation en photographie à Abidjan: Un expert lance une initiative pour amateurs et professionnels",
-   "d": "La cérémonie de lancement d",
-   "src": "Abidjan.net News",
-   "site": "https://news.abidjan.net",
-   "url": "https://news.abidjan.net/articles/733679/formation-en-photographie-a-abidjan-un-expert-lance-une-initiative-pour-amateurs-et-professionnels",
-   "lang": "fr",
-   "free": false,
-   "ty": "article",
-   "cat": "En Côte d’Ivoire",
-   "img": "https://media-files.abidjan.net/photo/celebration-de-la-journee-mondiale-de-la-photographie-a-l-insaac_m9sfpmgm2om.jpg",
-   "ci": true
-  },
-  {
-   "t": "Web Zone : Raimiti Ravello lance des cours de peinture en ligne",
-   "d": "Plus besoin d’attendre un vernissage pour découvrir les oeuvres de nos artistes préférés. Aujourd’hui, l’art sort des galeries et se montre sur la Toile. Au fenua, on connait tous ou presque les oeuvres du peintre Raimiti Ravello, petit-fils de François Ravello, également artiste. Mais c’est principalement grâce aux réseaux sociaux que le plus jeune s’est […]",
-   "src": "TNTV News - Tahiti Nui Télévision",
-   "site": "https://www.tntvnews.pf",
-   "url": "https://www.tntvnews.pf/polynesie/culture/web-zone-raimiti-ravello-lance-des-cours-de-peinture-en-ligne/",
-   "lang": "fr",
-   "free": false,
-   "ty": "article",
-   "cat": "Techniques et pratique",
-   "img": "https://www.tntvnews.pf/tntv/wp-content/uploads/Raimiti.jpg",
-   "ci": false
-  },
   {
    "t": "Quels sont les meilleurs sites et applications pour apprendre le dessin ?",
    "d": "Apprendre le dessin est désormais accessible à tous grâce à internet et aux applications mobiles. Ces plateformes offrent des ressources variées des tutoriels pour débutants aux techniques avancées.",
@@ -64,19 +38,6 @@
    "ty": "article",
    "cat": "Techniques et pratique",
    "img": "https://www.cartooningforpeace.org/wp-content/uploads/2023/07/CartooningforPeace176884-scaled.jpg",
-   "ci": false
-  },
-  {
-   "t": "Découvrir et se former à SketchUp Free 2022 - Cours en vidéo",
-   "d": "Vous ne le saviez peut-être pas, mais SketchUp, le célèbre logiciel de modélisation 3D dispose d",
-   "src": "Thot Cursus",
-   "site": "https://cursus.edu",
-   "url": "https://cursus.edu/fr/25598/decouvrir-et-se-former-a-sketchup-free-2022-cours-en-video",
-   "lang": "fr",
-   "free": false,
-   "ty": "article",
-   "cat": "Techniques et pratique",
-   "img": "https://cursus.edu/storage/thumbnails/pB3apCptjrBSQtWOOyEFv6mGttp1Qj6jRlJRAK2u.jpeg",
    "ci": false
   },
   {
@@ -222,16 +183,28 @@
    "ci": false
   },
   {
+   "t": "Des MOOC gratuits sur l’histoire de l’art",
+   "d": "S’il est synonyme de nombreuses contraintes, le confinement constitue néanmoins pour beaucoup un moyen d’élargir sa culture. Plusieurs initiatives en ce sens émergent actuellement, comme les cours d’art en ligne, gratuits et accessibles à tous ceux qui le souhaitent.",
+   "src": "L'Info Durable",
+   "site": "https://www.linfodurable.fr",
+   "url": "https://www.linfodurable.fr/culture/des-mooc-gratuits-sur-lhistoire-de-lart-17734",
+   "lang": "fr",
+   "free": false,
+   "ty": "cours",
+   "cat": "Histoire de l’art",
+   "img": "https://www.linfodurable.fr/sites/linfodurable/files/styles/share/public/2020-04/shutterstock_258726044.jpg?itok=KyUopLSA",
+   "ci": false
+  },
+  {
    "t": "Petit guide des cours d’histoire de l’art à suivre au musée (ou depuis votre canapé)",
-   "d": "Pour retourner sur les bancs de l’école, plus besoin de s’inscrire à l’université. Depuis quelques années, les musées proposent un nouveau genre de loisir culturel : des cours d’histoire de l’art ou d’arts plastiques ouverts à tous, en cycles ou à la carte, et dans toute la France, pour apprendre en toute décontraction. Tentés ? Voici 7 programmes à tester dès maintenant. Sortez vos cahiers !",
-   "src": "Beaux Arts",
+   "d": "",
+   "src": "www.beauxarts.com",
    "site": "https://www.beauxarts.com",
-   "url": "https://www.beauxarts.com/lifestyle/quand-les-musees-font-cours-5-programmes-a-ne-pas-secher/",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeDdfZ2Q2ZUVFVlR2STRMYmNZX2ZmLVBRZ2JFcFhvdlhFdTdnX2tjQm1MbXVoS243ZnB5T2NQa0tCWnNXSGExU1VtMmhPZ3BpcjRnS2NQY1hIS2NOUUdMa3VEdVo5eEozanFVS1VYb1JnZTFFTnBVald4NXVUTzNEc3huSGQycTRmQ0pyUlNuRFh5dGJmOTdNVA?oc=5",
    "lang": "fr",
    "free": false,
    "ty": "article",
    "cat": "Histoire de l’art",
-   "img": "https://media.beauxarts.com/uploads/2018/11/175299-1300x852.jpg",
    "ci": false
   },
   {
@@ -245,6 +218,19 @@
    "ty": "article",
    "cat": "Histoire de l’art",
    "img": "https://media.beauxarts.com/uploads/2017/11/capture-decran-2017-11-08-a-10.59.30.jpg",
+   "ci": false
+  },
+  {
+   "t": "Profitez des vacances pour réviser vos bases en histoire de l’art grâce au MOOC d’orange",
+   "d": "Après le succès de ses précédentes éditions réalisées en partenariat avec des institutions culturelles de renom, Orange renouvelle son partenariat avec le Grand Palais et lance son 6e MOOC : « Une brève histoire de l’art ». Un voyage passionnant au fil des époques et des styles, depuis la Renaissance jusqu’au XXe siècle, pour apprendre et parfaire vos connaissances en Histoires de l’art tout en y prenant du plaisir.",
+   "src": "Beaux Arts",
+   "site": "https://www.beauxarts.com",
+   "url": "https://www.beauxarts.com/lifestyle/profitez-des-vacances-pour-reviser-vos-bases-en-histoire-de-lart-grace-au-mooc-dorange/",
+   "lang": "fr",
+   "free": false,
+   "ty": "cours",
+   "cat": "Histoire de l’art",
+   "img": "https://media.beauxarts.com/uploads/2017/07/unnamed-e1499433963263-1-1.jpg",
    "ci": false
   },
   {
@@ -314,15 +300,14 @@
   },
   {
    "t": "Who Gets Remembered in Art History? New Free Online Course Explores Women Who Shaped Indonesian Art",
-   "d": "Co-developed by National Gallery Singapore and independent curator Alia Swastika, the course foregrounds women’s contributions to Indonesian art.",
+   "d": "",
    "src": "Hyperallergic",
    "site": "https://hyperallergic.com",
-   "url": "https://hyperallergic.com/who-gets-remembered-in-art-history-new-free-online-course-explores-women-who-shaped-indonesian-art/",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUHlkcWEwTkdkNDJtQ2gwQ1pBbFdZUHpBbFpxZURrODNGZDdVMnFSbi1CMmo5UEM5dXFHZmd2bkpOMmRjYzFhbGxVb0ZCZWtWeFFJcnMtMnhPU1FsQ0s3QUN6WldhV1VOT0FaRUZPMk5UQlhOdlByVkNWZmR3Y1E4Ql8xYndBcmdaQVQ0ejhQeDZUUFJMRFRJNGNHQTRiQ3RrUEZnS1QySUlyemgzMWcyX1JLbVNocVREVVIxdkdvZ3NtelU?oc=5",
    "lang": "en",
    "free": false,
    "ty": "article",
    "cat": "Histoire de l’art",
-   "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/11/Header-Image.jpg",
    "ci": false
   },
   {
@@ -391,19 +376,6 @@
    "ci": false
   },
   {
-   "t": "JC Pieri Formation, se former en ligne au métier de photographe et/ou de vidéaste",
-   "d": "JC Pieri met à profit ses voyages dans le monde entier pour compléter sa formation en ligne photos et vidéos, et former au métier de photographe et/ou de vidéaste",
-   "src": "Les Adresses Incontournables",
-   "site": "https://www.marieclaire.fr",
-   "url": "https://www.marieclaire.fr/adresses-incontournables/jc-pieri-formation/",
-   "lang": "fr",
-   "free": false,
-   "ty": "article",
-   "cat": "Photographie",
-   "img": "https://www.marieclaire.fr/adresses-incontournables/wp-content/uploads/sunday1.jpeg",
-   "ci": false
-  },
-  {
    "t": "Appel à candidatures : masterclass de photographie par Aida Muluneh",
    "d": "La photographe éthiopienne Aida Muluneh organise du 5 septembre au 4 octobre 2020, une masterclass de photographie à Abidjan (Côte d'Ivoire). Les personnes qui souhaitent y participer peuvent à présent...",
    "src": "Music In Africa",
@@ -430,17 +402,29 @@
    "ci": false
   },
   {
+   "t": "« Une brève histoire de la photographie » : un MOOC gratuit sur la photo",
+   "d": "La Rmn-Grand Palais et la Fondation Orange s'associent à l'occasion d'un 4ème MOOC dédié à la photographie. Les inscriptions sont ouvertes.",
+   "src": "Fisheye Magazine",
+   "site": "https://fisheyemagazine.fr",
+   "url": "https://fisheyemagazine.fr/article/une-breve-histoire-de-la-photographie-un-mooc-gratuit-sur-la-photo/",
+   "lang": "fr",
+   "free": false,
+   "ty": "cours",
+   "cat": "Photographie",
+   "img": "https://fisheyemagazine.fr//wp-content/uploads/import/2018/10/une-breve-histoire-de-la-photographie-un-mooc-gratuit-sur-la-photo-1024x576.png",
+   "ci": false
+  },
+  {
    "t": "Photographie : COVERAGE organise un atelier de formation",
-   "d": "Samedi 31 août 2013. Bingerville. La structure COVERAGE dirigée par le photographe professionnel, Thierry Gouégnon a organisé un atelier de formation en photographie (Worhshop) à l’attention de férus de ce métier.",
+   "d": "",
    "src": "Abidjan.net News",
    "site": "https://news.abidjan.net",
-   "url": "https://news.abidjan.net/photos/150018-photographie-coverage-organise-un-atelier-de-formation",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeWRISUdhS05XN2MxNGlxN2ItUWpWVFg0WS1peXhrcUVVZjZHMkM5RDk2SUcxelNaWUM4NHFlUkVPd2xwbUJKd00yTXNmSDJmd1VTdjAxZUhEa3VaT3ktS1NCMjNmWk5QdmtTVUVBUXNDaGtHVzNFcjFINVZMWW0wbjk1Mm4wenl6N0RnUndZRkQ5M0UtMFFNeA?oc=5",
    "lang": "fr",
    "free": false,
    "ty": "article",
    "cat": "Photographie",
-   "img": "https://media-files.abidjan.net/photo/Thierrygouegnon-0010.jpg",
-   "ci": true
+   "ci": false
   },
   {
    "t": "À Lamballe, la reprise des cours aura lieu le 14 septembre à l’école d’arts plastiques Art’L",
@@ -459,12 +443,11 @@
    "d": "Comment bien choisir son école supérieure d’art en France, Belgique et Suisse et comment se porter candidat ? Toutes les réponses dans ce guide pratique devenu un outil de référence, constamment remis à jour par la rédaction du Journal des Arts.",
    "src": "Le Journal Des Arts",
    "site": "https://www.lejournaldesarts.fr",
-   "url": "https://www.lejournaldesarts.fr/campus/le-guide-des-ecoles-dart-2026-128082",
+   "url": "https://www.lejournaldesarts.fr/campus/le-guide-des-ecoles-dart-2027-128082",
    "lang": "fr",
    "free": false,
    "ty": "article",
    "cat": "Autres formations",
-   "img": "https://www.lejournaldesarts.fr/sites/lejournaldesarts/files/2024-02/seance-photo-a-l-ecole-nationale-superieure-des-arts-decoratifs-ensad-de-paris-copyright-photo-beryl-libault-ensad.jpg",
    "ci": false
   },
   {
@@ -482,15 +465,14 @@
   },
   {
    "t": "Le MOOC sur l’art autochtone s’enrichit",
-   "d": "L’UQAM et le MBAM ajoutent trois webinaires à l’offre de cours en ligne avec des personnalités reconnues en art contemporain autochtone.",
+   "d": "",
    "src": "Actualités UQAM",
    "site": "https://actualites.uqam.ca",
-   "url": "https://actualites.uqam.ca/2024/le-mooc-sur-lart-autochtone-senrichit/",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2MS0wLV92SHQxV0NUWnBJbWxCckJZT21xWWwyTW51bTV3ZWpnUlh0azIwN1NYaXZxcFJMM05BN0UwNk1NOXozME9mRVQzR2RSa3lrZ3pyd054SWpGYWxwQzg5ang2S3duRlF3R1RsbEtTOGg4a05YX1pn?oc=5",
    "lang": "fr",
    "free": false,
-   "ty": "cours",
+   "ty": "article",
    "cat": "Autres formations",
-   "img": "https://actualites.uqam.ca/wp-content/uploads/2024/02/mooc-autochtones.jpg",
    "ci": false
   },
   {
@@ -519,6 +501,18 @@
    "ci": false
   },
   {
+   "t": "École supérieure des Beaux-Arts : L'atelier des talents",
+   "d": "",
+   "src": "El Moudjahid",
+   "site": "https://www.elmoudjahid.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1yclpGQjJXdVhyWGVMTk9ZdVNuX2hrVmFBWldkNFlkczRzZDc2Tm90MVFSR25UcTlEQkp5NkJ2bE5xY244QTk3RGV0WHp1TTZYYk1QQWN5a1lGemlES1FOTHpLRjl5ZUVMVEVWMDJGZGNLczZRU2ZtVWRXTmFwMjRhNmQtTV9zSjh4QzBJN3hKWVJwVVMwWWpQcjNNTGFs?oc=5",
+   "lang": "fr",
+   "free": false,
+   "ty": "article",
+   "cat": "Autres formations",
+   "ci": false
+  },
+  {
    "t": "6 MOOC sur l’art pour s’occuper",
    "d": "Musées en ligne, expositions virtuelles, idées d’activités pour s’occuper seul ou en famille… Les solutions ne manquent pas pour tromper l’ennui et profiter du modeste cadeau d’un maudit virus : le temps. Aujourd’hui, continuez votre exploration artistique avec notre sélection de MOOC.",
    "src": "Connaissance des Arts",
@@ -533,15 +527,14 @@
   },
   {
    "t": "Bankuba Art : l’atelier d’art plastique qui illumine Tambacounda",
-   "d": "Bankuba Art est un atelier d'art plastique qui travaille à partir de matériaux de récupération. Saliou Diop, artiste-plasticien, a choisi sa ville, Tambacounda, pour y installer son projet. Saliou…",
-   "src": "Au Sénégal, le cœur du Sénégal",
+   "d": "",
+   "src": "au-senegal.com",
    "site": "https://www.au-senegal.com",
-   "url": "https://www.au-senegal.com/bankuba-art-l-atelier-d-art-plastique-qui-illumine-tambacounda,14674.html",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc1p0cHN0S01pcC1xWDNpaHJYRWc3YUpsVHpPVjdiU1hKTmZ6UWZxQzJxYTRQVXQtQmQ4dGJVQzBiZDlTcXEyVnFjaTQzanVab0hkdjhGbXFHbC1JMElObHRvQVJGLXZ5VHdfc0VRZXFaZ2xqUkZqNVRjQnVZdkthTGxhVkM5WEpPbkJubUo5MG9rUGxiVjZ2dXNRY20xSnJfcVE?oc=5",
    "lang": "fr",
    "free": false,
    "ty": "article",
    "cat": "Autres formations",
-   "img": "https://www.au-senegal.com/local/cache-vignettes/L716xH376/1fb4450a5d60a8634df1e9867e6003-e5199.jpg",
    "ci": false
   },
   {
@@ -593,20 +586,19 @@
    "free": false,
    "ty": "article",
    "cat": "Autres formations",
-   "img": "https://storage.ghost.io/c/16/43/16435400-f27e-4b41-b5f7-d0c24f5ce4de/content/images/size/w1200/2026/03/AAP_1.png",
+   "img": "https://storage.ghost.io/c/16/43/16435400-f27e-4b41-b5f7-d0c24f5ce4de/content/images/2026/03/AAP_1.png",
    "ci": false
   },
   {
    "t": "The best free online courses of 2025 on art, fashion and design",
-   "d": "Discover the top 5 free MOOC courses of 2025 focused on art, fashion, and design. Take advantage of opportunities offered by prestigious institutions to develop hobbies and acquire new skills.",
+   "d": "",
    "src": "nss magazine",
    "site": "https://www.nssmag.com",
-   "url": "https://www.nssmag.com/en/lifestyle/39406/mooc-best-online-courses-free-art-design-fashion-literature-2025",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZzRCRHI3S3JjeFNlQU9aYVV0bXhfcDRCMEk3WEV6ZUcwTm5FejZlQy1FVlhDUnBHdEh4TmpUUUJZVU1RY1k0YUZKbVNqYnBDMlFZTjRYVmpxZ3VESTJNTXBVYkFraWpHc29md2c2UlRzSzBkVHFNWkxpVDBDNFFTVlVtUkQxZ2U4NzhFeF9Nc3ExakxkZUh5cENuODdXZ2lFYTh5cW9LX3F1QQ?oc=5",
    "lang": "en",
    "free": false,
-   "ty": "cours",
+   "ty": "article",
    "cat": "Autres formations",
-   "img": "https://data2.nssmag.com/images/galleries/41644/corsionline_nssmag_orizzontale.webp",
    "ci": false
   }
  ]
