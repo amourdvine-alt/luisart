@@ -1088,7 +1088,9 @@
    "img": "https://www.amiens.fr/var/ez_website/storage/images/media/files/aac/2026/appel-a-candidature-residence-missions-2028-1/1934170-1-fre-FR/Appel-a-candidature-residence-missions-2028-1_format_original.jpg",
    "ts": 1796995433000,
    "auto": 1,
-   "_score": 12.7
+   "_score": 12.7,
+   "resume": "Amiens Métropole lance un appel à projets pour trois résidences missions d'éducation artistique et culturelle en 2028. Les artistes peuvent candidater autour de deux axes : intergénérationnel et territorial. Chaque résidence dure quatre mois. Les candidatures sont à déposer avant le 25 janvier 2027 à minuit.",
+   "titreFr": "Appel à projets résidences missions éducation artistique"
   },
   {
    "id": "auto_2unndw",
@@ -1147,7 +1149,9 @@
    "auto": 1,
    "apply": "https://princeclausfund.nl/awards-and-programmes/seed-award/2027-call-for-applications#:~:text=igible%20Expenses%20How%20to%20Apply",
    "applyKind": "section",
-   "_score": 19.9
+   "_score": 19.9,
+   "resume": "L'Prince Claus Fund lance un appel à candidatures pour les Prix Prince Claus Seed 2027, offrant 100 bourses de 5 000 EUR à des artistes et praticiens culturels en développement. Les candidats doivent travailler dans des contextes où la liberté artistique est limitée, avoir une pratique innovante et locale, et être dans leur premier à cinq ans de carrière professionnelle. Les candidatures sont acceptées de pays d'Afrique, d'Asie, d'Amérique latine, des Caraïbes, du Moyen-Orient et de l'Europe orientale. La date limite de soumission est le 31 janvier 2027.",
+   "titreFr": "Appel à candidatures pour les Prix Prince Claus Seed 2027"
   },
   {
    "id": "auto_1o63pj2",
