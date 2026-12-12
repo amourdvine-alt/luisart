@@ -1088,7 +1088,9 @@
    "img": "https://actu.rts.sn/wp-content/uploads/2026/12/939605309_1494711062846131_2991131740303690017_n.jpg",
    "ts": 1796995345000,
    "auto": 1,
-   "_score": 7.7
+   "_score": 7.7,
+   "resume": "Le Centre hospitalier national psychiatrique de Thiaroye participe à la Biennale de Dakar avec des œuvres créées par ses patients. Cette exposition, placée sous le thème (Anti)fragilité, met en avant le potentiel artistique des personnes souffrant de troubles psychiques. Elle vise à promouvoir une approche plus humaine de la santé mentale. Les œuvres témoignent de l'expression émotionnelle et de la reconstruction personnelle des patients. Cette initiative questionne les perceptions sociales des troubles psychiques et souligne l'importance de l'accompagnement psychiatrique par des approches artistiques.",
+   "titreFr": "Exposition de l'art des patients psychiatriques"
   },
   {
    "id": "auto_j9m3by",
@@ -1195,7 +1197,9 @@
    "img": "https://www.bonart.cat/storage/media/82750/guided-tour-afterlife-819x1024.jpg",
    "ts": 1796928740000,
    "auto": 1,
-   "_score": 7.5
+   "_score": 7.5,
+   "resume": "L'exposition 'The Afterlife of Things' rassemble des artistes internationaux liés à l'Afrique et sa diaspora. Présentée à l'A. G. Leventis Gallery de Nicosie, elle explore la réutilisation des matériaux ordinaires. Les œuvres, souvent en métal, plastique et tissu, questionnent les valeurs sociales et politiques. Elles soulèvent des thèmes comme la mémoire, l'identité et l'environnement, transformant les objets en témoins de l'histoire collective.",
+   "titreFr": "Exposition des objets transformés en art contemporain africain"
   },
   {
    "id": "auto_16m3839",
@@ -1338,7 +1342,9 @@
    "img": "https://images.martincid.com/2026/12/luluwa-mask-kasai-bonhams-paris-african-oceanic-art.jpg?f=orig",
    "ts": 1796832000000,
    "auto": 1,
-   "_score": 7.2
+   "_score": 7.2,
+   "resume": "Un veranda post de Agbonbiofe, un maître carviste yoruba, mène la vente Bonhams d'art africain et océanien. Créé pour un palais, il représente une procession de motifs. Cette œuvre, exposée au Metropolitan Museum, est estimée à 40 000-60 000 euros. La vente, qui comprend des œuvres de plusieurs régions, se déroule en ligne du 24 janvier au 10 février 2027.",
+   "titreFr": "Veranda Post de Agbonbiofe à Bonhams"
   },
   {
    "id": "auto_fcf54j",
