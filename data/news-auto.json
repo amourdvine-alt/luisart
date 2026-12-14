@@ -1046,7 +1046,9 @@
    "img": "",
    "ts": 1797280210000,
    "auto": 1,
-   "_score": 13.6
+   "_score": 13.6,
+   "resume": "L'Prince Claus Fund propose l'Award Seed 2027 pour 100 artistes émergents dans des contextes où la liberté artistique est limitée. Chaque lauréat reçoit un soutien financier de 5000 euros. Les candidatures sont acceptées jusqu'au 11 janvier 2027.",
+   "titreFr": "Appel à candidatures Prince Claus Fund Seed Award 2027"
   },
   {
    "id": "auto_yqyqlf",
@@ -1065,7 +1067,9 @@
    "img": "https://www.leral.net/photo/art/grande/98999277-69187604.jpg?v=1797266165",
    "ts": 1797262560000,
    "auto": 1,
-   "_score": 7.9
+   "_score": 7.9,
+   "resume": "L'exposition OFF 'Nouveau souffle' rassemble huit artistes sénégalais pour la 16e Biennale de l'art africain contemporain à Dakar. Organisée par BE Culture et le FDCUIC, elle met en valeur la diversité des pratiques artistiques sénégalaises. Cette initiative vise à soutenir la scène artistique locale et à offrir un panorama de la création plastique actuelle.",
+   "titreFr": "Exposition OFF 'Nouveau souffle' réunit huit artistes sénégalais"
   },
   {
    "id": "auto_1rkgnkg",
@@ -1103,7 +1107,9 @@
    "img": "https://biz-file.com/c/2612/830603-1200x624.jpg?7",
    "ts": 1797245649000,
    "auto": 1,
-   "_score": 7.9
+   "_score": 7.9,
+   "resume": "Turning Towards the Sun est une nouvelle exposition à Zeitz Mocaa à Cape Town. Elle rassemble six artistes et cinéastes africains et de la diaspora pour explorer l'identité culturelle et les pratiques d'apprentissage collectif. L'exposition, du 11 décembre 2026 au 15 août 2027, vise à renforcer les réseaux créatifs et éducatifs en Afrique. Elle s'appuie sur le concept de solidarité pan-africaine et de création post-libération. Les œuvres examinent divers thèmes sociaux, politiques et culturels.",
+   "titreFr": "Nouvelle exposition à Zeitz Mocaa"
   },
   {
    "id": "auto_liotro",
@@ -1336,7 +1342,9 @@
    "img": "https://www.bonart.cat/storage/media/82750/guided-tour-afterlife-819x1024.jpg",
    "ts": 1796928740000,
    "auto": 1,
-   "_score": 7
+   "_score": 7,
+   "resume": "L'exposition 'The Afterlife of Things' présente des œuvres d'artuses africaines et diasporiques qui transforment des objets quotidiens en œuvres artistiques, questionnant les valeurs sociales et politiques. Du 9 décembre 2026 au 23 mai 2027 à Nicosie, elle explore l'identité, la colonisation et l'environnement. Curée par Maria Varnava et présentant des artistes comme El Anatsui et Romuald Hazoumè.",
+   "titreFr": "Exposition des objets réutilisés en art contemporain africain"
   },
   {
    "id": "auto_16m3839",
