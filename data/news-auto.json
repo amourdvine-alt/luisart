@@ -1069,7 +1069,9 @@
    "img": "https://on-the-move.org/sites/default/files/news/2026-12/TEJA-2027.jpeg",
    "ts": 1797221700000,
    "auto": 1,
-   "_score": 15.1
+   "_score": 15.1,
+   "resume": "TEJA propose deux résidences de trois mois et quatre de un mois pour artistes visuels et praticiens culturels palestiniens en 2027. Ces résidences, organisées en Espagne, offrent un environnement créatif stable et des services comme le logement, l'espace de travail, la formation et le soutien financier. Les candidats doivent être résidents palestiniens. Les frais de voyage et de visa sont couverts. Les postulants doivent être sélectionnés par invitation et la date limite est le 10 janvier 2027.",
+   "titreFr": "Residences pour artistes palestiniens"
   },
   {
    "id": "auto_mnidgd",
@@ -1088,7 +1090,9 @@
    "img": "https://on-the-move.org/sites/default/files/news/2026-12/Loeb-ayutthayakayak-1920.jpeg",
    "ts": 1797220800000,
    "auto": 1,
-   "_score": 15.4
+   "_score": 15.4,
+   "resume": "La Harvard Graduate School of Design offre des bourses Loeb aux leaders civic, journalistes, architectes et designers pour l'année 2027-2028. Cette bourse permet d'auditer des cours à Harvard et MIT, d'obtenir un stipendium de 57 500 USD et d'avoir une résidence. Les candidats doivent postuler avant le 5 janvier 2027.",
+   "titreFr": "Bourse Loeb Harvard 2027-2028"
   },
   {
    "id": "auto_1x2m52s",
@@ -1214,7 +1218,9 @@
    "img": "https://actu.rts.sn/wp-content/uploads/2026/12/939605309_1494711062846131_2991131740303690017_n.jpg",
    "ts": 1796976000000,
    "auto": 1,
-   "_score": 7.3
+   "_score": 7.3,
+   "resume": "La Biennale de Dakar présente des œuvres artistiques créées par des patients du Centre hospitalier national psychiatrique de Thiaroye, en collaboration avec le Laboratoire Agit’Art. Cette participation souligne l'importance de l'art dans le processus de réhabilitation des personnes atteintes de troubles psychiques. L'initiative vise à promouvoir une approche plus humaine de la santé mentale et à combattre les stéréotypes sociaux. La cérémonie de vernissage a été présidée par Dr Ndèye Magatte Ndiaye, qui a salué cette initiative. Ces créations témoignent d'une autre fonction de l'art, permettant aux patients d'exprimer leurs émotions et de renforcer leur estime de soi.",
+   "titreFr": "Art et santé mentale à la Biennale de Dakar"
   },
   {
    "id": "auto_1o63pj2",
