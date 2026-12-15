@@ -830,7 +830,9 @@
    "auto": 1,
    "apply": "https://galerijatrebnje.si/wp-content/uploads/2026/11/Prijavni-obrazec_Application-form-60.MTLS_2026-1.docx",
    "applyKind": "pdf",
-   "_score": 13.8
+   "_score": 13.8,
+   "resume": "L'International Meeting of Naïve Artists Trebnje organise une rencontre pour artistes auto-didactes. Celle-ci se déroulera du 8 au 12 juin 2027 à Trebnje, Slovénie. Les artistes sélectionnés recevront une résidence, une bourse et une exposition. Les frais de voyage sont remboursés. Les candidatures doivent être envoyées avant le 7 février 2027.",
+   "titreFr": "Appel à candidatures pour la 60e rencontre internationale d'artistes naïfs"
   },
   {
    "id": "auto_xmflzl",
@@ -1027,7 +1029,9 @@
    "auto": 1,
    "apply": "https://www.westdean.ac.uk/degrees-and-diplomas/admissions#how-to-apply",
    "applyKind": "section",
-   "_score": 12
+   "_score": 12,
+   "resume": "West Dean organise des journées portes ouvertes pour découvrir ses cours en design intérieur et paysager. Le 10 octobre 2026, une journée est prévue à West Dean. Du 9 janvier au 19 février 2027, des événements sont organisés à Londres pour présenter ses formations en arts, crafts et conservation. Les dates exactes et horaires sont indiqués. Inscription possible en ligne.",
+   "titreFr": "Journée Portes Ouvertes West Dean"
   },
   {
    "id": "auto_1pmeaan",
@@ -1088,7 +1092,9 @@
    "auto": 1,
    "apply": "https://on-the-move.org/news/st-regis-veniceartelier-pop-installation-during-venice-architecture-biennale-2027-italy#:~:text=ts%2C%20architectural%20studios%2C%20design%20studios%20and",
    "applyKind": "section",
-   "_score": 15.4
+   "_score": 15.4,
+   "resume": "L'Artelier et le St. Regis Venice invitent les architectes et artistes à soumettre des projets pour une installation temporaire durant la Biennale d'architecture de Venise 2027. Les candidats doivent présenter une idée créative utilisant des matériaux architecturaux existants. Des soutiens logistiques et techniques sont offerts. Les frais sont de 7 500 EUR. Les applications sont acceptées jusqu'au 5 janvier 2027.",
+   "titreFr": "Installation architecturale pour le St. Regis Venice"
   },
   {
    "id": "auto_wq4qem",
@@ -1107,7 +1113,9 @@
    "img": "https://on-the-move.org/sites/default/files/news/2026-12/VMF27_Call_global_900-500.jpeg",
    "ts": 1797307200000,
    "auto": 1,
-   "_score": 15.4
+   "_score": 15.4,
+   "resume": "Les Video Mapping Awards 2027 organisés par Rencontres Audiovisuelles récompensent les meilleures œuvres de mapping vidéo créées en 2026. Le festival se déroulera à Lille du 8 au 10 avril 2027. Les créateurs peuvent soumettre des œuvres de moins de 30 minutes. Des prix sont offerts pour plusieurs catégories. Les artistes émergents doivent avoir moins de 3 ans d'expérience. Les frais d'hébergement et de transport sont couverts. La date limite de candidature est le 4 janvier 2027.",
+   "titreFr": "Video Mapping Awards 2027"
   },
   {
    "id": "auto_1izjvnt",
@@ -1187,7 +1195,9 @@
    "img": "https://on-the-move.org/sites/default/files/news/2026-12/YvesKlein.jpg",
    "ts": 1797246884000,
    "auto": 1,
-   "_score": 14.7
+   "_score": 14.7,
+   "resume": "Le Yves Klein Foundation offre une bourse de recherche biannuelle pour étudier l'œuvre d'Yves Klein. Cette bourse, ouverte aux chercheurs âgés de moins de 35 ans et titulaires d'un doctorat, comprend une résidence de une semaine et une bourse de CHF 6,000. Le programme est basé à Lugano (Suisse) et les candidatures sont soumises par un jury composé d'experts de l'art. La date limite de candidature est le 16 décembre 2026.",
+   "titreFr": "Bourse de recherche Yves Klein 2027"
   },
   {
    "id": "auto_1f81bbe",
