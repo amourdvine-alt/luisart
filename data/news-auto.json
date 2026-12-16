@@ -1044,7 +1044,9 @@
    "img": "https://www.artnews.com/wp-content/uploads/2026/12/botswana-star.jpeg?w=400",
    "ts": 1797459439000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "Cette année, les ventes de bijoux de luxe aux enchères atteignent des sommets, avec des prix record pour des pièces comme la robe de Princess Diana. Christie’s et Sotheby’s ont vendu des bijoux et des montres de valeur record, notamment des diamants et des perles précieuses. Ces ventes sont propulsées par la demande de collectionneurs plus jeunes et des stratégies de marketing innovantes, comme des campagnes filmiques. Les ventes totales pour 2026 devraient dépasser 9,7 milliards de dollars.",
+   "titreFr": "Vente aux enchères de bijoux et vêtements de luxe"
   },
   {
    "id": "auto_jrdln3",
@@ -1082,7 +1084,9 @@
    "img": "https://www.artnews.com/wp-content/uploads/2026/09/Apologies-2012_Installation-View-of-the-Facade-of-the-16th-Gwangju-Biennale.-Photo_-Jeon-Byung-Cheol-Gwangju-Biennale-Foundation.jpg?w=1024",
    "ts": 1797443612000,
    "auto": 1,
-   "_score": 9
+   "_score": 9,
+   "resume": "Un différend sur le nom du pavillon Taiwan a provoqué une controverse au Gwangju Biennale en Corée du Sud. Après des accusations de censure politique, le nom a été restauré. Le conseil régional a demandé la démission du CEO Yoon Beommo. Le biennale s'est terminé en novembre mais les tensions persistent.",
+   "titreFr": "Conseil régional demande la démission du CEO du Biennale de Gwangju"
   },
   {
    "id": "auto_hmri03",
@@ -1101,7 +1105,9 @@
    "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_simulation_summit_paris_vue_tour_eiffel-tt-width-653-height-462-fill-0-crop-0-bgcolor-eeeeee.jpg",
    "ts": 1797442246000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "À Paris, la Tour Triangle accueillera cet été une expérience immersive inédite inspirée du Summit One Vanderbilt à New York. Signée Kenzo Digital, cette création mettra en scène les courbes de la Seine et le tracé des rues parisiennes. L'œuvre, installée sur 2 000 m², joue sur la lumière, les miroirs et les points de vue pour offrir une perspective unique sur la ville. Cette nouvelle attraction, ouverte du 35e au 38e étage, sera inaugurée en 2027.",
+   "titreFr": "Nouvelle expérience artistique à la Tour Triangle à Paris"
   },
   {
    "id": "auto_1flkyjo",
