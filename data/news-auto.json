@@ -994,7 +994,9 @@
    "img": "https://media.beauxarts.com/uploads/2026/12/unebasquiat-bal_1994638-1300x975.jpg",
    "ts": 1797400814000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "Un documentaire Netflix produit par les sœurs de Jean-Michel Basquiat offre une vision intime de l'artiste, révélant son enfance, ses motivations et ses contradictions. Basquiat, ami de Keith Haring et Andy Warhol, est décrit comme un enfant talentueux et complexe. Le film, basé sur des archives familiales, montre un artiste avant sa célébrité, humanisant son mythe.",
+   "titreFr": "Documentaire Netflix sur Jean-Michel Basquiat"
   },
   {
    "id": "auto_1pdbebk",
@@ -1013,7 +1015,9 @@
    "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_girls_grand_palais_2-tt-width-653-height-436-fill-0-crop-0-bgcolor-eeeeee.jpg",
    "ts": 1797400811000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "L'exposition 'Girls' au Grand Palais explore l'adolescence féminine à travers des œuvres de peintres, photographes et stylistes. Organisée par le MoMu d'Anvers, elle met en lumière la complexité de cette période et dénonce la méprisation historique des jeunes filles. L'exposition, ouverte jusqu'au 21 mars, présente des œuvres de Degas, Bourgeois et d'autres artistes, ainsi que des vêtements et des accessoires, soulignant l'influence du marché sur l'identité de la jeune fille. Elle offre une perspective inclusive sur l'adolescence et ses défis.",
+   "titreFr": "Exposition Girls : adolescence féminine au Grand Palais"
   },
   {
    "id": "auto_1ax73xl",
@@ -1628,7 +1632,9 @@
    "img": "",
    "ts": 1796643240000,
    "auto": 1,
-   "_score": 5.8
+   "_score": 5.8,
+   "resume": "L'exposition « Toppato par la Teranga » au Musée Théodore Monod d’art africain explore l'accueil et le soin au Sénégal. Sokhna Diaw rassemble des objets du quotidien, des photos anciennes et des créations contemporaines. Elle souligne l'importance de l'hospitalité et propose des solutions durables. L'exposition met en valeur des traditions et des artistes locaux, tout en abordant l'éducation des enfants.",
+   "titreFr": "Exposition sur la teranga"
   },
   {
    "id": "auto_1ijihfx",
