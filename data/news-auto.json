@@ -1044,7 +1044,9 @@
    "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_plafond_geneve_puzzle-tt-width-653-height-325-fill-0-crop-0-bgcolor-eeeeee.jpg",
    "ts": 1797434453000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "Deux plafonds peints du XVIe et XVIIe siècle ont été redécouverts dans une maison genevoise construite en 1584. Ces œuvres, cachées pendant 200 ans, témoignent de la diversité artistique de Genève et révèlent un aspect méconnu de la peinture helvétique. Le premier plafond, au rez-de-chaussée, présente des motifs géométriques et des citations du Psautier de Genève. Le second, dédié au mariage de 1628, montre des angelots dans des situations amoureuses inspirées de l'Amorum emblemata d'Otto van Veen. Ces trouvailles offrent une nouvelle perspective sur l'art genevois et seront exposées dans le futur.",
+   "titreFr": "Plafonds peints genevois redécouverts"
   },
   {
    "id": "auto_1flkyjo",
@@ -1084,7 +1086,9 @@
    "auto": 1,
    "apply": "https://airtable.com/appLty1jJwyig3iA2/shr53u3wVtpnYDFsN",
    "applyKind": "form",
-   "_score": 15.4
+   "_score": 15.4,
+   "resume": "Olbrich Botanical Gardens recherche des installations lumineuses pour l'exposition GLEAM 2027. Ouverte à tous, l'appel est pour des œuvres de grande envergure, interactives et énergisantes. Les artistes doivent proposer des concepts lumineux durables, avec un budget de 5 000 à 30 000 USD. Les propositions doivent être soumises avant le 6 janvier 2027.",
+   "titreFr": "Appel à propositions pour l'art lumineux"
   },
   {
    "id": "auto_izwcwo",
@@ -1105,7 +1109,9 @@
    "auto": 1,
    "apply": "https://allianceofacademies.eu/open-calls/#:~:text=gas%20Branch%20of%20the%20National",
    "applyKind": "section",
-   "_score": 14.1
+   "_score": 14.1,
+   "resume": "Re:Create Europe organise des résidences artistiques en Bulgarie et Pologne en 2027 pour explorer la résilience et la reconstruction post-guerre. Ouvert aux artistes et praticiens culturels avec 1-5 ans d'expérience, résidences offrent hébergement, déplacement et soutien à la production. Inscription possible dès janvier 2027, date limite le 31 janvier 2027.",
+   "titreFr": "Résidences artistiques pour la récovery post-guerre"
   },
   {
    "id": "auto_171d7oq",
