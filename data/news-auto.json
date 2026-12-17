@@ -158,7 +158,9 @@
    "img": "https://storage.tally.so/803e7512-d4da-4362-af4e-6fa467bfb3e1/Untitled-design.png",
    "ts": 1797507711969,
    "auto": 1,
-   "_score": 15.9
+   "_score": 15.9,
+   "resume": "Le Prix d'Art Signature, organisé par Isobel Beauchamp et Elinor Olisa, vise à promouvoir les talents des artistes émergents. Ouvert aux étudiants en arts et aux diplômés, il célèbre et développe l'identité artistique distinctive de chaque candidat. Les lauréats bénéficient d'une bourse. La date limite d'inscription est le 29 décembre 2026.",
+   "titreFr": "Le Prix d'Art Signature"
   },
   {
    "id": "auto_njk13u",
@@ -221,7 +223,9 @@
    "img": "",
    "ts": 1797507711969,
    "auto": 1,
-   "_score": 15.9
+   "_score": 15.9,
+   "resume": "L'ArtRabbit organise une résidence d'artiste internationale intitulée Rebuilt For Flight en 2027. Organisée par le Tinos Art Gathering, elle sélectionnera jusqu'à 12 projets pour être développés dans des dovecots de Tinos du 20 au 30 octobre 2027. Cette résidence explore l'héritage architectural, l'écologie et le paysage. Les artistes, créateurs, chercheurs et groupes interdisciplinaires sont invités à postuler. Les frais de participation ne sont pas mentionnés. La date limite de candidature est le 30 décembre 2026.",
+   "titreFr": "Residence d'artiste pour 2027"
   },
   {
    "id": "auto_13jpl25",
@@ -577,7 +581,9 @@
    "auto": 1,
    "apply": "https://forms.gle/G9QLos47sXvS6kL39",
    "applyKind": "form",
-   "_score": 14.4
+   "_score": 14.4,
+   "resume": "BIA invite les artistes à explorer la relation entre documentation et interprétation d'un événement. L'ouverture du sujet est grande, allant de l'aspect privé à l'aspect politique. Les pratiques photographiques et basées sur les images sont acceptées, y compris l'art numérique et l'IA. Douze artistes seront sélectionnés pour être publiés dans la revue. Les candidatures doivent être soumises avant le 29 janvier 2027 à 23h59 CET. Des détails supplémentaires sur les futures initiatives seront partagés séparément.",
+   "titreFr": "Appel à artistes pour BIA Issue 04"
   },
   {
    "id": "auto_1ln81y7",
@@ -1135,7 +1141,9 @@
    "img": "https://www.dakaractu.com/photo/art/grande/99084405-69332086.jpg?v=1797490309",
    "ts": 1797490020000,
    "auto": 1,
-   "_score": 7.9
+   "_score": 7.9,
+   "resume": "L'exposition 'Entre l'Art et la Justice' se tient à la Cour Suprême de Dakar du 14 au 18 décembre 2026. Elle met en lumière l'histoire de l'ancien Musée dynamique, aujourd'hui siège de la Cour suprême. Des œuvres d'artistes sénégalais sont exposées, rappelant la mémoire de cet édifice emblématique. L'initiative vise à redécouvrir l'histoire artistique du Sénégal et à valoriser le patrimoine culturel.",
+   "titreFr": "Exposition à la Cour Suprême de Dakar"
   },
   {
    "id": "auto_6g6ocx",
@@ -1154,7 +1162,9 @@
    "img": "https://www.lagazettedescomores.com/assets/images2026/Culture/kamart-a%CC%80-la-biennale-du-se%CC%81ne%CC%81gal.jpg",
    "ts": 1797489098000,
    "auto": 1,
-   "_score": 7.9
+   "_score": 7.9,
+   "resume": "L'exposition 'Les gestes qui demeurent' est présentée au Sénégal dans le cadre de la 16e Biennale de Dakar. Organisée par Kam'Art Culture, elle rassemble quatre artistes comoriens à la Librairie Plumes du Monde. L'exposition, qui s'étend du 3 au 15 décembre, explore la mémoire et les traditions de l'archipel. Les œuvres, variées et interactives, soulignent la circulation des cultures. Elle répond au thème de l'édition, mettant en avant la réparation créative. Pour les artistes, c'est un espace de transmission et de réappropriation des fragilités.",
+   "titreFr": "Exposition comorienne à la Biennale de Dakar"
   },
   {
    "id": "auto_bnv5i4",
@@ -1175,7 +1185,9 @@
    "auto": 1,
    "apply": "https://www.invisiblecartographies.eu/apply/belgrade-2027",
    "applyKind": "form",
-   "_score": 12.6
+   "_score": 12.6,
+   "resume": "Invisible Cartographies, un projet européen, offre une résidence d'artiste de six semaines à Belgrade pour explorer l'expérience sensorielle de l'espace. Ouvert aux artistes neurodivergents, le programme inclut des activités créatives avec des étudiants, des visites de musées et un boursier de 1200 EUR. Les frais de voyage et de production sont couverts. Les candidatures sont à envoyer avant le 1er février 2027.",
+   "titreFr": "Résidence d'artiste pour neurodivergents à Belgrade"
   },
   {
    "id": "auto_19ytb1h",
