@@ -1141,7 +1141,9 @@
    "img": "https://www.artnews.com/wp-content/uploads/2026/12/Fowlscombe-Farmhouse-Interior.jpg?w=400",
    "ts": 1797590400000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "L'art en Cornouailles prospère malgré des défis économiques. Tate St Ives, fondé en 1993, a renforcé la notoriété de la région. Cependant, l'isolement géographique, la pénurie de galeries et d'habitations abordables, ainsi que les salaires inférieurs de 20% aux moyennes britanniques, compliquent la situation. Les artistes et la population locale font face à ces obstacles dans cette région isolée de l'Angleterre.",
+   "titreFr": "Art en Cornouailles malgré les défis"
   },
   {
    "id": "auto_1yj63l6",
@@ -1160,7 +1162,9 @@
    "img": "https://www.dakaractu.com/photo/art/grande/99091383-69341078.jpg?v=1797548730",
    "ts": 1797548640000,
    "auto": 1,
-   "_score": 7.9
+   "_score": 7.9,
+   "resume": "Le Sonatel a organisé un panel lors de la Biennale de Dakar 2026 pour discuter de l'impact du numérique sur l'économie culturelle. Des acteurs du numérique et de la culture ont échangé sur la valorisation des œuvres et la diversification des revenus des artistes. L'objectif est de faire rayonner la création africaine et d'associer davantage l'art et le numérique pour créer de nouvelles sources de revenus.",
+   "titreFr": "Biennale de Dakar : Sonatel et artistes discutent de l'économie culturelle"
   },
   {
    "id": "auto_1gurcfd",
