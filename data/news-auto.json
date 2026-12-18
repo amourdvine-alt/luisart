@@ -1141,7 +1141,9 @@
    "img": "https://www.artnews.com/wp-content/uploads/2026/05/IMG_9495-2.png?w=400",
    "ts": 1797620847000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "Un nouveau rapport propose cinq solutions pour améliorer l'accessibilité de l'art à New York. Écrit par Eli Dvorkin, le document suggère des mesures pour les artistes et les organisations culturelles. Il appelle le maire démocrate-socialiste Zohran Mamdani à mettre en place une politique culturelle ambitieuse. La situation des artistes new-yorkais est critique en raison des coûts de vie élevés et de la rareté des espaces de travail. Cette crise pèse sur l'identité de la ville comme capitale mondiale de la création artistique.",
+   "titreFr": "Nouvelles idées pour aider les artistes new-yorkais"
   },
   {
    "id": "auto_1gbl4y3",
@@ -1179,7 +1181,9 @@
    "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_restitution_villa_cavrois_exterieur-tt-width-653-height-367-fill-0-crop-0-bgcolor-eeeeee.jpg",
    "ts": 1797616926000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "La villa Cavrois, chef-d'œuvre de l'architecture moderne, va retrouver trois chaises signées Robert Mallet-Stevens, après quarante ans d'absence. Acquises par les Monuments nationaux, ces chaises, destinées à la chambre jaune, seront restaurées et repositionnées dans la villa. Cette acquisition contribue à la reconstitution du mobilier original de l'œuvre de Mallet-Stevens, qui célèbre les 100 ans de l'Art déco.",
+   "titreFr": "Retour des chaises Mallet-Stevens à la villa Cavrois"
   },
   {
    "id": "auto_14efrp7",
@@ -1198,7 +1202,9 @@
    "img": "",
    "ts": 1797605869000,
    "auto": 1,
-   "_score": 8
+   "_score": 8,
+   "resume": "La 16e Biennale de Dakar, qui s'est tenue du 20 novembre au 19 décembre, a rassemblé 54 artistes pour explorer la fragilité et la résilience. L'exposition, axée sur la République démocratique du Congo, a vu Beau Disundi Nzazi remporter le Grand Prix. Cette édition souligne la nécessité d'un marché d'art africain et s'impose comme un rendez-vous majeur de la création artistique continentale.",
+   "titreFr": "Biennale de Dakar : clôture d'un mois de création africaine"
   },
   {
    "id": "auto_1yj63l6",
