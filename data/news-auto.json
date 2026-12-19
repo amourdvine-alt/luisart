@@ -1074,7 +1074,9 @@
    "img": "https://www.leral.net/photo/art/grande/99100234-69350226.jpg?v=1797676358",
    "ts": 1797672780000,
    "auto": 1,
-   "_score": 8
+   "_score": 8,
+   "resume": "Aysatu Jóob, qui a été médiatrice culturelle bénévole à la 12e Biennale de Dakar en 2016, revient à la Biennale de Dakar 2026 en tant que responsable de la stratégie de communication. Elle a occupé cette position au cours des dix dernières années, passant d'un rôle de médiation à une fonction de direction. La Biennale de Dakar, connue sous le nom de Dak'Art, est l'un des plus grands rendez-vous artistiques du continent africain. Ce retour de Jóob souligne l'engagement long-termiste envers la promotion de l'art contemporain au Sénégal.",
+   "titreFr": "Aysatu Jóob passe de la médiation à la communication de la Biennale de Dakar"
   },
   {
    "id": "auto_p8afcq",
@@ -1238,7 +1240,9 @@
    "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/hyperallergic-newspack-s3-amazonaws-com/uploads/2018/05/seydou-feature.jpg",
    "ts": 1797408000000,
    "auto": 1,
-   "_score": 7.2
+   "_score": 7.2,
+   "resume": "L'Art Fair 1-54 présente de nombreuses expositions d'art contemporain africain à New York en avril. Ces événements mettent en lumière des artistes talentueux et offrent des perspectives uniques sur l'art africain contemporain. Il faut retenir que cette foire est un lieu important pour découvrir de nouveaux talents et des œuvres innovantes.",
+   "titreFr": "Expositions majeures à 1-54 Art Fair"
   },
   {
    "id": "auto_1flkyjo",
@@ -1683,7 +1687,9 @@
    "img": "https://beninwebtv.bj/wp-content/uploads/wpwap-preview/og-627681-618100-1791392045.jpg",
    "ts": 1796228606000,
    "auto": 1,
-   "_score": 11.8
+   "_score": 11.8,
+   "resume": "La 9e Biennale internationale des arts d'Abidjan, ouverte le 2 décembre, associe des expositions à une immersion dans le Moronou. Le Maroc est l'invité d'honneur. Des artistes participent à des ateliers dans les plantations de cacao, avant de présenter leurs œuvres à Abidjan. L'événement se déroule jusqu'au 20 décembre.",
+   "titreFr": "Biennale des arts d'Abidjan : immersion dans la cacaoyère ivoirienne"
   },
   {
    "id": "auto_8hkvlh",
