@@ -1097,7 +1097,9 @@
    "img": "https://www.artnews.com/wp-content/uploads/2026/12/John-Berger_From-Life_Cover.jpg?w=400",
    "ts": 1797760800000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "John Berger présente une exposition à deux musées avec des œuvres datant des années 1950. Dans son essai 'To Take Paper, to Draw', il décrit trois méthodes de dessin : la représentation précise du monde visible, la depiction d'idées abstraites, et le dessin de mémoire. Cette exposition offre aux artistes une perspective sur la technique et la philosophie du dessin.",
+   "titreFr": "Exposition de John Berger à deux musées"
   },
   {
    "id": "auto_1k5h7sh",
@@ -1116,7 +1118,9 @@
    "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_christie_s_france_ventes_enchres-tt-width-653-height-416-fill-0-crop-0-bgcolor-eeeeee.jpg",
    "ts": 1797746451000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "Christie’s a réalisé en 2026 son meilleur chiffre d’affaires en France avec 476 millions d’euros, proche de son record de 2022. La maison a bénéficié d’une dynamique marché parisien, des ventes de collections historiques et des Marquee Weeks. De nouveaux acheteurs, souvent millennials, ont contribué à ce succès.",
+   "titreFr": "Christie’s en France : record proche avec 476 millions d’euros"
   },
   {
    "id": "auto_1b195i7",
@@ -1135,7 +1139,9 @@
    "img": "https://media.beauxarts.com/uploads/2026/10/web-10.-monet-com_sylvie-patry-devant-les-nympheas-au-musee_bleu-kobalt-1300x975.jpg",
    "ts": 1797746426000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "Ce texte propose une sélection de documentaires sur l'art à voir pendant les fêtes de décembre 2026. Il aborde des artistes comme Jean-Michel Basquiat, Gustave Fayet, Monet, et d'autres. Ces films sont disponibles sur Arte, France Télévisions, et Netflix, offrant des perspectives nouvelles sur leurs vies et œuvres.",
+   "titreFr": "Documentaires sur l'art à voir pendant les fêtes"
   },
   {
    "id": "auto_m07qop",
