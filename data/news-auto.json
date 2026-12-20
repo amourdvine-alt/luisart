@@ -1074,7 +1074,9 @@
    "img": "https://media.beauxarts.com/uploads/2026/12/unepont-de-rohan-a-landerneau_hemis_3640708-1300x975.jpg",
    "ts": 1797775244000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "Landerneau, ville bretonne, offre des sites historiques comme le pont de Rohan et des espaces d'art contemporain tels que la galerie de Rohan. Des ateliers d'artisans et la galerie associative Minaoued sont également à visiter. L'exposition d'Andy Warhol au fonds Hélène & Édouard Leclerc pour la culture est un événement majeur. Ces lieux attirent les amateurs d'art et d'architecture depuis cinq siècles.",
+   "titreFr": "Landerneau : des lieux d'art et d'histoire à découvrir"
   },
   {
    "id": "auto_liotro",
@@ -1137,7 +1139,9 @@
    "img": "https://www.leral.net/photo/art/grande/99100234-69350226.jpg?v=1797676358",
    "ts": 1797672780000,
    "auto": 1,
-   "_score": 7.6
+   "_score": 7.6,
+   "resume": "Aysatu Jóob, qui a été médiatrice culturelle bénévole à la 12e Biennale de Dakar en 2016, revient dix ans plus tard en tant que responsable de la stratégie de communication de l'édition 2026. Cette évolution illustre une montée en compétences et en responsabilités au sein de l'écosystème culturel sénégalais. La Biennale de Dakar, appelée Dak'Art, est un grand rendez-vous artistique africain. Cette transformation de Jóob met en lumière un engagement durable envers la promotion de l'art contemporain au Sénégal.",
+   "titreFr": "Aysatu Jóob : du bénévole à la communication"
   },
   {
    "id": "auto_p8afcq",
@@ -1597,7 +1601,9 @@
    "img": "https://actu.rts.sn/wp-content/uploads/2026/12/939605309_1494711062846131_2991131740303690017_n.jpg",
    "ts": 1797000688000,
    "auto": 1,
-   "_score": 5.7
+   "_score": 5.7,
+   "resume": "Le Centre hospitalier national psychiatrique de Thiaroye (CHNPT) expose des œuvres artistiques de ses patients à la Biennale de Dakar. Cette participation, placée sous le thème « (Anti)fragilité », vise à valoriser la créativité des patients et promouvoir une approche inclusive de la santé mentale. L'art permet aux patients d'exprimer leurs émotions et de reconstruire leur estime de soi. Cette initiative questionne les perceptions sociales des troubles psychiques et met en avant les capacités de ceux qui y sont confrontés.",
+   "titreFr": "Biennale de Dakar : le CHNPT expose des œuvres artistiques"
   },
   {
    "id": "auto_1qes4v2",
