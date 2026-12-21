@@ -1030,7 +1030,9 @@
    "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cdadec26_kruger_1-tt-width-653-height-436-fill-0-crop-0-bgcolor-eeeeee.jpg",
    "ts": 1797843965000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "Barbara Kruger expose à la Bourse de Commerce à Paris, une ancienne graphiste qui transforme la communication en art. Son œuvre, 'I shop therefore I am', détourne le cogito de Descartes pour critiquer la consommation. L'exposition 'The History of Tears' plonge le visiteur dans un univers de slogans et d'images, questionnant notre rapport au pouvoir et à la consommation. À ne pas manquer jusqu'au 18 janvier.",
+   "titreFr": "Barbara Kruger à la Bourse de Commerce"
   },
   {
    "id": "auto_el5u0w",
@@ -1049,7 +1051,9 @@
    "img": "https://media.beauxarts.com/uploads/2026/12/une12122026-img_9752-4-1300x975.jpg",
    "ts": 1797843657000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "Le 25 décembre 2026, plusieurs musées parisiens restent ouverts pour accueillir les visiteurs. Parmi eux, la Bourse de Commerce pour une exposition sur la photographie, le musée d'Art et d'Histoire du judaïsme pour une rétrospective sur Georges Kars, l'Institut du monde arabe pour des expositions sur le mariage et l'Alhambra, le musée Jacquemart-André pour Tintoret, le musée Grévin pour ses célébrités, l'Atelier des Lumières pour une immersion sous-marine, le Parc floral pour une station Grand Nord, l'aquarium de Paris, le musée de Montmartre pour le cirque, et le Grand Palais pour de la glisse. Ces expositions offrent une variété d'œuvres et d'expériences artistiques pour tous les goûts.",
+   "titreFr": "Musées ouverts à Paris le 25 décembre"
   },
   {
    "id": "auto_osvf54",
@@ -1068,7 +1072,9 @@
    "img": "https://media.beauxarts.com/uploads/2026/11/web1.e.galle_vase_hippocampes_bruxelles_coll_musees_royaux_belgique_photo--e1797611715581-902x1300.jpg",
    "ts": 1797832800000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "Émile Gallé (1846-1904) est un artiste et entrepreneur français, fondateur de l'école de Nancy. Il est connu pour ses créations en verre et bois inspirées de la nature. Ses œuvres, exposées à des expositions universelles, ont acquis une réputation internationale. Gallé défendait les arts décoratifs et était engagé politiquement. Ses créations, comme le bureau",
+   "titreFr": "Émile Gallé, pionnier de l'Art nouveau"
   },
   {
    "id": "auto_1vkuijk",
