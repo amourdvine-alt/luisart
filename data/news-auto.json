@@ -1022,7 +1022,9 @@
    "img": "https://www.artnews.com/wp-content/uploads/2026/12/split-image-1000-2.jpg?w=1000",
    "ts": 1797876723000,
    "auto": 1,
-   "_score": 8
+   "_score": 8,
+   "resume": "Omenaa Mensah, une philanthrope de Ghana et de Pologne, travaille depuis une décennie à rapprocher l'Europe et l'Afrique par l'art, la culture, le business et le sport. Elle est collectionneuse, mécène, entrepreneuse et galeriste. Son objectif est d'interconnecter les deux continents pour le bénéfice des artistes et de leurs œuvres. Cette mission est cruciale pour les artistes en Côte d'Ivoire et en Afrique.",
+   "titreFr": "Omenaa Mensah Connecte l'Europe et l'Afrique par l'Art"
   },
   {
    "id": "auto_1l3ns1h",
@@ -1041,7 +1043,9 @@
    "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cdadec26_fayet-livres_canciones-tt-width-653-height-912-fill-0-crop-0-bgcolor-eeeeee.jpg",
    "ts": 1797872418000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "Gustave Fayet était un collectionneur et mécène des arts au début du 20e siècle. Il a formé des relations étroites avec des artistes comme Gauguin et Maillol, et a acquis des œuvres majeures. Son intérêt pour l'illustration lui a permis de créer des ouvrages uniques, notamment pour Elsa Koeberlé. Fayet a également créé son propre musée Gauguin à Paris et a transformé l'abbaye de Fontfroide en un lieu d'échange artistique. Il a été un précurseur dans la fusion des arts et a contribué à l'évolution de l'Art nouveau.",
+   "titreFr": "Gustave Fayet, collectionneur et mécène des arts"
   },
   {
    "id": "auto_w8tubz",
@@ -1060,7 +1064,9 @@
    "img": "https://media.beauxarts.com/uploads/2026/12/unevanessa-bell-interior-with-the-artists-daughter-c.1935-36.-the-charleston-trust.--2026-estate-of-vanessa-bell.-all-rights-reserved-1300x975.jpg",
    "ts": 1797870982000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "L'exposition à la Tate Britain explore 50 ans de collaboration entre Vanessa Bell et Duncan Grant, deux figures du Bloomsbury Group. Elle présente leurs œuvres, allant de leurs débuts postimpressionnistes à leurs expérimentations abstraites, en mettant en lumière leur relation amicale et artistique. Leur travail influença profondément la modernité britannique au début du XXe siècle.",
+   "titreFr": "Exposition Vanessa Bell et Duncan Grant à la Tate Britain"
   },
   {
    "id": "auto_5b614x",
@@ -1079,7 +1085,9 @@
    "img": "https://www.leral.net/photo/art/grande/99118374-69367830.jpg?v=1797867025",
    "ts": 1797866940000,
    "auto": 1,
-   "_score": 7.9
+   "_score": 7.9,
+   "resume": "À l'occasion de la Biennale de Dakar 2026, Idrissa Seck a salué le talent de l'artiste Serigne Mbaye Camara, dont les œuvres explorent la fragilité, la résilience et la créativité. Le concept de l'« (anti)fragilité » invite à considérer les épreuves comme sources de dépassement. L'ancien Premier ministre a également rendu hommage à la contribution de l'artiste au rayonnement de l'art sénégalais.",
+   "titreFr": "Idrissa Seck loue le talent de Serigne Mbaye Camara"
   },
   {
    "id": "auto_1fqbr92",
@@ -1098,7 +1106,9 @@
    "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_exposition_new_york_ghana_vue-tt-width-653-height-490-fill-0-crop-0-bgcolor-eeeeee.jpg",
    "ts": 1797862181000,
    "auto": 1,
-   "_score": 8.4
+   "_score": 8.4,
+   "resume": "À New York, huit expositions d'art moderne sont à voir pendant les vacances de Noël. Le Met présente Lee Krasner et Jackson Pollock, le MoMA expose Constantin Brancusi, et le Whitney Museum accueille Roy Lichtenstein. Le MoMA propose une enquête sur l'architecture moderne africaine, tandis que la Frick Collection montre des bronzes siennois. Ces expositions offrent des perspectives uniques sur l'histoire de l'art américain et européen.",
+   "titreFr": "Expositions d'art moderne à New York pendant les vacances de Noël"
   },
   {
    "id": "auto_1yxl39q",
@@ -1117,7 +1127,9 @@
    "img": "https://www.leral.net/photo/art/grande/99116366-69365172.jpg?v=1797858956",
    "ts": 1797855360000,
    "auto": 1,
-   "_score": 7.9
+   "_score": 7.9,
+   "resume": "Un atelier de peinture à Thiès a produit une trentaine de tableaux offerts au service pédiatrique de l'hôpital régional. Dirigé par Boubacar Diallo, cet événement fait partie des activités satellites de la Biennale Dak'Art 2026. L'objectif est d'humaniser l'environnement des enfants hospitalisés. Cette initiative met l'art au service de la solidarité et de la santé.",
+   "titreFr": "Atelier artistique à Thiès offre œuvres aux enfants hospitalisés"
   },
   {
    "id": "auto_1l5103b",
@@ -1136,7 +1148,9 @@
    "img": "https://afrique.le360.ma/resizer/v2/7IYAXZPJ2RA6XI2A54NMW5HWFI.jpg?auth=6c183112e6d0fba9e8d84a10e162d262892733688de51a65c7d2f0d1df1f4866&smart=true&width=1200&height=630",
    "ts": 1797830520000,
    "auto": 1,
-   "_score": 7.8
+   "_score": 7.8,
+   "resume": "Ly Lagazelle, commissaire d'exposition, a organisé un off à Ngaaye Mékhé, ville sénégalaise connue pour le travail du cuir. Elle a fait réaliser deux chaussures géantes par un artisan marocain et un sénégalais. Ces œuvres rendent hommage aux artisans locaux et mettent en lumière leur savoir-faire. L'exposition, intitulée 'Malaw 1885', revisite également l'histoire du Cayor. Cette initiative a favorisé la collaboration entre artisans sénégalais et marocains et souligne l'importance du cuir dans l'identité de Ngaaye Mékhé.",
+   "titreFr": "Exposition à Ngaaye Mékhé : hommage aux artisans du cuir"
   },
   {
    "id": "auto_1vkuijk",
@@ -1537,7 +1551,9 @@
    "img": "https://www.leral.net/photo/art/grande/98999277-69187604.jpg?v=1797266165",
    "ts": 1797262560000,
    "auto": 1,
-   "_score": 6.2
+   "_score": 6.2,
+   "resume": "L'exposition OFF 'Nouveau souffle' rassemble huit artistes sénégalais pour la 16e Biennale de l'art africain contemporain. Organisée par BE Culture et le FDCUIC, elle met en avant une diversité de pratiques artistiques. Cette initiative vise à soutenir la scène artistique locale et à offrir un panorama de la création plastique sénégalaise actuelle.",
+   "titreFr": "Exposition OFF 'Nouveau souffle' réunit huit artistes sénégalais"
   },
   {
    "id": "auto_1rkgnkg",
