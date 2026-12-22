@@ -1030,7 +1030,9 @@
    "img": "https://media.beauxarts.com/uploads/2026/12/unebrassai-couple-damoureux-dans-un-petit-cafe-parisien-quartier-italie-c.-1932--estate-brassai-succession-philippe-ribeyrolles-1300x975.jpg",
    "ts": 1797961254000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "L'exposition au Hangar Y à Meudon révèle 100 clichés de Brassaï jamais vus, datant des années 1930. Brassaï, photographe majeur, immortalise Paris nocturne et diurne. Ces images, longtemps conservées par sa famille, offrent une vision unique de la capitale pendant les Années folles. L'exposition se tient du 17 octobre 2026 au 21 février 2027.",
+   "titreFr": "Exposition Brassaï inédite à Meudon"
   },
   {
    "id": "auto_1eh4x1y",
@@ -1049,7 +1051,9 @@
    "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/11/cda26_louvre_photo_grande_galerie_vide-tt-width-653-height-456-fill-0-crop-0-bgcolor-eeeeee.jpg",
    "ts": 1797958819000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "À Paris, ne manquez pas neuf expositions photographiques majeures en fin d'année. Du Louvre à la BnF, en passant par le Grand Palais et le musée des Arts décoratifs, elles présentent des œuvres de grands artistes comme Candida Höfer, Rafael Pavarotti et Mika Ninagawa. Ces expositions, qui se déroulent du 16 décembre 2026 au 18 janvier 2027, offrent un panorama de la photographie contemporaine et historique, mêlant documentaire et artistique, et sont incontournables pour les artistes en quête d'inspiration.",
+   "titreFr": "Expositions photographiques à Paris en fin d'année"
   },
   {
    "id": "auto_4o8wub",
@@ -1070,7 +1074,9 @@
    "auto": 1,
    "apply": "https://forms.gle/4U2rxYKrFE9o9UX87",
    "applyKind": "form",
-   "_score": 16.9
+   "_score": 16.9,
+   "resume": "Kucku Residence propose une résidence aux artistes de diverses disciplines à Loviisa, Finlande, du 1 mars 2027 au 30 septembre 2028. Ouvrée à tous, elle encourage des collaborations avec la communauté locale. Offrant un budget, une résidence et une participation potentielle à la Kucku Festival, elle accepte des projets complets ou ouverts. Date limite : 11 janvier 2027.",
+   "titreFr": "Residence Kucku Sapiens en Finlande"
   },
   {
    "id": "auto_1vrf052",
@@ -1257,7 +1263,9 @@
    "img": "https://www.au-senegal.com/local/cache-vignettes/L600xH315/ec1face566f9b1703bacc4c66d5c6c-bd244.jpg",
    "ts": 1797667200000,
    "auto": 1,
-   "_score": 7.1
+   "_score": 7.1,
+   "resume": "La 16ème Biennale de l'art africain contemporain, Dak’Art 2026, se tiendra à Dakar du 19 novembre au 19 décembre. Cet événement, majeur du calendrier culturel international, rassemble artistes, commissaires et passionnés d'art. Il propose des expositions officielles, des événements parallèles, des performances et des conférences. Pour les artistes, c'est une plateforme de visibilité et d'échanges autour de l'art africain contemporain.",
+   "titreFr": "Dak’Art 2026 : exposition d'art africain contemporain"
   },
   {
    "id": "auto_p8afcq",
@@ -1530,7 +1538,9 @@
    "img": "https://www.leral.net/photo/art/grande/99020406-69220500.jpg?v=1797342617",
    "ts": 1797342540000,
    "auto": 1,
-   "_score": 6.2
+   "_score": 6.2,
+   "resume": "La ministre Mame Coumba Diop a présidé une cérémonie de reconnaissance le 14 décembre 2026 pour les artistes et partenaires de la 16ᵉ Biennale de Dakar. Thème : « (Anti)fragilité ». 75 artistes africains et de la diaspora ont exposé. Youssou Ndour a offert une prestation musicale. L'événement a souligné la place de Dakar dans la création contemporaine.",
+   "titreFr": "Mémorial de la 16ᵉ Biennale de Dakar"
   },
   {
    "id": "auto_ihita0",
