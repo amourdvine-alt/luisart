@@ -1020,7 +1020,9 @@
    "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_girls_grand_palais_1-tt-width-653-height-436-fill-0-crop-0-bgcolor-eeeeee.jpg",
    "ts": 1797941459000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "Cette sélection propose sept expositions à Paris pour les vacances de Noël, adaptées pour les familles. Elles couvrent des sujets variés comme l'histoire d'Harry Potter, les contes de fées, l'océanographie, et l'ingénierie. Parmi elles, l'exposition 'Planète Océan' au Atelier des Lumières propose une expérience immersive, tandis que celle au musée de Cluny explore l'alchimiste Nicolas Flamel. Ces expositions sont idéales pour les artistes et les amateurs d'art, offrant des perspectives uniques sur divers thèmes.",
+   "titreFr": "Expositions familiales à Paris pendant les vacances de Noël"
   },
   {
    "id": "auto_1omlipz",
@@ -1039,7 +1041,9 @@
    "img": "https://media.beauxarts.com/uploads/2026/12/une105543-000-a_6044652-1300x975.jpg",
    "ts": 1797940844000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "Ce film raconte les débuts de Leonora Carrington, une artiste surréaliste britannique. Dans le Paris des années 1930, elle rencontre Max Ernst, mais est arrêtée comme 'étranger ennemi' lors de la guerre. Elle est internée psychiatriquement, ce qui inspire son art. Disponible sur Arte jusqu'au 2 janvier 2027.",
+   "titreFr": "L'artiste surréaliste Leonora Carrington"
   },
   {
    "id": "auto_aklayx",
@@ -1058,7 +1062,9 @@
    "img": "https://www.artnews.com/wp-content/uploads/2026/03/GettyImages-2263996783.jpg?w=400",
    "ts": 1797933600000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "En 2026, les conflits en Iran et en Ukraine ont profondément perturbé l'art. Les bombardements ont endommagé des sites historiques comme le palais Golestan à Téhéran. Les foires d'art en Golfe ont été perturbées. À Art Basel Qatar, les tensions ont freiné l'activité. En outre, un vandale a attaqué une villa romaine en Italie. Ces événements ont eu des répercussions majeures sur le monde de l'art.",
+   "titreFr": "2026 : conflits déstabilisent l'art en Iran et Ukraine"
   },
   {
    "id": "auto_1vrf052",
@@ -1623,7 +1629,9 @@
    "img": "https://www.leral.net/photo/art/grande/98988502-69173617.jpg?v=1797174995",
    "ts": 1797174000000,
    "auto": 1,
-   "_score": 5.8
+   "_score": 5.8,
+   "resume": "Huit artistes sénégalais et marocains exposent leurs œuvres dans un musée de Dakar au cours de la Biennale de Dakar 2026. Cette initiative vise à célébrer la diversité artistique et à renforcer les liens culturels entre le Sénégal et le Maroc. L'exposition met en lumière la collaboration artistique entre les deux pays, sans précisions sur les noms des artistes ou le musée concerné.",
+   "titreFr": "Exposition sénégalo-marocaine à la Biennale de Dakar"
   },
   {
    "id": "auto_1qes4v2",
