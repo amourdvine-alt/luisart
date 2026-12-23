@@ -1049,7 +1049,9 @@
    "img": "https://matinlibre.com/wp-content/uploads/2026/12/copie.jpg",
    "ts": 1798002250000,
    "auto": 1,
-   "_score": 7.9
+   "_score": 7.9,
+   "resume": "Dak’Art 2026 a exploré la fragilité sous la direction de Mourad Montazami. 54 artistes et 22 designers ont exposé autour de cinq axes. Le Congo et le Sénégal ont présenté leurs pavillons respectifs. L'événement a montré comment l'art peut transformer la fragilité en création et solidarité.",
+   "titreFr": "Dak’Art 2026 : Art Africain et Fragilité"
   },
   {
    "id": "auto_4stp1f",
@@ -1089,7 +1091,9 @@
    "auto": 1,
    "apply": "mailto:gravureauxcentregards@gmail.com",
    "applyKind": "mail",
-   "_score": 12.8
+   "_score": 12.8,
+   "resume": "L'association Villa des Cent Regards organise l'exposition La Gravure Aux Cents Regards 2027 pour artistes graveurs de la région Occitanie. Les candidatures sont ouvertes jusqu'au 31 janvier 2027. Les œuvres doivent être originales et réalisées manuellement. La sélection inclut des estampes, gravures et livres d'artistes. La Villa des Cent Regards à Montpellier accueille l'exposition du 23 au 29 mai 2027. Les artistes sélectionnés doivent adhérer à l'association pour une cotisation annuelle de 10 €. La convention d'exposition sera signée par les artistes retenus.",
+   "titreFr": "Appel à candidatures pour La Gravure Aux Cents Regards 2027"
   },
   {
    "id": "auto_19iza6f",
@@ -1108,7 +1112,9 @@
    "img": "",
    "ts": 1797954190000,
    "auto": 1,
-   "_score": 12.2
+   "_score": 12.2,
+   "resume": "L' appel à candidatures pour Espace Saint Ravy à Montpellier s'adresse aux artistes débutants pour la saison 2027-2028. Sept artistes seront sélectionnés pour une exposition de 4 semaines. Les candidats doivent soumettre une lettre de motivation, un CV, 15 reproductions d'œuvres et une attestation de domiciliation. La date limite de candidature est le 12 février 2027. Les résultats seront communiqués en avril ou mai 2027.",
+   "titreFr": "Appel à candidatures Espace Saint Ravy 2027-2028"
   },
   {
    "id": "auto_4o8wub",
@@ -1152,7 +1158,9 @@
    "auto": 1,
    "apply": "https://www.etxepare.eus/en/kometak-artistic-residencies-open-call-2026#form-download-block",
    "applyKind": "form",
-   "_score": 17.5
+   "_score": 17.5,
+   "resume": "Kometak #2 est un appel à candidatures pour des résidences artistiques entre le Basque Country et Nouvelle-Aquitaine. Organisé par l'Institut Etxepare, le Centre d'Art Contemporain Huarte et Zébra3, il offre des résidences de six semaines pour des artistes plasticiens. Les artistes sélectionnés exposeront à Pamplona. Les candidatures sont ouvertes jusqu'au 31 janvier 2027.",
+   "titreFr": "Appel à candidatures Kometak #2"
   },
   {
    "id": "auto_1vrf052",
@@ -1528,7 +1536,9 @@
    "img": "https://www.leral.net/photo/art/grande/99029815-69237143.jpg?v=1797368765",
    "ts": 1797365160000,
    "auto": 1,
-   "_score": 6.1
+   "_score": 6.1,
+   "resume": "Dak'Art 2026 met en avant des œuvres qui mêlent mémoire, savoirs ancestraux et technologies numériques. Des artistes de diverses nationalités exposent des dispositifs multimédias questionnant la mémoire collective et les transformations contemporaines. Cette édition souligne la convergence de l'art traditionnel et de l'innovation technologique, offrant une nouvelle dimension à l'expression artistique africaine.",
+   "titreFr": "Dak'Art 2026 : art contemporain africain et numérique"
   },
   {
    "id": "auto_7a74zf",
