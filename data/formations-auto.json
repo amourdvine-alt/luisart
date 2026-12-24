@@ -1,18 +1,6 @@
 {
- "updated": 1797855572863,
+ "updated": 1798113387037,
  "items": [
-  {
-   "t": "À Lamballe-Armor, un nouveau cours de sculpture à Art’l, avec Mara Dominioni",
-   "d": "",
-   "src": "Le Télégramme",
-   "site": "https://www.letelegramme.fr",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeUFocWUxT0NVcUlDSVp5MjlKX0NuTkFiUk96enZjaTN4QXV1UXl1M3JiR2RxYVhST0UxWEZyN2hNT3hKT0lYdk52TklJUVRMUERzRXdLWHM0bGFKQjVLWDg3blg3b0pfbkJkb1VweGxPdk9Gd2JPYWU4bktmSUVOdDFwODhlVmVRaVZ3Rkl1bTdPaTM3ZHEweklMS2FNR1Fuejk3c2pjbVhlYTN2ODJmUmp4SUdDVTFJS2hSbzJDSEV5blM0LWo4T3J3eDJPem1NMHM0b1dKd3lnOTJGdkRFLVJB?oc=5",
-   "lang": "fr",
-   "free": false,
-   "ty": "article",
-   "cat": "Techniques et pratique",
-   "ci": false
-  },
   {
    "t": "Web Zone : Raimiti Ravello lance des cours de peinture en ligne",
    "d": "Plus besoin d’attendre un vernissage pour découvrir les oeuvres de nos artistes préférés. Aujourd’hui, l’art sort des galeries et se montre sur la Toile. Au fenua, on connait tous ou presque les oeuvres du peintre Raimiti Ravello, petit-fils de François Ravello, également artiste. Mais c’est principalement grâce aux réseaux sociaux que le plus jeune s’est […]",
@@ -74,18 +62,6 @@
    "lang": "fr",
    "free": false,
    "ty": "cours",
-   "cat": "Techniques et pratique",
-   "ci": false
-  },
-  {
-   "t": "Apprendre à dessiner, les leçons de dessin en ligne tous niveaux",
-   "d": "Apprendre à dessiner est une école de formation en ligne spécialisée dans les arts, qui propose des cours accessibles à tous les niveaux pour apprendre le dessin à son rythme.",
-   "src": "Les Adresses Incontournables",
-   "site": "https://www.marieclaire.fr",
-   "url": "https://www.marieclaire.fr/adresses-incontournables/apprendre-a-dessiner",
-   "lang": "fr",
-   "free": false,
-   "ty": "article",
    "cat": "Techniques et pratique",
    "ci": false
   },
@@ -203,6 +179,32 @@
    "ty": "cours",
    "cat": "Histoire de l’art",
    "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2022/01/2022_perroquetprincipalbis-tt-width-1200-height-630-fill-0-crop-1-bgcolor-ffffff.jpg",
+   "ci": false
+  },
+  {
+   "t": "« Elles font l’art » : Beaubourg lance un Mooc pour découvrir la face cachée de l’histoire de l’art",
+   "d": "Prêts pour une petite formation féministe au centre Pompidou ? Une approche ludique, pédagogique, interactive et passionnante sur l’apport des plasticiennes, peintres, photog...",
+   "src": "L'Humanité",
+   "site": "https://www.humanite.fr",
+   "url": "https://www.humanite.fr/culture-et-savoir/mooc/elles-font-lart-beaubourg-lance-un-mooc-pour-decouvrir-la-face-cachee-de-lhistoire-de-lart-699146",
+   "lang": "fr",
+   "free": false,
+   "ty": "cours",
+   "cat": "Histoire de l’art",
+   "img": "https://www.humanite.fr/wp-content/uploads/2021/01/81969.HR_.jpg",
+   "ci": false
+  },
+  {
+   "t": "Des cours d'Histoire de l'art gratuits et sans bouger de chez vous grâce au Grand Palais",
+   "d": "En association avec la Fondation Orange, le Grand Palais vous offre gratuitement l'accès à des cours en ligne sur l'Histoire de l'art.",
+   "src": "femina.fr",
+   "site": "https://www.femina.fr",
+   "url": "https://www.femina.fr/article/des-cours-d-histoire-de-l-art-gratuits-et-sans-bouger-de-chez-vous-grace-au-grand-palais",
+   "lang": "fr",
+   "free": false,
+   "ty": "article",
+   "cat": "Histoire de l’art",
+   "img": "https://images.femina.fr/08x048zy0gz9/68d565290cac2df420b8b08a/8aa67a668c1fe74833c7bb205f0da3a1/mooc-couleurs-fb1200x714.jpg?q=80&fm=webp&w=1200&h=806",
    "ci": false
   },
   {
@@ -414,6 +416,19 @@
    "ci": false
   },
   {
+   "t": "« Une brève histoire de la photographie » : un MOOC gratuit sur la photo",
+   "d": "La Rmn-Grand Palais et la Fondation Orange s'associent à l'occasion d'un 4ème MOOC dédié à la photographie. Les inscriptions sont ouvertes.",
+   "src": "Fisheye Magazine",
+   "site": "https://fisheyemagazine.fr",
+   "url": "https://fisheyemagazine.fr/article/une-breve-histoire-de-la-photographie-un-mooc-gratuit-sur-la-photo/",
+   "lang": "fr",
+   "free": false,
+   "ty": "cours",
+   "cat": "Photographie",
+   "img": "https://fisheyemagazine.fr//wp-content/uploads/import/2018/10/une-breve-histoire-de-la-photographie-un-mooc-gratuit-sur-la-photo-1024x576.png",
+   "ci": false
+  },
+  {
    "t": "Photographie : COVERAGE organise un atelier de formation",
    "d": "Samedi 31 août 2013. Bingerville. La structure COVERAGE dirigée par le photographe professionnel, Thierry Gouégnon a organisé un atelier de formation en photographie (Worhshop) à l’attention de férus de ce métier.",
    "src": "Abidjan.net News",
@@ -440,7 +455,7 @@
   },
   {
    "t": "Le MOOC sur l’art autochtone s’enrichit",
-   "d": "L’UQAM et le MBAM ajoutent trois webinaires à l’offre de cours en ligne avec des personnalités reconnues en art contemporain autochtone.",
+   "d": "",
    "src": "Actualités UQAM",
    "site": "https://actualites.uqam.ca",
    "url": "https://actualites.uqam.ca/2024/le-mooc-sur-lart-autochtone-senrichit/",
@@ -448,7 +463,6 @@
    "free": false,
    "ty": "cours",
    "cat": "Autres formations",
-   "img": "https://actualites.uqam.ca/wp-content/uploads/2024/02/mooc-autochtones.jpg",
    "ci": false
   },
   {
@@ -466,15 +480,14 @@
   },
   {
    "t": "Maliyo Games et Google offrent une formation en ligne gratuite pour les artistes de jeux vidéo en Afrique",
-   "d": "Le studio de développement de jeux mobiles Maliyo Games s’est associé à Google pour lancer un programme de formation en",
-   "src": "AITN",
+   "d": "",
+   "src": "afriqueitnews.com",
    "site": "https://afriqueitnews.com",
    "url": "https://afriqueitnews.com/tech-media/maliyo-games-google-offrent-formation-ligne-gratuite-artistes-jeux-video-afrique/",
    "lang": "fr",
    "free": false,
    "ty": "article",
    "cat": "Autres formations",
-   "img": "https://afriqueitnews.com/wp-content/uploads/Maliyo-Games.jpeg",
    "ci": false
   },
   {
@@ -578,6 +591,19 @@
    "ty": "article",
    "cat": "Autres formations",
    "img": "https://storage.ghost.io/c/16/43/16435400-f27e-4b41-b5f7-d0c24f5ce4de/content/images/size/w1200/2026/03/AAP_1.png",
+   "ci": false
+  },
+  {
+   "t": "The best free online courses of 2025 on art, fashion and design",
+   "d": "Discover the top 5 free MOOC courses of 2025 focused on art, fashion, and design. Take advantage of opportunities offered by prestigious institutions to develop hobbies and acquire new skills.",
+   "src": "nss magazine",
+   "site": "https://www.nssmag.com",
+   "url": "https://www.nssmag.com/en/lifestyle/39406/mooc-best-online-courses-free-art-design-fashion-literature-2025",
+   "lang": "en",
+   "free": false,
+   "ty": "cours",
+   "cat": "Autres formations",
+   "img": "https://data2.nssmag.com/images/galleries/41644/corsionline_nssmag_orizzontale.webp",
    "ci": false
   }
  ]
