@@ -1051,7 +1051,9 @@
    "auto": 1,
    "apply": "https://framaforms.org/residence-artaud-appel-a-candidature-2027-1767696235",
    "applyKind": "form",
-   "_score": 9
+   "_score": 9,
+   "resume": "La Mairie du 4ème arrondissement de Lyon lance l'appel à candidatures pour la Résidence Artaud 2027, ouverte aux artistes émergents. Le local de 71 m² est situé au 39 rue Artaud, offrant un espace de travail gratuit. Les candidats doivent justifier d'une première expérience et être implantés dans le 4ème arrondissement. Les projets sont sélectionnés par un jury et les lauréats bénéficient d'une résidence de deux à six semaines. Les dossiers sont à soumettre en ligne avant le 7 février 2027 à minuit.",
+   "titreFr": "Résidence Artaud 2027 : appel à candidatures"
   },
   {
    "id": "auto_1lmza5c",
@@ -1070,7 +1072,9 @@
    "img": "https://www.artnews.com/wp-content/uploads/2026/12/prodld7544.jpg?w=400",
    "ts": 1798106400000,
    "auto": 1,
-   "_score": 8.5
+   "_score": 8.5,
+   "resume": "Roméo Mivekannin expose des peintures sur des toiles tachetées d'elises rituelles et d'archivages sur les 'zoos humains' coloniaux à Paris. Artistes beninois français, cette exposition au Musée du Quai Branly–Jacques Chirac dénonce le passé colonial français. Ces œuvres soulignent les expositions dégradantes d'Africains au 19e siècle. L'exposition met en lumière les liens entre l'art contemporain et la mémoire coloniale. Elle préfigure un retour symbolique des objets pillés vers le Bénin.",
+   "titreFr": "Roméo Mivekannin expose à Paris sur le passé colonial"
   },
   {
    "id": "auto_65pj8d",
@@ -1299,7 +1303,9 @@
    "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/hyperallergic-newspack-s3-amazonaws-com/uploads/2019/05/img_6809-1080x1039.jpg",
    "ts": 1797840000000,
    "auto": 1,
-   "_score": 7.2
+   "_score": 7.2,
+   "resume": "L'exposition 'The Tantalizing Photographic Figure' se déroule à l'1-54 Contemporary African Art Fair. Elle met en lumière des œuvres photographiques africaines, présentant des figures captivantes. Cette exposition est importante pour les artistes africains et attire un public international.",
+   "titreFr": "Exposition photographique à 1-54 Contemporary African Art Fair"
   },
   {
    "id": "auto_1l5103b",
