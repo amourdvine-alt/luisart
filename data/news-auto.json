@@ -1030,7 +1030,9 @@
    "img": "https://www.juliet-artmagazine.com/wp-content/uploads/2026/12/2_PieroPieri.jpg",
    "ts": 1798190629000,
    "auto": 1,
-   "_score": 8
+   "_score": 8,
+   "resume": "L'exposition 'The Stuff of Dreams' rassemble 120 œuvres d'artistes africains contemporains de 10 pays. Curée par Enrico Mascelloni, elle met en lumière des artistes comme Georges Lilanga et Esther Mahlangu, participants historiques comme 'Magiciens de la Terre'. L'accent est mis sur une esthétique novatrice dénuée d'exotisme, reflétant la modernité africaine. L'exposition, qui s'étend sur les années 1970 à 2026, souligne l'importance de la vision personnelle de chaque artiste.",
+   "titreFr": "Exposition d'art contemporain africain"
   },
   {
    "id": "auto_1aygz9c",
@@ -1049,7 +1051,9 @@
    "img": "https://media.3news.com/mocaad-render-b-1200x630.jpg",
    "ts": 1798182379000,
    "auto": 1,
-   "_score": 7.9
+   "_score": 7.9,
+   "resume": "Un ancien pénitencier pour femmes à Miami est transformé en musée d'art contemporain de l'Afrique diasporique. Le projet, nommé Miami MoCAAD, est prévu pour l'ancien quartier Overtown, historiquement noir. Le maire a annoncé le plan le 1er décembre, la même semaine où des peintures de Gideon Appah étaient exposées à Art Basel Miami Beach. Le coût total est estimé entre 105 et 115 millions de dollars, avec des phases de construction distinctes. L'architecte Zena Howard prévoit de créer des galeries de deux étages. Le musée ouvrira en trois ans, offrant des expositions virtuelles et des murs communautaires.",
+   "titreFr": "Ancien pénitencier de Miami devenu musée d'art africain diasporique"
   },
   {
    "id": "auto_37y4ry",
@@ -1093,7 +1097,9 @@
    "auto": 1,
    "apply": "https://www.421.online/opportunities/residency-program-2026/#:~:text=Submit%20your%20application%20and%20supporting",
    "applyKind": "section",
-   "_score": 20.5
+   "_score": 20.5,
+   "resume": "Le programme 421 Residency offre un espace de studio pour des artistes créatifs en 2027 dans les Emirats Arabes Unis. Il se déroule en deux cohortes de cinq mois chacune. Ouvert aux artistes de la région, il propose un environnement multidisciplinaire pour l'expérimentation. Il n'y a pas de frais, mais une date limite de candidature est fixée au 3 janvier 2027. Pour postuler, envoyez votre dossier avant cette date.",
+   "titreFr": "Residence pour artistes en 2027"
   },
   {
    "id": "auto_135l5dj",
