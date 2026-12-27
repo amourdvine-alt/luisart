@@ -1028,7 +1028,9 @@
    "img": "https://media.beauxarts.com/uploads/2026/12/unevallotton-paysage-avec-figures.--ricci.-tif-1300x975.jpg",
    "ts": 1798362036000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "La collection d'art de Jean Planque, un collectionneur suisse d'origine modeste, est exposée à Vevey. Elle comprend des œuvres de Cézanne, Bonnard, Picasso et Dubuffet. Planque, ancien œil de l'artiste Ernst Beyeler, a constitué cette collection avec peu de moyens. Depuis 1997, la fondation Suzanne et Jean Planque gère cette collection de 1250 œuvres, hébergée dans le musée Jenisch. Cette exposition met en lumière les goûts et les histoires derrière chaque tableau.",
+   "titreFr": "La collection d'art de Jean Planque à Vevey"
   },
   {
    "id": "auto_y0uzqc",
@@ -1047,7 +1049,9 @@
    "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/dragon_4-tt-width-653-height-466-fill-0-crop-0-bgcolor-eeeeee.jpg",
    "ts": 1798362004000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "L'article explore l'évolution des représentations artistiques des dragons au fil des siècles, de l'Antiquité à la fantasy moderne. Il souligne leur transformation des monstres terrifiants aux créatures bienveillantes, ainsi que leur rôle symbolique dans la culture médiévale et la fantasy contemporaine. Les artistes comme Frederic Leighton et Arnold Böcklin ont contribué à ces métamorphoses artistiques.",
+   "titreFr": "Histoire des dragons dans l'art"
   },
   {
    "id": "auto_kyimtm",
@@ -1465,7 +1469,9 @@
    "img": "https://www.leral.net/photo/art/grande/99102987-69352229.jpg?v=1797704500",
    "ts": 1797703200000,
    "auto": 1,
-   "_score": 6.1
+   "_score": 6.1,
+   "resume": "L'exposition 'Seyni Awa Camara en famille' à la Galerie Ourrouss rend hommage à la sculptrice et potière sénégalaise disparue. Organisée dans le Off de la 16e Biennale de Dakar, elle met en lumière son travail avec l'argile et sa trajectoire artistique. L'exposition souligne la transmission familiale de son art et sa résilience.",
+   "titreFr": "Exposition hommage à Seyni Awa Camara"
   },
   {
    "id": "auto_m07qop",
