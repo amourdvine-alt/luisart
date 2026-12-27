@@ -1022,7 +1022,9 @@
    "img": "",
    "ts": 1798400743617,
    "auto": 1,
-   "_score": 5
+   "_score": 5,
+   "resume": "Le Working-Class Creative Grant est une subvention de 500 euros annuelle pour artistes de la classe ouvrière du monde entier. Créé par un artiste, cette subvention est issue de ses propres revenus. Elle n'a pas de deadline et est attribuée tout au long de l'année. Les bénéficiaires peuvent utiliser les fonds selon leurs besoins. Aucune condition n'est attachée et aucun retour n'est attendu. Les candidatures sont acceptées en continu et incluent des artistes de diverses disciplines à travers le monde.",
+   "titreFr": "Subvention pour artistes de la classe ouvrière"
   },
   {
    "id": "auto_1opibwy",
@@ -1041,7 +1043,9 @@
    "img": "",
    "ts": 1798400743617,
    "auto": 1,
-   "_score": 5
+   "_score": 5,
+   "resume": "Le programme ren AiR propose des résidences artistiques pour artistes talentueux. Il offre quatre prix de 5 000 dollars et huit prix de 2 000 dollars. Les artistes doivent soumettre un projet et son documentation. Un jury composé d'artistes, de curateurs et d'éducateurs sélectionne les gagnants. Les applications sont ouvertes jusqu'au 26 novembre 2026.",
+   "titreFr": "Programme d'artiste en résidence ren AiR"
   },
   {
    "id": "auto_15mf6ry",
@@ -1060,7 +1064,9 @@
    "img": "https://spark.ac/og-grant.jpg",
    "ts": 1798400743617,
    "auto": 1,
-   "_score": 5
+   "_score": 5,
+   "resume": "Le Spark Grant offre quatre bourses de £2000, £1200, £1000 et £800 aux artistes britanniques pour réaliser un projet. Les candidats soumettent une idée et un portfolio, puis montrent leur travail lors d'une exposition à Londres en janvier 2027. Les gagnants reçoivent également une exposition, un badge, un certificat et une page permanente sur le site Spark. Les candidatures se ferment le 31 décembre 2026 à minuit.",
+   "titreFr": "Bourse Spark Grant : £5000 pour artistes britanniques"
   },
   {
    "id": "auto_1aknpzw",
@@ -1079,7 +1085,9 @@
    "img": "https://fefd83e78feb06a4f1a7.b-cdn.net/wp-content/uploads/Grounds_cr-Eden-Spence-351-1.jpg",
    "ts": 1798400743617,
    "auto": 1,
-   "_score": 5
+   "_score": 5,
+   "resume": "Cet appel à artistes vise une installation permanente dans un parc woodland. Les artistes doivent proposer un espace inclusif pour les jeunes et les familles, favorisant l'interaction avec la nature. Le projet sera développé de mars à mai. Les artistes doivent avoir une expérience en art public 3D. Le budget total est de 9000 livres sterling. Les candidatures sont acceptées sous forme de CV et de projet, avec des options alternatives. Les artistes sélectionnés rencontreront le projet d'ici le 18 janvier.",
+   "titreFr": "Appel à artistes pour une installation en forêt"
   },
   {
    "id": "auto_10hzgev",
@@ -1098,7 +1106,9 @@
    "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_palais_facteur_cheval_hauterives_mosquee-tt-width-653-height-878-fill-0-crop-0-bgcolor-eeeeee.jpg",
    "ts": 1798387212000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "Le Palais idéal du facteur Cheval, construit en Côte d'Ivoire à Hauterives de 1879 à 1912, est un chef-d'œuvre d'architecture naïve. Ferdinand Cheval y a intégré cinq détails surprenants, dont un tombeau égyptien et une mosquée, reflétant son universalisme. Ces éléments, inspirés de gravures et de gravures du Magasin pittoresque, montrent la créativité et la passion du facteur pour l'architecture. Pour un artiste, cela illustre l'importance de l'inspiration et de la créativité dans l'art naïf.",
+   "titreFr": "Le Palais idéal du facteur Cheval"
   },
   {
    "id": "auto_1oqfxj5",
@@ -1117,7 +1127,9 @@
    "img": "https://media.beauxarts.com/uploads/2026/12/websalome_rateau-12-1300x975.jpg",
    "ts": 1798380049000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "Ce texte présente cinq adresses parisiennes célèbres pour leur ambiance festive et artistique, allant du Bœuf sur le toit aux Années folles à Dawa, un rooftop moderne. Situées dans différents quartiers de la capitale, ces lieux offrent des expériences uniques, mêlant gastronomie, musique et décoration spectaculaire, parfaites pour les artistes en quête d'inspiration et de divertissement.",
+   "titreFr": "Cinq adresses parisiennes pour fêter l'art"
   },
   {
    "id": "auto_16gqg9t",
@@ -1178,7 +1190,9 @@
    "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_selection_expo_metiers_dart_2027_broderie_mtx-tt-width-653-height-979-fill-0-crop-0-bgcolor-eeeeee.jpg",
    "ts": 1798351237000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "Cette sélection présente onze expositions sur l'artisanat d'art en 2027 à travers la France. À Paris, l'exposition 'Habiller l'espace' explore la broderie et le tissage. Roubaix célèbre le jean, tandis que Lille expose Sheila Hicks. Aix-en-Provence présente des métiers d'art réinventés. Ces événements mettent en valeur la créativité des artisans d'art contemporains.",
+   "titreFr": "Expositions d'artisanat d'art en France en 2027"
   },
   {
    "id": "auto_liotro",
