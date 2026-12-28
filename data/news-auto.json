@@ -1087,7 +1087,9 @@
    "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_caillebotte_flaneur_rue_paris_pont-tt-width-653-height-524-fill-0-crop-0-bgcolor-eeeeee.jpg",
    "ts": 1798437639000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "Gustave Caillebotte est un peintre impressionniste qui a capturé la vie moderne parisienne au XIXe siècle. Ses œuvres, comme 'Rue de Paris, temps de pluie', mettent en scène des flâneurs solitaires dans un Paris en transformation. Caillebotte utilise des perspectives audacieuses pour souligner la modernité technique et sociale. Ses peintures reflètent la solitude et la mélancolie de la ville haussmannienne, tout en montrant la cohabitation des classes sociales. Ces œuvres sont considérées comme des chefs-d'œuvre de la peinture urbaine impressionniste.",
+   "titreFr": "Gustave Caillebotte et la représentation urbaine"
   },
   {
    "id": "auto_11ifan3",
@@ -1106,7 +1108,9 @@
    "img": "https://media.beauxarts.com/uploads/2026/12/unekarel-appel-47-000345-02-1300x975.jpg",
    "ts": 1798437619000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "CoBrA est un mouvement artistique né en 1948 en Belgique, aux Pays-Bas et au Danemark. Porté par des artistes comme Asger Jorn et Karel Appel, il s'inspire de l'art brut et cherche l'authenticité artistique. Les œuvres sont colorées et allègres, mêlant peinture et sculpture. CoBrA influence l'art contemporain jusqu'à nos jours.",
+   "titreFr": "CoBrA : mouvement artistique éphémère"
   },
   {
    "id": "auto_4lbbua",
@@ -1125,7 +1129,9 @@
    "img": "https://on-the-move.org/sites/default/files/news/2026-12/SAC_OpenCalls_3-scaled.png.jpeg",
    "ts": 1798430400000,
    "auto": 1,
-   "_score": 20.7
+   "_score": 20.7,
+   "resume": "Le SAC International Curatorial Residency Programme 2027, organisé par Sant Andreu Contemporani en collaboration avec Fabra i Coats à Barcelone, offre une résidence à un curateur international. Celui-ci participera au jury du Miquel Casablancas Prize pour les arts visuels en 2027. La date limite de candidature est le 31 janvier 2027.",
+   "titreFr": "SAC International Curatorial Residency 2027"
   },
   {
    "id": "auto_10hzgev",
