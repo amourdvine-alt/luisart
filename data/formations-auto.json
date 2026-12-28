@@ -1,6 +1,18 @@
 {
- "updated": 1798113387037,
+ "updated": 1798465239090,
  "items": [
+  {
+   "t": "À Lamballe-Armor, un nouveau cours de sculpture à Art’l, avec Mara Dominioni",
+   "d": "",
+   "src": "Le Télégramme",
+   "site": "https://www.letelegramme.fr",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeUFocWUxT0NVcUlDSVp5MjlKX0NuTkFiUk96enZjaTN4QXV1UXl1M3JiR2RxYVhST0UxWEZyN2hNT3hKT0lYdk52TklJUVRMUERzRXdLWHM0bGFKQjVLWDg3blg3b0pfbkJkb1VweGxPdk9Gd2JPYWU4bktmSUVOdDFwODhlVmVRaVZ3Rkl1bTdPaTM3ZHEweklMS2FNR1Fuejk3c2pjbVhlYTN2ODJmUmp4SUdDVTFJS2hSbzJDSEV5blM0LWo4T3J3eDJPem1NMHM0b1dKd3lnOTJGdkRFLVJB?oc=5",
+   "lang": "fr",
+   "free": false,
+   "ty": "article",
+   "cat": "Techniques et pratique",
+   "ci": false
+  },
   {
    "t": "Web Zone : Raimiti Ravello lance des cours de peinture en ligne",
    "d": "Plus besoin d’attendre un vernissage pour découvrir les oeuvres de nos artistes préférés. Aujourd’hui, l’art sort des galeries et se montre sur la Toile. Au fenua, on connait tous ou presque les oeuvres du peintre Raimiti Ravello, petit-fils de François Ravello, également artiste. Mais c’est principalement grâce aux réseaux sociaux que le plus jeune s’est […]",
@@ -79,15 +91,16 @@
    "ci": false
   },
   {
-   "t": "Betton. Cours de dessin et peinture avec Evgenia Artyukh",
-   "d": "",
-   "src": "Ouest-France",
-   "site": "https://www.ouest-france.fr",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLWJmbUk5MzdDMTBxYllVa05rLU9WaU1PTFRjWUQ2Z1QzODlHUHVNb2RvdlNITVMtTmUzNzBKbUh1WG9IUk9RTm1DYjZPZHFnbkQzWERpMGpGSjZlTHpHT08tY1V4VDdQcjQ0ZE8xODFSN3Z1aGgtaHlHTEoxM1NPbHlnZmpsMlFHRmxzXzVuTWcyMUk4ZmZxV1kwWXZiaVQ1QTBaYUR6eDg5dm1UMEpKNWdYaUxJbEdaNzJGSWhkSndPZ1doX25Sd0xINUxRU1JHa1U2X0E1UjRVUQ?oc=5",
+   "t": "La Cité de la BD propose des cours en ligne pour tout savoir sur la bande dessinée",
+   "d": "Dès le lundi 30 novembre prochain, la Cité de la bande dessinée d'Angoulême et la Fondation Orange proposent de suivre un cours en ligne gratuit pour tout savoir sur le 9e art. Histoire de la bande dessinée, codes de lecture, liens avec les autres arts, et étapes de la création d’un album seront abordés à l'occasion de ces cours, pensés par une équipe d’animateurs et d’experts.",
+   "src": "ActuaLitté.com",
+   "site": "https://actualitte.com",
+   "url": "https://actualitte.com/article/4693/edition/la-cite-de-la-bd-propose-des-cours-en-ligne-pour-tout-savoir-sur-la-bande-dessinee",
    "lang": "fr",
    "free": false,
    "ty": "article",
    "cat": "Techniques et pratique",
+   "img": "https://actualitte.com/uploads/images/29872492865_ff36e9639f_z-9da3d9a6-ca0e-4645-afe6-4653485916ec.jpg",
    "ci": false
   },
   {
@@ -182,29 +195,16 @@
    "ci": false
   },
   {
-   "t": "« Elles font l’art » : Beaubourg lance un Mooc pour découvrir la face cachée de l’histoire de l’art",
-   "d": "Prêts pour une petite formation féministe au centre Pompidou ? Une approche ludique, pédagogique, interactive et passionnante sur l’apport des plasticiennes, peintres, photog...",
-   "src": "L'Humanité",
-   "site": "https://www.humanite.fr",
-   "url": "https://www.humanite.fr/culture-et-savoir/mooc/elles-font-lart-beaubourg-lance-un-mooc-pour-decouvrir-la-face-cachee-de-lhistoire-de-lart-699146",
+   "t": "« Elles font l’art » (MOOC)",
+   "d": "En ligne sur le site du Centre Georges Pompidou.",
+   "src": "L’Anticapitaliste",
+   "site": "https://lanticapitaliste.org",
+   "url": "https://lanticapitaliste.org/opinions/culture/elles-font-lart-mooc",
    "lang": "fr",
    "free": false,
    "ty": "cours",
    "cat": "Histoire de l’art",
-   "img": "https://www.humanite.fr/wp-content/uploads/2021/01/81969.HR_.jpg",
-   "ci": false
-  },
-  {
-   "t": "Des cours d'Histoire de l'art gratuits et sans bouger de chez vous grâce au Grand Palais",
-   "d": "En association avec la Fondation Orange, le Grand Palais vous offre gratuitement l'accès à des cours en ligne sur l'Histoire de l'art.",
-   "src": "femina.fr",
-   "site": "https://www.femina.fr",
-   "url": "https://www.femina.fr/article/des-cours-d-histoire-de-l-art-gratuits-et-sans-bouger-de-chez-vous-grace-au-grand-palais",
-   "lang": "fr",
-   "free": false,
-   "ty": "article",
-   "cat": "Histoire de l’art",
-   "img": "https://images.femina.fr/08x048zy0gz9/68d565290cac2df420b8b08a/8aa67a668c1fe74833c7bb205f0da3a1/mooc-couleurs-fb1200x714.jpg?q=80&fm=webp&w=1200&h=806",
+   "img": "https://lanticapitaliste.org/sites/default/files/styles/pour_facebook/public/ellesfontlart.png?itok=Q6ZQ7r8C",
    "ci": false
   },
   {
@@ -257,19 +257,6 @@
    "ty": "cours",
    "cat": "Histoire de l’art",
    "img": "https://media.beauxarts.com/uploads/2017/07/unnamed-e1499433963263-1.jpg",
-   "ci": false
-  },
-  {
-   "t": "« L’instant figé, quand l’art saisit le mouvement », le nouveau MOOC du Louvre et Orange",
-   "d": "À l’occasion de l’exposition « Corps en mouvement. La danse au musée », qui se tient actuellement à la Petite Galerie du musée du Louvre, un MOOC est proposé en collaboration avec Orange autour de l’instant figé et de l’art en mouvement.",
-   "src": "Connaissance des Arts",
-   "site": "https://www.connaissancedesarts.com",
-   "url": "https://www.connaissancedesarts.com/arts-expositions/linstant-fige-quand-lart-saisit-le-mouvement-le-nouveau-mooc-du-louvre-et-orange-1162198/",
-   "lang": "fr",
-   "free": false,
-   "ty": "cours",
-   "cat": "Histoire de l’art",
-   "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2017/02/854739-500x281-tt-width-653-height-630-fill-0-crop-1-bgcolor-ffffff.jpg",
    "ci": false
   },
   {
@@ -416,19 +403,6 @@
    "ci": false
   },
   {
-   "t": "« Une brève histoire de la photographie » : un MOOC gratuit sur la photo",
-   "d": "La Rmn-Grand Palais et la Fondation Orange s'associent à l'occasion d'un 4ème MOOC dédié à la photographie. Les inscriptions sont ouvertes.",
-   "src": "Fisheye Magazine",
-   "site": "https://fisheyemagazine.fr",
-   "url": "https://fisheyemagazine.fr/article/une-breve-histoire-de-la-photographie-un-mooc-gratuit-sur-la-photo/",
-   "lang": "fr",
-   "free": false,
-   "ty": "cours",
-   "cat": "Photographie",
-   "img": "https://fisheyemagazine.fr//wp-content/uploads/import/2018/10/une-breve-histoire-de-la-photographie-un-mooc-gratuit-sur-la-photo-1024x576.png",
-   "ci": false
-  },
-  {
    "t": "Photographie : COVERAGE organise un atelier de formation",
    "d": "Samedi 31 août 2013. Bingerville. La structure COVERAGE dirigée par le photographe professionnel, Thierry Gouégnon a organisé un atelier de formation en photographie (Worhshop) à l’attention de férus de ce métier.",
    "src": "Abidjan.net News",
@@ -454,8 +428,21 @@
    "ci": false
   },
   {
+   "t": "Ateliers du Sahel : Une dizaine de journalistes formés sur l'interprétation de l’art visuel et l’écriture…",
+   "d": "En prélude de la Biennale, L’association de la presse Culturelle (APCS), en collaboration avec les ateliers du Sahel et de l’artiste plasticien Kalidou Kassé a procédé à l’ouverture officielle de l’atelier de formation et de partage autour des critères et perspectives de lecture e...",
+   "src": "DAKARACTU.COM",
+   "site": "https://www.dakaractu.com",
+   "url": "https://www.dakaractu.com/Ateliers-du-Sahel-Une-dizaine-de-journalistes-formes-sur-l-interpretation-de-l-art-visuel-et-l-ecriture-des-critiques-d_a253610.html",
+   "lang": "fr",
+   "free": false,
+   "ty": "article",
+   "cat": "Autres formations",
+   "img": "https://www.dakaractu.com/photo/art/grande/82991630-59471166.jpg?v=1727107385",
+   "ci": false
+  },
+  {
    "t": "Le MOOC sur l’art autochtone s’enrichit",
-   "d": "",
+   "d": "L’UQAM et le MBAM ajoutent trois webinaires à l’offre de cours en ligne avec des personnalités reconnues en art contemporain autochtone.",
    "src": "Actualités UQAM",
    "site": "https://actualites.uqam.ca",
    "url": "https://actualites.uqam.ca/2024/le-mooc-sur-lart-autochtone-senrichit/",
@@ -463,6 +450,7 @@
    "free": false,
    "ty": "cours",
    "cat": "Autres formations",
+   "img": "https://actualites.uqam.ca/wp-content/uploads/2024/02/mooc-autochtones.jpg",
    "ci": false
   },
   {
@@ -480,14 +468,15 @@
   },
   {
    "t": "Maliyo Games et Google offrent une formation en ligne gratuite pour les artistes de jeux vidéo en Afrique",
-   "d": "",
-   "src": "afriqueitnews.com",
+   "d": "Le studio de développement de jeux mobiles Maliyo Games s’est associé à Google pour lancer un programme de formation en",
+   "src": "AITN",
    "site": "https://afriqueitnews.com",
    "url": "https://afriqueitnews.com/tech-media/maliyo-games-google-offrent-formation-ligne-gratuite-artistes-jeux-video-afrique/",
    "lang": "fr",
    "free": false,
    "ty": "article",
    "cat": "Autres formations",
+   "img": "https://afriqueitnews.com/wp-content/uploads/Maliyo-Games.jpeg",
    "ci": false
   },
   {
@@ -496,6 +485,18 @@
    "src": "Bonjoursenior.fr",
    "site": "https://www.bonjoursenior.fr",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcDV2TDVoMzRBNHExSWttZHZQNW5xdDNYTHNLd05BZHRfZzVwTS0wNWVuWFZmSEJhYXYybHRDNUg1RnRJYkNGN3FGQTVZazlRcVB3XzdmaWxDS19JZWZyRS1hUEJPakVBdjRXRHlKSWFKeExvV0kyeXFfRTlMdU1Zb1JxOHlmcjFNSDRYMWFwNTJxVGtkM3FnU1JYRG1uZw?oc=5",
+   "lang": "fr",
+   "free": false,
+   "ty": "article",
+   "cat": "Autres formations",
+   "ci": false
+  },
+  {
+   "t": "École supérieure des Beaux-Arts : L'atelier des talents",
+   "d": "",
+   "src": "El Moudjahid",
+   "site": "https://www.elmoudjahid.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1yclpGQjJXdVhyWGVMTk9ZdVNuX2hrVmFBWldkNFlkczRzZDc2Tm90MVFSR25UcTlEQkp5NkJ2bE5xY244QTk3RGV0WHp1TTZYYk1QQWN5a1lGemlES1FOTHpLRjl5ZUVMVEVWMDJGZGNLczZRU2ZtVWRXTmFwMjRhNmQtTV9zSjh4QzBJN3hKWVJwVVMwWWpQcjNNTGFs?oc=5",
    "lang": "fr",
    "free": false,
    "ty": "article",
