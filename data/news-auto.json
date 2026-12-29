@@ -1020,7 +1020,9 @@
    "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_barye_sculpture_reims-tt-width-653-height-754-fill-0-crop-0-bgcolor-eeeeee.jpg",
    "ts": 1798564683000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "Le musée des Beaux-Arts de Reims, fermé depuis 2019, rouvrira ses portes en juin 2027 après huit années de travaux. Il accueillera 1 200 œuvres, notamment des peintures de Monet et Renoir, des sculptures de Rodin et des portraits de Cranach. L'architecte Francisco Aires Mateus a conçu une nouvelle architecture accueillant 7 200 m2 d'expositions. L'ouverture sera marquée par un week-end gratuit en janvier 2027.",
+   "titreFr": "Réouverture du musée des Beaux-Arts de Reims en 2027"
   },
   {
    "id": "auto_1duhooi",
@@ -1039,7 +1041,9 @@
    "img": "https://media.beauxarts.com/uploads/2026/12/unedante-gabriel-rossetti-helen-of-troy-1863-previously-thought-to-be-the-flaming-heart-oil-paint-on-panel.--the-fitzwilliam-museum-university-of-cambridge-1300x975.jpg",
    "ts": 1798560027000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "Un portrait de Dante Gabriel Rossetti, longtemps considéré comme une copie, a été authentifié au Fitzwilliam Museum de Cambridge. Cette peinture, initialement intitulée 'The Flaming Heart', est maintenant rebaptisée 'Hélène de Troie' et datée de 1863. L'artiste a peint deux versions de ce tableau la même année, l'une étant celle qui a été attribuée à un copiste. Cette découverte enrichit le catalogue du peintre préraphaélite et remet en lumière son travail de l'époque.",
+   "titreFr": "Portrait de Dante Gabriel Rossetti authentifié"
   },
   {
    "id": "auto_14uw0jq",
@@ -1077,7 +1081,9 @@
    "img": "https://media.beauxarts.com/uploads/2026/12/quiz-beaux-arts-20-1-1300x812.png",
    "ts": 1798554863000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "Ce quiz explore les plus grandes polémiques de l'art à travers les siècles, de Véronèse à Claire Tabouret, en 15 questions. Il aborde des œuvres déboulonnées, des créations vilipendées et des monuments détestés. Les participants apprennent des dessous de ces controverses artistiques et des réponses sont disponibles pour approfondir les connaissances. Le quiz vise à tester la maîtrise de l'histoire de l'art et à inciter à l'exploration de l'Encyclo, la bibliothèque en ligne de Beaux Arts Magazine.",
+   "titreFr": "Quiz sur les controverses artistiques"
   },
   {
    "id": "auto_a024i",
@@ -1096,7 +1102,9 @@
    "img": "https://media.beauxarts.com/uploads/2026/12/schirn_presse_fini_les-fileuses_1954_c_galerie-minsky-schirn-6aeb4e52895abweb-1-1300x975.jpg",
    "ts": 1798553704000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "En 2027, les musées français mettront en lumière des artistes méritant le détour, comme Hendrick Goltzius, Jean Hey, Max Liebermann, Dina Vierny, Leonor Fini et Mela Muter. Ces expositions, qui se dérouleront dans différents musées, offrent une occasion unique de (re)découvrir des artistes importants mais peu connus du public.",
+   "titreFr": "Découvrir les artistes de 2027"
   },
   {
    "id": "auto_1uxc5hp",
