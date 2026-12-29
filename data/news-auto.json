@@ -1030,7 +1030,9 @@
    "img": "https://www.artnews.com/wp-content/uploads/2026/12/LAA_-005.jpeg?w=400",
    "ts": 1798480384000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "Sanaz Askari, une curatrice basée à Dubaï, travaille avec le prince Zayed bin Sultan bin Khalifa Al Nahyan pour exposer la meilleure art de la région du Moyen-Orient. Cette année, le marché de l'art du Moyen-Orient a connu un boom, avec des événements comme Art Basel Qatar et le Guggenheim Abu Dhabi. Les maisons de vente Christie's et Sotheby's ont renforcé leurs liens avec les collectionneurs du UAE. Pour un artiste, c'est un moment crucial pour se faire connaître dans cette région en pleine expansion.",
+   "titreFr": "Curatrice de la collection d'art de Zayed"
   },
   {
    "id": "auto_y79js8",
@@ -1049,7 +1051,9 @@
    "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_vallotton_portrait_-tt-width-653-height-699-fill-0-crop-0-bgcolor-eeeeee.jpg",
    "ts": 1798477259000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "Félix Vallotton, né en 1865, est un artiste franco-suisse qui a exploré divers genres, notamment le portrait, la gravure sur bois et le paysage composé. Son œuvre, exposée dans l'exposition 'Vallotton. La comédie humaine', met en lumière sa capacité à transcrire des émotions psychologiques et à critiquer la société. Ses portraits sont caractérisés par un jeu subtil entre réalisme et abstraction, tandis que ses gravures sur bois démontrent une maîtrise graphique remarquable. Vallotton a également développé le concept de 'paysage composé', créant des scènes évocatrices à partir de notes prises sur le vif.",
+   "titreFr": "Félix Vallotton, peintre du mystère et de la vérité travestie"
   },
   {
    "id": "auto_1oicvgl",
@@ -1068,7 +1072,9 @@
    "img": "https://media.beauxarts.com/uploads/2025/10/modmusee_dorsay_north-west_view_paris_7e_140402-1300x975.jpg",
    "ts": 1798474685000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "Le 1er janvier 2027, plusieurs musées parisiens restent ouverts, offrant des expositions variées comme celle de Barbara Kruger à la Bourse de Commerce, une rétrospective Mary Cassatt à l'Orsay et des œuvres d'Andy Warhol au musée du Luxembourg. Les artistes contemporains comme Vija Celmins et Yu Nishimura sont également présentés.",
+   "titreFr": "Expositions d'art à Paris le 1er janvier"
   },
   {
    "id": "auto_ziw6rw",
@@ -1125,7 +1131,9 @@
    "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_milan_cheval-tt-width-653-height-490-fill-0-crop-0-bgcolor-eeeeee.jpg",
    "ts": 1798447772000,
    "auto": 1,
-   "_score": 5.3
+   "_score": 5.3,
+   "resume": "Milan est une ville italienne riche en histoire artistique, particulièrement liée à Léonard de Vinci. Cette exposition explore les traces du Maître à travers ses œuvres et inventions, de la Pinacothèque Ambrosienne au Château des Sforza, en passant par la Cène à la Scala. La ville offre une immersion complète dans l'œuvre de Léonard de Vinci, mêlant art et ingénierie.",
+   "titreFr": "Milan, capitale de Léonard de Vinci"
   },
   {
    "id": "auto_99o2j2",
