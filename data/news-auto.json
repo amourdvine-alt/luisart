@@ -1007,7 +1007,9 @@
    "img": "https://media.beauxarts.com/uploads/2026/12/web25-01838092-man-ray-tete-de-venus-maquillee-2019.4.4-1300x975.jpg",
    "ts": 1798621206000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "En 2026, quatre expositions ont séduit le public en France : Camille Claudel à Pont-Aven, la Vénus d'Arles à Arles, Pierre Paulin à Montpellier et Henri-Gabriel Ibels à Albi. Ces événements ont connu un grand succès, attirant de nombreux visiteurs et marquant des records de fréquentation pour certains musées.",
+   "titreFr": "Expositions artistiques populaires en 2026"
   },
   {
    "id": "auto_1ya09ko",
@@ -1026,7 +1028,9 @@
    "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cdajan27_vever_2-tt-width-653-height-833-fill-0-crop-0-bgcolor-eeeeee.jpg",
    "ts": 1798610421000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "Une exposition à Metz met en lumière les trésors Art nouveau de la maison Vever, fondée en 1821, jusqu'au 18 mai. Cette maison a employé des artistes comme René Lalique et Eugène Grasset. L'exposition, au musée de la Cour d'Or, présente des bijoux magnifiant la nature et la féminité avec raffinement. Elle souligne l'importance de Vever dans l'Art nouveau et les arts décoratifs.",
+   "titreFr": "Exposition Vever à Metz"
   },
   {
    "id": "auto_9ro0e7",
@@ -1047,7 +1051,9 @@
    "auto": 1,
    "apply": "https://kagcag.usask.ca/engage/special-projects/structurist/fellowship.php#:~:text=Application%20Submission%20All%20applications%20must",
    "applyKind": "section",
-   "_score": 18.8
+   "_score": 18.8,
+   "resume": "La Bourse de recherche créative structuriste (SCRF) de l'Université de Saskatchewan vise à poursuivre les intentions critiques de la revue The Structurist, fondée en 1960. Cette bourse est ouverte à des artistes canadiens et internationaux et offre un budget de 20 000 CAD. Les projets doivent être présentés sous forme publique et inclure un séminaire, un colloque ou une conférence à Saskatoon. Les candidats doivent travailler sur des thèmes liés à l'art et à l'écologie. La date limite de candidature est le 12 janvier 2027.",
+   "titreFr": "Bourse de recherche créative structuriste à l'Université de Saskatchewan"
   },
   {
    "id": "auto_bzj2du",
