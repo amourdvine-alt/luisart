@@ -984,7 +984,9 @@
    "img": "https://www.artnews.com/wp-content/uploads/2026/12/GettyImages-2275151806.jpg?w=400",
    "ts": 1798664539000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "Une exposition à El Museo del Barrio à New York a suscité des controverses en proposant des théories du complot sur 9/11. Parmi celles-ci, l'idée que les avions ont été pilotés à distance, que les tours jumelles étaient armées d'explosifs et que l'attaque était une manipulation pour justifier une guerre. L'événement a eu lieu en septembre pour marquer le 25e anniversaire de l'attaque. Ces théories ont été critiquées pour leur nature conspirationniste et leur impact potentiel sur la perception de l'histoire artistique et culturelle.",
+   "titreFr": "Exposition sur 9/11 suscite controverses"
   },
   {
    "id": "auto_1rxoakl",
@@ -1003,7 +1005,9 @@
    "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/11/cdadec26_coree_1-tt-width-653-height-303-fill-0-crop-0-bgcolor-eeeeee.jpg",
    "ts": 1798648211000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "Paris propose 15 expositions en janvier, allant de Monet à Warhol. Des œuvres de Rosa Bonheur et de Paul Cézanne sont présentées, ainsi que des dessins d'Andy Warhol. L'exposition sur Cézanne met l'accent sur son influence sur les artistes modernes. D'autres expositions couvrent l'art coréen et la collection Pinault, offrant une variété d'œuvres pour tous les goûts artistiques.",
+   "titreFr": "Expositions d'art à Paris en janvier"
   },
   {
    "id": "auto_6ezthf",
@@ -1022,7 +1026,9 @@
    "img": "https://www.artnews.com/wp-content/uploads/2026/12/Foto-edificio-General-Ricardos.jpeg?w=400",
    "ts": 1798645518000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "Patrizia Sandretto Re Rebaudengo, collectionneuse italienne, a obtenu l'approbation du conseil municipal de Madrid pour transformer un bâtiment historique en musée d'art privé. Situé dans le quartier résidentiel de Carabanchel, près du Prado et du Reina Sofía, ce projet a été longtemps en attente. L'ouverture est attendue prochainement.",
+   "titreFr": "Patrizia Sandretto veut ouvrir un grand musée à Madrid"
   },
   {
    "id": "auto_yguarz",
@@ -1041,7 +1047,9 @@
    "img": "https://media.beauxarts.com/uploads/2026/12/une1280px-the_lady_shepenhor_the_hunterian_museum_glasgow_university.--wikimedia-commons-1300x975.jpg",
    "ts": 1798641738000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "Des momies égyptiennes sont retirées de musées britanniques en 2026 pour respecter les défunts. Le Kelvingrove Art Gallery and Museum a caché Nekht, un prêtre momifié. Manchester a mis Asru en réserve. Ces décisions s'inscrivent dans un mouvement éthique plus large. Le British Museum préfère maintenir l'exposition pour son intérêt scientifique. L'Égypte continue d'exposer ses momies.",
+   "titreFr": "Retrait de momies britanniques en respect des défunts"
   },
   {
    "id": "auto_1wdgewf",
@@ -1209,7 +1217,9 @@
    "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_exposition_ginadda_nouvelle_ecole_paris_manessier-tt-width-653-height-449-fill-0-crop-0-bgcolor-eeeeee.jpg",
    "ts": 1798556416000,
    "auto": 1,
-   "_score": 5.2
+   "_score": 5.2,
+   "resume": "L'exposition à la Fondation Pierre Gianadda présente 100 œuvres de la Nouvelle École de Paris, une collection rassemblée par Michel Pfulg depuis 50 ans. Cette école non-figurative, qui émerge dans les années 1940, inclut des artistes comme Manessier, Le Moal et Vieira da Silva. L'exposition met en valeur des peintres ancrés dans le réel et des sculptures modernes. Elle offre une vue complète sur cette période artistique importante.",
+   "titreFr": "Exposition de la Nouvelle École de Paris en Suisse"
   },
   {
    "id": "auto_1ummi32",
