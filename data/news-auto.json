@@ -888,7 +888,9 @@
    "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cdadec26_matisse_nature_morte-tt-width-653-height-530-fill-0-crop-0-bgcolor-eeeeee.jpg",
    "ts": 1798718409000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "Ce texte explore les œuvres majeures d'Henri Matisse, de ses premières expériences fauves aux célèbres gouaches découpées, en passant par des portraits et des intérieurs colorés. Ces œuvres témoignent de sa quête d'harmonie et de liberté artistique, influencée par la lumière du Sud de la France. Elles incluent des peintures comme 'Luxe, calme et volupté', 'Intérieur à Collioure' et 'Les Tapis rouges', qui marquent des tournants dans son style. Matisse utilise la couleur pour structurer ses compositions et exprimer des émotions, influençant ainsi l'art du XXe siècle.",
+   "titreFr": "12 chefs-d'œuvre de Matisse marquant l'histoire de l'art"
   },
   {
    "id": "auto_zr5d1v",
@@ -907,7 +909,9 @@
    "img": "https://media.beauxarts.com/uploads/2026/12/unescala_0170150-1300x975.jpg",
    "ts": 1798707615000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "L'exposition 'Surréelles' au musée d'Arts de Nantes met en lumière les talents des femmes surréalistes, souvent marginalisées. Elle présente des artistes comme Meret Oppenheim et Dorothea Tanning, ainsi que leurs contemporaines contemporaines. Cette exposition, qui fait partie d'une tendance mondiale de reconnaissance, souligne l'importance de ces créatrices dans l'avant-garde surréaliste.",
+   "titreFr": "Exposition surréelles à Nantes"
   },
   {
    "id": "auto_1fwfldn",
@@ -945,7 +949,9 @@
    "img": "https://media.beauxarts.com/uploads/2026/12/une1929-man-ray-_-bal-durant-le-tournage-des-mysteres-du-chateau-de-de-hyeres-janvier-1929-tirage-depoque-1300x975.jpg",
    "ts": 1798696830000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "Ce texte explore sept fêtes artistiques historiques, allant de Versailles au bal Proust, qui ont marqué l'histoire de l'art. Organisées par des artistes ou des esprits avant-gardistes, ces soirées mêlent costumes, décors, performances et musique. Elles ont lieu depuis des siècles, de Louis XIV à Andy Warhol, et ont souvent provoqué des réactions diverses, allant du scandale au succès. Pour un artiste, ces événements montrent l'importance de la créativité dans les fêtes et la façon dont elles peuvent devenir des œuvres d'art à part entière.",
+   "titreFr": "Fêtes artistiques marquantes de l'histoire"
   },
   {
    "id": "auto_irq3od",
@@ -964,7 +970,9 @@
    "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_fetes_charivari_fous_1-tt-width-653-height-782-fill-0-crop-0-bgcolor-eeeeee.jpg",
    "ts": 1798696805000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "Au Moyen Âge, des fêtes comme les 'fêtes des fous' retournent l'ordre social de décembre à l'Épiphanie. Des artistes comme Bosch et Bruegel les représentent, montrant des scènes de désordre et de brouillage des rôles. Ces célébrations, initialement religieuses, deviennent populaires et s'inscrivent dans le carnaval. Des chars de fous et des rituels burlesques caractérisent ces manifestations, qui mettent en scène des figures de fous et des scènes satiriques. Ces événements offrent un moment de libération sociale avant la reprise des règles ordinaires.",
+   "titreFr": "Les fêtes des fous au Moyen Âge : bouscule de l'ordre social"
   },
   {
    "id": "auto_hw5yf2",
