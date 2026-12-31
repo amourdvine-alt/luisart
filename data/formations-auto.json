@@ -1,18 +1,6 @@
 {
- "updated": 1798465239090,
+ "updated": 1798720961048,
  "items": [
-  {
-   "t": "À Lamballe-Armor, un nouveau cours de sculpture à Art’l, avec Mara Dominioni",
-   "d": "",
-   "src": "Le Télégramme",
-   "site": "https://www.letelegramme.fr",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeUFocWUxT0NVcUlDSVp5MjlKX0NuTkFiUk96enZjaTN4QXV1UXl1M3JiR2RxYVhST0UxWEZyN2hNT3hKT0lYdk52TklJUVRMUERzRXdLWHM0bGFKQjVLWDg3blg3b0pfbkJkb1VweGxPdk9Gd2JPYWU4bktmSUVOdDFwODhlVmVRaVZ3Rkl1bTdPaTM3ZHEweklMS2FNR1Fuejk3c2pjbVhlYTN2ODJmUmp4SUdDVTFJS2hSbzJDSEV5blM0LWo4T3J3eDJPem1NMHM0b1dKd3lnOTJGdkRFLVJB?oc=5",
-   "lang": "fr",
-   "free": false,
-   "ty": "article",
-   "cat": "Techniques et pratique",
-   "ci": false
-  },
   {
    "t": "Web Zone : Raimiti Ravello lance des cours de peinture en ligne",
    "d": "Plus besoin d’attendre un vernissage pour découvrir les oeuvres de nos artistes préférés. Aujourd’hui, l’art sort des galeries et se montre sur la Toile. Au fenua, on connait tous ou presque les oeuvres du peintre Raimiti Ravello, petit-fils de François Ravello, également artiste. Mais c’est principalement grâce aux réseaux sociaux que le plus jeune s’est […]",
@@ -27,16 +15,28 @@
    "ci": false
   },
   {
-   "t": "Quels sont les meilleurs sites et applications pour apprendre le dessin ?",
-   "d": "Apprendre le dessin est désormais accessible à tous grâce à internet et aux applications mobiles. Ces plateformes offrent des ressources variées des tutoriels pour débutants aux techniques avancées.",
-   "src": "Lepetitjournal.com",
-   "site": "https://lepetitjournal.com",
-   "url": "https://lepetitjournal.com/ho-chi-minh/education/meilleurs-sites-applications-apprendre-dessin-414592",
+   "t": "“Apprendre à regarder la peinture : 12 chefs d'œuvre à la loupe” : MOOC gratuit du Collège des Bernardins",
+   "d": "C'est le but du Mooc gratuit du Collège des Bernardins intitulé “12 chefs d'œuvre à la loupe” ! Avec Stéphane Coviaux, conférencier passionné, pédagogue reconnu et enseignant en Histoire de l'Art depuis plus de 25 ans.",
+   "src": "Diocèse de Paris",
+   "site": "https://dioceseparis.fr",
+   "url": "https://dioceseparis.fr/apprendre-a-regarder-la-peinture.html",
    "lang": "fr",
    "free": false,
    "ty": "article",
    "cat": "Techniques et pratique",
-   "img": "https://backoffice.lepetitjournal.com/sites/default/files/2025-06/meilleurs-sites-applications-apprendre-dessin.jpg",
+   "img": "https://dioceseparis.fr/local/cache-vignettes/L1200xH675/maxresdefault-79-e21ec.jpg?1782484449",
+   "ci": false
+  },
+  {
+   "t": "Quels sont les meilleurs sites et applications pour apprendre le dessin ?",
+   "d": "",
+   "src": "Lepetitjournal.com",
+   "site": "https://lepetitjournal.com",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY3laeG5BVERqOGQ4RmVlTnIyVzFLS21HVjBidU9HMENUeUJQRVF3U1FSRFJWSWsxSS16ejd6R29tWkRGQjFCdXJxZDliTG5BOU9wVnVERl9ZdFh2ckhqNG5xWFBGa2l5ck5XZXg3V1JBLXdqZGVyY29tZWlxaks5eWhQZ0NYRXp0eEoyejZETVhvTGg1RFlVVHNFcmFyRHF4SjNv?oc=5",
+   "lang": "fr",
+   "free": false,
+   "ty": "article",
+   "cat": "Techniques et pratique",
    "ci": false
   },
   {
@@ -91,16 +91,16 @@
    "ci": false
   },
   {
-   "t": "La Cité de la BD propose des cours en ligne pour tout savoir sur la bande dessinée",
-   "d": "Dès le lundi 30 novembre prochain, la Cité de la bande dessinée d'Angoulême et la Fondation Orange proposent de suivre un cours en ligne gratuit pour tout savoir sur le 9e art. Histoire de la bande dessinée, codes de lecture, liens avec les autres arts, et étapes de la création d’un album seront abordés à l'occasion de ces cours, pensés par une équipe d’animateurs et d’experts.",
-   "src": "ActuaLitté.com",
-   "site": "https://actualitte.com",
-   "url": "https://actualitte.com/article/4693/edition/la-cite-de-la-bd-propose-des-cours-en-ligne-pour-tout-savoir-sur-la-bande-dessinee",
+   "t": "Un nouveau MOOC qui en fait voir de toutes les couleurs",
+   "d": "La Rmn - Grand Palais et la Fondation Orange collaborent pour proposer un MOOC autour des couleurs primaires dans l'art. Les inscriptions aux cours, qui commenceront le 24 février prochain, sont d’ores et déjà ouvertes.",
+   "src": "Connaissance des Arts",
+   "site": "https://www.connaissancedesarts.com",
+   "url": "https://www.connaissancedesarts.com/arts-expositions/un-nouveau-mooc-qui-en-fait-voir-de-toutes-les-couleurs-11132437/",
    "lang": "fr",
    "free": false,
-   "ty": "article",
+   "ty": "cours",
    "cat": "Techniques et pratique",
-   "img": "https://actualitte.com/uploads/images/29872492865_ff36e9639f_z-9da3d9a6-ca0e-4645-afe6-4653485916ec.jpg",
+   "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2020/02/cda2020_mooc_couleurs_rmn_fondation_orange-tt-width-1200-height-630-fill-0-crop-1-bgcolor-ffffff.jpg",
    "ci": false
   },
   {
@@ -205,6 +205,19 @@
    "ty": "cours",
    "cat": "Histoire de l’art",
    "img": "https://lanticapitaliste.org/sites/default/files/styles/pour_facebook/public/ellesfontlart.png?itok=Q6ZQ7r8C",
+   "ci": false
+  },
+  {
+   "t": "Des MOOC gratuits sur l’histoire de l’art",
+   "d": "S’il est synonyme de nombreuses contraintes, le confinement constitue néanmoins pour beaucoup un moyen d’élargir sa culture. Plusieurs initiatives en ce sens émergent actuellement, comme les cours d’art en ligne, gratuits et accessibles à tous ceux qui le souhaitent.",
+   "src": "ID, l'Info Durable",
+   "site": "https://www.linfodurable.fr",
+   "url": "https://www.linfodurable.fr/culture/des-mooc-gratuits-sur-lhistoire-de-lart-17734",
+   "lang": "fr",
+   "free": false,
+   "ty": "cours",
+   "cat": "Histoire de l’art",
+   "img": "https://www.linfodurable.fr/sites/linfodurable/files/styles/share/public/2020-04/shutterstock_258726044.jpg?itok=KyUopLSA",
    "ci": false
   },
   {
@@ -441,19 +454,6 @@
    "ci": false
   },
   {
-   "t": "Le MOOC sur l’art autochtone s’enrichit",
-   "d": "L’UQAM et le MBAM ajoutent trois webinaires à l’offre de cours en ligne avec des personnalités reconnues en art contemporain autochtone.",
-   "src": "Actualités UQAM",
-   "site": "https://actualites.uqam.ca",
-   "url": "https://actualites.uqam.ca/2024/le-mooc-sur-lart-autochtone-senrichit/",
-   "lang": "fr",
-   "free": false,
-   "ty": "cours",
-   "cat": "Autres formations",
-   "img": "https://actualites.uqam.ca/wp-content/uploads/2024/02/mooc-autochtones.jpg",
-   "ci": false
-  },
-  {
    "t": "L'école des Beaux-Arts, deux siècles d'art à Versailles",
    "d": "Versailles Grand Parc est un établissement public de coopération intercommunale qui regroupe 18 communes (270 000 habitants) sur 12 000 hectares autour de Versailles. Unies pour développer durablement l’un des pôles économiques et culturels majeurs de l’ouest parisien, elles ont délégué certaines de leurs compétences à la communauté d’agglomération. Celle-ci agit en lieu et place des villes, dans différents…",
    "src": "Versailles Grand Parc",
@@ -480,27 +480,16 @@
    "ci": false
   },
   {
-   "t": "Interview : Le PAON, des ateliers d’arts plastiques pour tous",
-   "d": "",
-   "src": "Bonjoursenior.fr",
-   "site": "https://www.bonjoursenior.fr",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcDV2TDVoMzRBNHExSWttZHZQNW5xdDNYTHNLd05BZHRfZzVwTS0wNWVuWFZmSEJhYXYybHRDNUg1RnRJYkNGN3FGQTVZazlRcVB3XzdmaWxDS19JZWZyRS1hUEJPakVBdjRXRHlKSWFKeExvV0kyeXFfRTlMdU1Zb1JxOHlmcjFNSDRYMWFwNTJxVGtkM3FnU1JYRG1uZw?oc=5",
+   "t": "Le Centre Pompidou lance un nouveau MOOC sur l’Art et l’Ecologie",
+   "d": "Le nouveau MOOC (Massive Open Online Courses) du Centre Pompidou, « Art et écologie » démarre le 10 octobre. L'approche innovante de ces cours dispensés gratuitement en ligne permet de donner au public des clés pour appréhender l'art contemporain.",
+   "src": "Connaissance des Arts",
+   "site": "https://www.connaissancedesarts.com",
+   "url": "https://www.connaissancedesarts.com/musees/centre-pompidou/le-centre-pompidou-lance-un-nouveau-mooc-sur-lart-et-lecologie-11177198/",
    "lang": "fr",
    "free": false,
-   "ty": "article",
+   "ty": "cours",
    "cat": "Autres formations",
-   "ci": false
-  },
-  {
-   "t": "École supérieure des Beaux-Arts : L'atelier des talents",
-   "d": "",
-   "src": "El Moudjahid",
-   "site": "https://www.elmoudjahid.com",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbG1yclpGQjJXdVhyWGVMTk9ZdVNuX2hrVmFBWldkNFlkczRzZDc2Tm90MVFSR25UcTlEQkp5NkJ2bE5xY244QTk3RGV0WHp1TTZYYk1QQWN5a1lGemlES1FOTHpLRjl5ZUVMVEVWMDJGZGNLczZRU2ZtVWRXTmFwMjRhNmQtTV9zSjh4QzBJN3hKWVJwVVMwWWpQcjNNTGFs?oc=5",
-   "lang": "fr",
-   "free": false,
-   "ty": "article",
-   "cat": "Autres formations",
+   "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2022/10/agnes_denes_wheatfield_main-tt-width-1200-height-630-fill-0-crop-1-bgcolor-ffffff.jpg",
    "ci": false
   },
   {
@@ -530,16 +519,15 @@
    "ci": false
   },
   {
-   "t": "Décès du peintre Mamadou Fall Dabo : le directeur des Arts salue le ‘’parcours remarquable’’ de l’artiste",
-   "d": "L’artiste-plasticien sénégalais Mamadou Fall Dabo, décédé samedi à l’âge de 59 ans, a eu ‘’un parcours remarquable’’ qui lui a valu l’estime et la reconnaissance du milieu, a déclaré dimanche à l’APS le directeur des Arts, Abdoulaye Racine Senghor. ‘’C’est un très grand artiste qui, depuis plu...",
-   "src": "Leral.net - Sénégal",
-   "site": "https://www.leral.net",
-   "url": "https://www.leral.net/Deces-du-peintre-Mamadou-Fall-Dabo-le-directeur-des-Arts-salue-le-parcours-remarquable-de-l-artiste_a11610.html",
+   "t": "L’Atelier Viking de Douala : un espace ouvert à toutes les sensibilités artistiques",
+   "d": "",
+   "src": "Africultures",
+   "site": "https://africultures.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR2RuT2piQU5ZVmJLb3RzRkpQX3pGcG9DdGlubExkOVdtWTBoVXo5YlNKUkgyb3haSWFPWHI4NVVZVTV4SFpPM2VMSkp3dThmd25UZmozRGdSY3VtNlNlUUNQc212MWZlSi1Ja2NObk9Cdi1BZG1RbFlhNGJuRTYwcFdocEpWUm1Wb0pkS2VVWlFBZXlrcS14VlE1X1BOWnFuemdTSHBzRWNEakpZYUZubQ?oc=5",
    "lang": "fr",
    "free": false,
    "ty": "article",
    "cat": "Autres formations",
-   "img": "https://www.leral.net/photo/art/default/2419078-3391045.jpg?v=1289512198",
    "ci": false
   },
   {
