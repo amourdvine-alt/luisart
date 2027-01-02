@@ -905,7 +905,9 @@
    "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_la_sorciere_leonor_fini-tt-width-653-height-1075-fill-0-crop-0-bgcolor-eeeeee.jpg",
    "ts": 1798880452000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "En 2027, le musée d'Art moderne de Paris consacre une grande exposition à Leonor Fini, une artiste féminine de l'avant-garde longtemps méconnue. Près de 200 œuvres, dont certaines inédites, seront présentées. Née à Buenos Aires, Leonor Fini a vécu dans plusieurs centres culturels, influençant son œuvre hybride et onirique. L'exposition met en lumière ses sources d'inspiration, de la mythologie à la Renaissance italienne, et sa proximité avec le surréalisme sans adhésion officielle. Elle explore les métamorphoses et les figures féminines, questionnant les représentations traditionnelles de la féminité.",
+   "titreFr": "Exposition Leonor Fini au musée d'Art moderne de Paris"
   },
   {
    "id": "auto_1c8rerp",
@@ -924,7 +926,9 @@
    "img": "https://media.beauxarts.com/uploads/2026/12/webphoto-1920-24.1-e1798731389295.jpg",
    "ts": 1798880421000,
    "auto": 1,
-   "_score": 5.5
+   "_score": 5.5,
+   "resume": "Anne Berest, arrière-petite-fille de Francis Picabia, a conçu une exposition à Milan sur l'artiste, mettant l'accent sur ses fêtes comme un moyen d'expression artistique. L'exposition 'Ouvrir les portes de la nuit' explore la vie nocturne de Picabia, qui a fait de la fête une expérience artistique. Elle se déroule au Palazzo Reale jusqu'au 24 janvier 2027, présentant des archives et des œuvres qui montrent la dualité de Picabia : passionné par la vie nocturne et l'art, mais aussi désireux de se retirer.",
+   "titreFr": "Picabia et la fête comme expérience artistique"
   },
   {
    "id": "auto_1bjm78h",
@@ -943,7 +947,9 @@
    "img": "https://www.connaissancedesarts.com/wp-content/thumbnails/uploads/2026/12/cda26_fouquet_lit-tt-width-653-height-551-fill-0-crop-0-bgcolor-eeeeee.jpg",
    "ts": 1798869642000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "L'article explore l'évolution de la chambre à coucher dans l'art occidental, de la médiévale à l'art contemporain. Il examine comment les peintres ont représenté le lit comme un symbole de confort, de sensualité et de solitude. Des œuvres de Van Eyck à Van Gogh, en passant par Delacroix et Toulouse-Lautrec, sont analysées pour montrer comment ces artistes ont capturé les aspects intimes et symboliques de la chambre à coucher.",
+   "titreFr": "L'histoire des chambres à coucher dans l'art"
   },
   {
    "id": "auto_19o8fus",
@@ -962,7 +968,9 @@
    "img": "https://media.beauxarts.com/uploads/2026/11/unehemis_1915927-1300x975.jpg",
    "ts": 1798869621000,
    "auto": 1,
-   "_score": 5.4
+   "_score": 5.4,
+   "resume": "En janvier 2027, plusieurs musées parisiens proposent des nocturnes, permettant aux artistes de visiter les expositions après l'heure habituelle. Le Louvre, le Palais de Tokyo, le Musée du Luxembourg, la BnF Richelieu, le Jeu de Paume, la Monnaie de Paris et le Musée de la Chasse et de la Nature sont parmi ceux qui ouvrent tard. Ces visites nocturnes offrent un environnement calme et intime pour découvrir les œuvres d'artistes comme Zurbarán, Cézanne, Andy Warhol et Jonathas de Andrade.",
+   "titreFr": "Nocturnes des musées parisiens en janvier 2027"
   },
   {
    "id": "auto_tc0gxq",
@@ -1000,7 +1008,9 @@
    "img": "https://www.artnews.com/wp-content/uploads/2027/01/GettyImages-2150340435.jpg?w=1024",
    "ts": 1798853494000,
    "auto": 1,
-   "_score": 4.9
+   "_score": 4.9,
+   "resume": "Le 1er janvier, un individu a jeté de la peinture rouge sur le tableau de Van Gogh 'La Nuit étoilée' au MoMA à New York. Le tableau n'a pas été endommagé mais est temporairement hors d'affichage. La sécurité du musée et la police ont réagi rapidement et l'auteur est en custody. Cette action de protestation s'oppose au soutien des États-Unis à Israël.",
+   "titreFr": "Vandalisme sur Starry Night à MoMA"
   },
   {
    "id": "auto_1d6tt9m",
